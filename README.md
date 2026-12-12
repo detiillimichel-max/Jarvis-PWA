@@ -7,7 +7,8 @@ Assistente de voz em português para celular, instalável como PWA.
 - Chave mantida no servidor em `GEMINI_API_KEY`.
 - Personalidade Jarvis em português brasileiro.
 - Memória de conversa local no aparelho, com opção de apagar.
-- Comandos locais para abrir Cinema do Drive, OIO Search Engine, TVOIO, Rede Social, YouTube, Google e WhatsApp.
+- Catálogo central `apps.json`: registre nome, apelidos e URL de cada PWA; o Jarvis reconhece comandos como “abrir TVOIO”.
+- Comandos locais para Google Maps, rotas, buscas de locais, YouTube, Google e WhatsApp.
 - Voz configurável e fala com velocidade ajustada.
 - Comandos básicos sem IA: hora, data e silêncio.
 
