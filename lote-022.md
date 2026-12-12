@@ -1,0 +1,238 @@
+A Vida dos Outros 
+
+https://drive.google.com/file/d/1vBN6x8kVBHmtfsrKqls37NPQLyA0RJco/view?fbclid=IwdGRjcAWEoIZjbGNrBYSgg2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH8r6SNcyT3-T1ci-49sy-b1QAxsamE7FltZdk3lzHMSpbmuR-ec2sah84fVE_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+
+Difícil de Matar 
+
+
+https://drive.google.com/file/d/1IQId2kixu_9JX1amVjZ1oBCzLp3J4aFo/view?fbclid=IwdGRjcAWEoSJjbGNrBYShH2V4dG4DYWVtAzEwMABwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH7Qm_leCovAXY-iihNQsRx2kMPqI7Guh_KMqUaGv6kpFpJo07OFWTpVlCMgc_aem_xgyXHXUQvetYoJ3hcDV4VQ
+
+
+
+Seven 7 Pecados Capitais 
+
+https://drive.google.com/file/d/1mGJKVZvPUe_jzEa93KAKQUBZlh1Fxgie/view?fbclid=IwdGRjcAWEoW1jbGNrBYSha2V4dG4DYWVtAzEwMABwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHxI9XJf0xJl5pUC2FX5V6hoQfDJ-YDRCs8Eyr1BQEtCQrFWimoisxQRybSgB_aem_xgyXHXUQvetYoJ3hcDV4VQ
+
+
+
+Na Teia da Aranha 
+
+
+https://drive.google.com/file/d/1IpdJQFQjvGsXPaXhVisi7Ou75-oQt_FZ/view?fbclid=IwdGRjcAWEoaVjbGNrBYSho2V4dG4DYWVtAzEwMABwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHzjP6qHOO34Bv-RN7ppeDDqo0teKr_IauHTs-t6Jtd06qiZZGE3uxqU45rfd_aem_xgyXHXUQvetYoJ3hcDV4VQ
+
+
+
+
+Uma Saída de Mestre 
+
+https://drive.google.com/file/d/1E1_6zG5Z7mxdylNldpeXtZeHVzhUQ0M5/view?fbclid=IwdGRjcAWEooVjbGNrBYSieWV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfd-RvDDGOytiHtjUDVRZ7IWMwd0Q6IgwRY28xoAbCZp48gV3gG5SOGUJ5m4U_aem_pvY-ktLIHiC79k5lGuMuGQ
+
+
+
+
+Dominada Pelo Ódio 
+
+
+https://drive.google.com/file/d/1d9zGKGj8oxqUTbnhmZAHy6-1TtqYseXR/view?fbclid=IwdGRjcAWEompjbGNrBYSiZ2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH1A9M8RoeeMJ76zEJqz_nC3FwqO2IaQa056FtMDODZ-jiXwJ89fsQHaHMm1i_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+Shaft 
+
+https://drive.google.com/file/d/1E1_6zG5Z7mxdylNldpeXtZeHVzhUQ0M5/view?fbclid=IwdGRjcAWEof9jbGNrBYSh5mV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfd-RvDDGOytiHtjUDVRZ7IWMwd0Q6IgwRY28xoAbCZp48gV3gG5SOGUJ5m4U_aem_pvY-ktLIHiC79k5lGuMuGQ
+
+
+Fuga de Nova York 
+
+
+https://drive.google.com/file/d/12P63JZEwkjB6JotEN1H4lllH9rbpBGT4/view?fbclid=IwdGRjcAWE-f5jbGNrBYT5-2V4dG4DYWVtAzEwMABwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH9xtrzxqBh8XEY2TgGRXeoP4Cmn8cCqJ4rs1FMh211R9wgH126gXIRHn2LOT_aem_xgyXHXUQvetYoJ3hcDV4VQ
+
+
+Fuga de los Angeles 1996
+
+
+https://drive.google.com/file/d/1M5QQbcbfcvfgFdLIyCc1qusDyo3eNcrZ/view?fbclid=IwdGRjcAWE-kpjbGNrBYT6SGV4dG4DYWVtAzEwMABwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH4QWJolrsX1ONKD6E4LEPUS8oiKUs6nFTCxsUvncBdM5U8VXDjYn_p4cBU0N_aem_xgyXHXUQvetYoJ3hcDV4VQ
+
+
+
+O Corruptor 
+
+https://drive.google.com/file/d/1_j6f72UR9OsjXa_91BcKgiyl1EiYipr-/view?fbclid=IwdGRjcAWE-m9jbGNrBYT6bWV4dG4DYWVtAzEwMABwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH6QOehlfn6cUUCoReRv8K9_fIbqei3i3i_W_KY8dPPDSbJVfi3WHhpdNP6D2_aem_xgyXHXUQvetYoJ3hcDV4VQ
+
+
+
+Tomb Raider
+
+https://drive.google.com/file/d/1QjRizx_K4BSHne8wvT2ENUKHVQHnJO29/view?fbclid=IwdGRjcAWE_f1jbGNrBYT9-2V4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfeL9E4-C_ZOY3gJu8GGztxdEghWHyvwJI1wo6qeziK4q5AnAlicKUIa31eIA_aem_Nhs_p-2su4PmYUwidU54Aw
+
+
+
+A Lenda do Cavaleiro sem cabeça 
+
+https://drive.google.com/file/d/15E5vO1K0q5b5a7ePhNX05x-BnxJyBfow/view?fbclid=IwdGRjcAWE_vBjbGNrBYT-7WV4dG4DYWVtAzEwMABwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHz6tK395CcFNh0-y3UxIQfKEqcDNYiNRUghRzqLHBeHzoNLSjevN4RzFqLmw_aem_xgyXHXUQvetYoJ3hcDV4VQ
+
+
+
+Um Homem de família 
+
+https://drive.google.com/file/d/1GRbPAftqrSmAdQ_H9Dfh-iwh5eyyxMk3/view?fbclid=IwdGRjcAWFAEpjbGNrBYUASGV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfrkSwRv9RGAwfBAOU9CAtkWc4N8-dJxobBZ7mT8wbvhYo417qMjz3lLCXDFE_aem_LvT4nwuvGZiTFhyrYXju3g
+
+
+Despertar  de Um Pesadelo 
+
+
+https://drive.google.com/file/d/1hu_ojZ-7o5WCQQ4-ek7MGqqERJuWVSXE/view?fbclid=IwdGRjcAWFC51jbGNrBYULjWV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfAoCs2oXeWDpe0I8p0TkPg4fw7XTAqG5d4RJIPM00klooX9HN9Jwikc7xGjQ_aem_dFRif5JdlDs9ymHXpJbLKQ
+
+
+
+
+Shaft 
+
+
+https://drive.google.com/file/d/1HM7SJ_ipc7sx2S6lXBipYQ7b0l-DjpCz/view?fbclid=IwdGRjcAWFC9xjbGNrBYUL2WV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfRNXLVoV_7_JygxPQJAR3Q5Dqrm33kGbqadOHSfi61f8U3V0r6Vj43f1eVHA_aem_dqvCWHj45_2yF3DkrtNq8Q
+
+
+
+Star Wars 
+
+https://drive.google.com/drive/mobile/folders/1Le_f4U-QdLZXPjn5AkZnT0F94diGPCUv?usp=sharing&fbclid=IwdGRjcAWFDExjbGNrBYUMRGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH8qXbipaseTu7v-vkJaPNST1NOi5ItV4d97cPKxlijbAW5C3ewlEfDB7y9_6_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Star Wars 
+Han Solo 
+
+https://drive.google.com/file/d/1UxJaQORC8t2mWGKjxhrjhVRibrRL6Bcd/view?fbclid=IwVERDUAWFDNdleHRuA2FlbQMxMDAAcGRvZgFzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR_Kl24qWrHk7u7_r5CWjzUk9TTouSLVeHfe3DysZYo2wFuQt3sJRHwwe8vf-g_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+Star Wars 
+Rogue One
+
+
+https://drive.google.com/file/d/1JEf_Lkm2IYqfQvwdtdEW65O8NhzLKcRf/view?fbclid=IwVERDUAWFDRtleHRuA2FlbQMxMDAAcGRvZgFzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR_Kl24qWrHk7u7_r5CWjzUk9TTouSLVeHfe3DysZYo2wFuQt3sJRHwwe8vf-g_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+Star Wars 
+A ameaça fantasma 
+
+https://drive.google.com/file/d/1GrK48qur_ejNN160XSV9uVwwGcHlAnaC/view?fbclid=IwVERDUAWFDTRleHRuA2FlbQMxMDAAcGRvZgFzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR_Kl24qWrHk7u7_r5CWjzUk9TTouSLVeHfe3DysZYo2wFuQt3sJRHwwe8vf-g_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+Star Wars 
+A ascenção SKY Walker 
+
+https://drive.google.com/file/d/1JMQts5pgDlWUvZ8jbqBmdqqo4CJuz0Nv/view?fbclid=IwVERDUAWFDY5leHRuA2FlbQMxMDAAcGRvZgFzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR_Kl24qWrHk7u7_r5CWjzUk9TTouSLVeHfe3DysZYo2wFuQt3sJRHwwe8vf-g_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+Star Wars 
+A Vingança 
+
+https://drive.google.com/file/d/1_YyFe5P9bccyxokBU9mbUo9lCWymyyBJ/view?fbclid=IwVERDUAWFDgpleHRuA2FlbQMxMDAAcGRvZgFzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR_Kl24qWrHk7u7_r5CWjzUk9TTouSLVeHfe3DysZYo2wFuQt3sJRHwwe8vf-g_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Star Wars 
+Ataque dos Clones 
+
+https://drive.google.com/file/d/1CAVROoNZ1IUsLhkuCNs2d9E2obNGS0yy/view?fbclid=IwVERDUAWFDlxleHRuA2FlbQMxMDAAcGRvZgFzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR_Kl24qWrHk7u7_r5CWjzUk9TTouSLVeHfe3DysZYo2wFuQt3sJRHwwe8vf-g_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+O Retorno do Jeday
+
+
+https://drive.google.com/file/d/17udIOI9oOzHLzaY2goGm68RJHuD8fo5k/view?fbclid=IwVERDUAWFDq5leHRuA2FlbQMxMDAAcGRvZgFzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR_Kl24qWrHk7u7_r5CWjzUk9TTouSLVeHfe3DysZYo2wFuQt3sJRHwwe8vf-g_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Uma Nova Esperança 
+
+https://drive.google.com/file/d/1DENTEGTa4S3ykF7DKEelN7zbPJJRr248/view?fbclid=IwVERDUAWFDuhleHRuA2FlbQMxMDAAcGRvZgFzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR_Kl24qWrHk7u7_r5CWjzUk9TTouSLVeHfe3DysZYo2wFuQt3sJRHwwe8vf-g_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Um Herói de Brinquedo 
+
+https://drive.google.com/file/d/1oiry02bWhCFQ93AaSOTIO0SEndRjfgaf/view?fbclid=IwdGRjcAWFEktjbGNrBYUSSGV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf6Hs1FAQHfhGzPGqWibQh7RAh4pOGTHK0tASVB9ck8JYqFoqGHJ_kSWgzu2k_aem_Vm6oSk_ObDcOIplhdduKRQ
+
+
+
+O Castelo animado 
+
+
+https://drive.google.com/file/d/1P9_1E-UvtyQQo0tWjBrwCQPBEUvF7hSj/view?fbclid=IwdGRjcAWF3whjbGNrBYXfBGV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEftli0yMa5auNRwRGJvX4kCnTh2SyHuCw5U1dzws-C-coWqGYI9TKu0sVONfs_aem_ukTuFAGrMlIIjTe2qth3CA
+
+
+
+Vinagre de cheiro 
+
+
+https://drive.google.com/file/d/1p9XPVt_3XcrMHoHeeMDjD6Vaii1UO3Hn/view?fbclid=IwdGRjcAWF3y1jbGNrBYXfKmV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf2mwfXmu2ICKnWPuuCD8KBOoGsAku4ZspVyrRofeOrOd0zHz6A7slejyLZbE_aem_ZmFrZWR1bW15MTZieXRlcw
+
+
+Séries 
+Karatê kid 
+Cobra Kay
+
+1 temporada 
+
+https://drive.google.com/drive/u/0/mobile/folders/1--um-9VckFYAXc56uea9Bi3Q5dW5JCEF?fbclid=IwdGRjcAWF7ptjbGNrBYXfe2V4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfcnQAZ4FNf2E4grmuBoIOc1agYeEGJA0QE1V-dcpG0ZX9LdmZCAvgZMkjWQo_aem_UDQF8xcAC-MJUXkTh7F9OA
+
+
+
+
+Zona Zero 
+
+
+https://drive.google.com/file/d/1lgArJZSuquzm_0r1EysUkJ4uyGZmuFS9/view?fbclid=IwdGRjcAWGOw5jbGNrBYY7CmV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfFRwryMoAYb6oUWbJTF-0D1i3Bt1Z0itO6jg7iqVX-EofomGdTIlSOIMtB-w_aem_HDdnHUwObB6KFnvf4FQWBA
+
+Cara de barro 
+
+
+https://drive.google.com/file/d/1rG2zWdah8kLTTg3r2P5jTpJbynVjj-MG/view?fbclid=IwdGRjcAWGO3BjbGNrBYY7R2V4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfRq3bpnjqWEGqkwi6eootlG1rXYCsX3c5-gC5Drp-4RRvJmRqXdY9bbPp8DQ_aem_ZmFrZWR1bW15MTZieXRlcw
+
+
+
+Os Vingadores o Ultimato 
+
+
+
+https://drive.google.com/file/d/1ZVo9FVw9ppkbQO9T4_SGx_FFEZbTjs7g/view?fbclid=IwdGRjcAWGPpljbGNrBYY-jWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH3P0ATNnIK0OdV9566TT8ky8s_fh-1Oie4-0Sd_r2U4H24kpUSv0vPv4Xf5s_aem_cc0CoLrC93OVSSvlBWzagA
+
+
+
+X Mem 
+
+https://drive.google.com/file/d/1QbTYbDjGlo7Kl0E_BDRQmbZzeTckUZq6/view?fbclid=IwdGRjcAWGTRRjbGNrBYZND2V4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfKkHerufWYuQCuY2B3n1YFltMFsNrPcaTO1atUDne1RBuoboHo6a3FIOPqyg_aem_CE4RurqMTzw9Uq1dxVWy3Q
+
+
+X Mem 2 
+
+https://drive.google.com/file/d/19exEOuPIJ8G_lDfVHFfWR4b4z1177s4l/view?fbclid=IwdGRjcAWGTS9jbGNrBYZNKmV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfkL_TPRtlPXhAdnnZ-OOg8zUBqjEKU1N86blmke4rGTd5GvoALaXtPVsmm9Y_aem_J2Y1oKEuEBy9oJyat1QE0Q
+
+
+
+X Mem o confronto final 
+
+
+https://drive.google.com/file/d/1kB12UqPo0jkcRrFExGH_lgUqHFKobPii/view?fbclid=IwdGRjcAWGTUpjbGNrBYZNRmV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf0g1QpgLCvXC9KIrXNA0bfmpVXu-tjRgSgmC4CmmzZGt7IR4EO0LUWdKN5ig_aem_jp4VTOn-EGolUKSNCDy8SQ
+
+
+
+X Mem Horigens Volverine 
+
+
+https://drive.google.com/file/d/1Ato4RnBzpOVREf8O_cWr_WhlIc6sP9V4/view?fbclid=IwdGRjcAWGTWZjbGNrBYZNYWV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf6eR8Xd8wMK4Vk1KFqI9abk8_Voy65Trz7n81UU_gkIahQ1z7roDA4JdkLsU_aem_yoIqogTgyI3i_FsYZHeklg
+
+
+
+Programa Animal 
+
+
+https://drive.google.com/file/d/1VqiKGH62sK-dT62dBgA8r8EAYtvRGxBw/view?fbclid=IwdGRjcAWGTexjbGNrBYZNx2V4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf1rIQ-qOIft_uMXvD7fYdik3tBlBK-HqI4iu18kNixIKVx_UP8dQhq5gtbkc_aem_XEZXPfbfLR6ibjp3zfrqkA
+
+
+
+

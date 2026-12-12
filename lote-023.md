@@ -1,0 +1,430 @@
+Desenho 
+Batman 
+
+https://drive.google.com/drive/mobile/folders/1I5ShJpUboRVZn37FQtdBb2u7iuqy1yM2/1Zu_BkIpkPsEbg1JtI2Xt9UgzO7GEsqvV/1mZxK84DvrGMoMcbFLIXDTm5nHbj-aooT?usp=sharing&fbclid=IwdGRjcAWGo6pjbGNrBYajkmV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfKNEfPvZYCraeGe7gMvcy9Cz8SWJ0LQbVeG7tcf1Pf6SxwbT_OB-bFWrC0fg_aem_DTvAgfj4rbZny_I21cDBtA&sort=13&direction=a
+
+
+
+60 segundos 
+
+
+https://drive.google.com/file/d/1cF9mgbODNBu0KOk9uENvjxLa_6WBOB1_/view?fbclid=IwdGRjcAWGpKBjbGNrBYakdmV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfW2IzOrqLHDr88VGPXWYR3sas0gGhHdAdr35Ku2cIMzl0nRRy2gNyMTov5BQ_aem_R3qCNA1k6kAArq5CaxHRPA
+
+
+
+
+
+https://drive.google.com/file/d/1cF9mgbODNBu0KOk9uENvjxLa_6WBOB1_/view?fbclid=IwdGRjcAWGpHpjbGNrBYakdmV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfW2IzOrqLHDr88VGPXWYR3sas0gGhHdAdr35Ku2cIMzl0nRRy2gNyMTov5BQ_aem_R3qCNA1k6kAArq5CaxHRPA
+
+
+Estradas da Perdição 
+
+
+https://drive.google.com/file/d/1CX-rbptr1AdhQvNsP9PQM6aZxBt6ZC1K/view?fbclid=IwdGRjcAWGp_JjbGNrBYan7mV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHwenvO7B307l2DHvsSjgJlJ6iJMG7F2nKEUjrM4ghagmEabVqiI1uaxvFxT0_aem_cc0CoLrC93OVSSvlBWzagA
+
+
+
+Máquina de gerra 
+
+https://drive.google.com/file/d/1Iepx9iknscLW-TwEs9oUgOS2CcM7zeDS/view?fbclid=IwdGRjcAWGqFdjbGNrBYaoU2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH0PZ-zRljCmiKO4fk563ZIrElNskLCI1V962Y22fJGt7e-uvgklxhbr1C11Z_aem_n6uuB6p_BTZpBFMevhRFqQ
+
+
+
+Oppenheimer 
+
+https://drive.google.com/file/d/17TZX8oqAxGdGS3A0OrlI4REvua_bOJbO/view?fbclid=IwdGRjcAWGqLBjbGNrBYaormV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH8QaOd0FijNs4bH4zYSb72vq5MXw01g2tDwNGkf9qEh-WkJClV6-xq4qPWhq_aem_n6uuB6p_BTZpBFMevhRFqQ
+
+
+
+Ponto
+
+
+https://drive.google.com/file/d/150ecRM5tVrOL2_9xnEaV_T3orzKvsB70/view?fbclid=IwdGRjcAWGqO1jbGNrBYao6WV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfdee4Ys_8dbBV_ZsqDlEQzP1B2qFFzRQXSlygcZh_CHTmWHvcHdeIv0fM0Rc_aem_XN3krgfee-pQbUnmvUh6ng
+
+
+
+Sete homens e um destino 
+
+
+https://drive.google.com/file/d/1wtvpo7evaYw90L_Xwnx7Pw5JEYVUTmSi/view?fbclid=IwdGRjcAWGqcJjbGNrBYapv2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH8XT2sV4aiZFrzcOYifa7yo4moIJZPXcew_yLglIqbVgEN402S8G1KwSbaev_aem_cc0CoLrC93OVSSvlBWzagA
+
+
+A Cura 
+
+
+https://drive.google.com/file/d/149AKINQ0rxGeW-GsCgh_LVlh_ljzhv2f/view?fbclid=IwVERDUAWGqhdleHRuA2FlbQMxMDAAcGRvZgFzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR9Arrzp4dfq7132hXuEA0N5TuvrEhpLdfW_A7jwgk5QcLND39msVaIj5PE_dA_aem_n6uuB6p_BTZpBFMevhRFqQ
+
+
+
+Mosnter 
+
+https://drive.google.com/file/d/1rvYyIDDt7R9C9uy56zCojSe3-WyyjNzn/view?fbclid=IwdGRjcAWGqkljbGNrBYaqRQEdgsqtCjWMoQCK_cn9-jdLnM4n-NotTZHz8Z4gxu7QAap1_M9VNIN0hgnp
+
+
+
+Hellraiser 1
+
+https://drive.google.com/file/d/1x1rWvcRciCDRHTa3ctJN_Aa7_llN-9Og/view?fbclid=IwVERDUAWGs-FleHRuA2FlbQMxMDAAcGRvZgFzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR-Rtg8dDdnbuVrdUtOK5AuQR-8ghHJ8UTCUm5_6UQsC7Ol9ZXafQb_m3k0aew_aem_cc0CoLrC93OVSSvlBWzagA
+
+
+
+Hellraiser 2
+
+https://drive.google.com/file/d/1VL2tbyFL3G1iT15Ou-gYZFrt9ri0tvyS/view?fbclid=IwVERDUAWGs_VleHRuA2FlbQMxMDAAcGRvZgFzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR-Rtg8dDdnbuVrdUtOK5AuQR-8ghHJ8UTCUm5_6UQsC7Ol9ZXafQb_m3k0aew_aem_cc0CoLrC93OVSSvlBWzagA
+
+
+
+ Hellraiser 3 
+
+
+https://drive.google.com/file/d/1n6MIOLuuZPiRiSgS-w3P4vwsSo0LxptQ/view?fbclid=IwVERDUAWGtBZleHRuA2FlbQMxMDAAcGRvZgFzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR-Rtg8dDdnbuVrdUtOK5AuQR-8ghHJ8UTCUm5_6UQsC7Ol9ZXafQb_m3k0aew_aem_cc0CoLrC93OVSSvlBWzagA
+
+
+
+Hellraiser 4
+
+https://drive.google.com/file/d/1aIDy6nabjejYysILWDmW-XIX2l8q31Wk/view?fbclid=IwVERDUAWGtDdleHRuA2FlbQMxMDAAcGRvZgFzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR-Rtg8dDdnbuVrdUtOK5AuQR-8ghHJ8UTCUm5_6UQsC7Ol9ZXafQb_m3k0aew_aem_cc0CoLrC93OVSSvlBWzagA
+
+
+
+
+Hellraiser 5 
+
+
+https://drive.google.com/file/d/1cx9ZPFQZDj6AJJPw0I2-6NUa_0j8q9JS/view?fbclid=IwVERDUAWGtH5leHRuA2FlbQMxMDAAcGRvZgFzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR-Rtg8dDdnbuVrdUtOK5AuQR-8ghHJ8UTCUm5_6UQsC7Ol9ZXafQb_m3k0aew_aem_cc0CoLrC93OVSSvlBWzagA
+
+
+Hellraiser 6
+
+
+https://drive.google.com/file/d/1N15sxNyozLX3P07FqzJDQGtXcXihchi8/view?fbclid=IwVERDUAWGtJxleHRuA2FlbQMxMDAAcGRvZgFzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR-Rtg8dDdnbuVrdUtOK5AuQR-8ghHJ8UTCUm5_6UQsC7Ol9ZXafQb_m3k0aew_aem_cc0CoLrC93OVSSvlBWzagA
+
+
+Hellraiser 7
+
+
+https://drive.google.com/file/d/1330YDsrCsjKVO4hUO6NU5BxXgfWDqu3l/view?fbclid=IwVERDUAWGtLtleHRuA2FlbQMxMDAAcGRvZgFzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR-Evqrk9LCi_RENT1wynuqMU7_EnopSExma5J6Jho1eWcY8ILPwc20RRGbUUQ_aem_cc0CoLrC93OVSSvlBWzagA
+
+Hellraiser 8
+
+
+https://drive.google.com/file/d/1FTP1KVse-B0-9Ki-CGEZzUOaOYYmhsID/view?fbclid=IwVERDUAWGtM1leHRuA2FlbQMxMDAAcGRvZgFzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR-Evqrk9LCi_RENT1wynuqMU7_EnopSExma5J6Jho1eWcY8ILPwc20RRGbUUQ_aem_cc0CoLrC93OVSSvlBWzagA
+
+
+Hellraiser 9
+
+https://drive.google.com/file/d/1MpdBCIR3RRAhjvO4LfRAmJ-9MFt3iqUC/view?fbclid=IwVERDUAWGtOBleHRuA2FlbQMxMDAAcGRvZgFzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR-Evqrk9LCi_RENT1wynuqMU7_EnopSExma5J6Jho1eWcY8ILPwc20RRGbUUQ_aem_cc0CoLrC93OVSSvlBWzagA
+
+Hellraiser 10
+
+
+https://drive.google.com/file/d/1GRvmhlrMcyqmKUXzca8NQUfrFlKmUKC7/view?fbclid=IwVERDUAWGtPdleHRuA2FlbQMxMDAAcGRvZgFzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR-Evqrk9LCi_RENT1wynuqMU7_EnopSExma5J6Jho1eWcY8ILPwc20RRGbUUQ_aem_cc0CoLrC93OVSSvlBWzagA
+
+
+Hellraiser 11
+
+https://drive.google.com/file/d/1i4mkmpG3xmF2NTKuW2GubmpkKXl6PpWp/view?fbclid=IwVERDUAWGtQZleHRuA2FlbQMxMDAAcGRvZgFzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR-Evqrk9LCi_RENT1wynuqMU7_EnopSExma5J6Jho1eWcY8ILPwc20RRGbUUQ_aem_cc0CoLrC93OVSSvlBWzagA
+
+Enola  homes 1 
+
+https://drive.google.com/file/d/1W_5Gek1OB9pXczM8XR6UcJJxj8KR1EkL/view?fbclid=IwdGRjcAWHe_FjbGNrBYd743Bkb2YBZXh0bgNhZW0DMTAwAHNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHgR4tQ4wZyTTSY0Ik2kIPVgQZDYk6L_P_SRUAgtKJXGuYTRySsqhLQacyK0g_aem_KUloqSrsqRa-j5gu5UxNbA
+
+
+Enola  homes 2
+
+https://drive.google.com/file/d/18TJhgtO3zOTzGiB2Q4eE9QC7S3_3F7kf/view?fbclid=IwdGRjcAWHfD5jbGNrBYd8M3Bkb2YBZXh0bgNhZW0DMTAwAHNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHv1NfSlhfdLth2vAOBkDc20Or9_uOfzQKoaEF-rU1Itqx9xEDSYH9RKcXysp_aem_KUloqSrsqRa-j5gu5UxNbA
+
+
+
+
+Enola  homes  3
+
+https://drive.google.com/file/d/13KQ-bFmYAqZHOisRX722_fYFpmJWLPsZ/view?fbclid=IwdGRjcAWHfFZjbGNrBYd8S3Bkb2YBZXh0bgNhZW0DMTAwAHNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHl7FkJbAm4agK-g_Piwb1UNbJ_zQgYDdn3oqCLprR6oK--rcgkRmL2sXz0nk_aem_KUloqSrsqRa-j5gu5UxNbA
+
+
+O Grande herói 
+
+
+https://drive.google.com/file/d/1dGQjiI6DFgnmwfQddMOsv4cFtRb_iiND/view?fbclid=IwdGRjcAWHfHVjbGNrBYd8dWV4dG4DYWVtAzEwMABwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH0rER07gti4TMqyWFmfxp6KZr2MRrHMzy-bA5JR86TuGWtfHVQ3BpBGoHAtw_aem_xgyXHXUQvetYoJ3hcDV4VQ
+
+
+
+
+Highlander
+
+https://drive.google.com/file/d/1y8qL0LMWcjt6AT0Mqzsf2m-T7vb-5DuA/view?fbclid=IwdGRjcAWHfKxjbGNrBYd8qGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH07-yn0lQ2nWFSDy8ZNqOOR0IxM7roCxksmYd4M78HG8XMgHcBmLIqqTM4Fq_aem_Eg6v1V0i8mOfMrnoTO69aw
+
+
+
+Homem aranha 
+Um novo dia 
+
+https://drive.google.com/file/d/1O5C3FpXjrCemnpCNi1IFtGdE_w3ohbjl/view?fbclid=IwVERDUAWHfXtleHRuA2FlbQMxMDAAcGRvZgFzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR9gZStp6f0t3TfSC1oYClkqZwkjPHC17OsrnweGHnYISJWu5P5geFq_7CltnA_aem_OO1DslSfhaiMd40txr1HtQ
+
+
+Homem aranha 
+Sem volta para a Casa 
+
+
+https://drive.google.com/file/d/1xkurQD44X-eoYNcaHXiqnM8gEghCsfIo/view?fbclid=IwdGRjcAWHfpFjbGNrBYd-dGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH8A54T1yWD_2rgGomGeebk3u5WEayqJrP-5a_-DVyJT0m3zo-Zoj-uk3C03s_aem_UbvJY0ezLde-RBCknOKi3A
+
+
+O Espetacular Homem aranha
+
+
+https://drive.google.com/file/d/1okhUQTvvYL_XNiQtVcQNxpR4EBdTCEXa/view?fbclid=IwdGRjcAWHf0djbGNrBYd_Q2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH54coWUe-L83OzgD07fsMc8a1L8WPzDFIHbg2UHFlnUIz5zgJq6Nhs75uw3f_aem_UbvJY0ezLde-RBCknOKi3A
+
+
+Quase Deuses 
+
+https://drive.google.com/file/d/1OTkPkbTcdzeBwptrXKo49v5KD9nHCTSB/view?fbclid=IwdGRjcAWHf35jbGNrBYd_aWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHwRDCeR7BE-MU-j6GU4hkmv4sWlupE-950pwsgcF9FDrmaKMuL_L_CgnUMqa_aem_UbvJY0ezLde-RBCknOKi3AO 
+
+
+O Lugar onde tudo termina 
+
+https://drive.google.com/file/d/1DODbcNPpK0ByywweqDDiy1zg07ewqst6/edit?fbclid=IwdGRjcAWHf95jbGNrBYd_2mV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH9QECp6NOvw-3IPykTsIxGDBQGpzI1bxEFQtQTfkMYAihHNNoG_aW-xiUAFp_aem_UbvJY0ezLde-RBCknOKi3A
+
+
+Grande Torino 
+
+https://drive.google.com/file/d/1JleNercUo3TKyHmejsqO5qevsrb5qdIa/view?fbclid=IwdGRjcAWHgEpjbGNrBYeASGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH9YLMqqdThMYFuiDatEOMCyOuQ5QrWIWGdxEppO6ls-Qg3v1BB4CX45-WtZk_aem_UbvJY0ezLde-RBCknOKi3A
+
+
+TimeCop 
+
+https://drive.google.com/file/d/19pp5XWxu8cHAehRLYM--Icj9G-P8znZB/view?fbclid=IwdGRjcAWHgNBjbGNrBYeAzmV4dG4DYWVtAzEwMABwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH4SeS5d2FdkZWmga7ikdJCewORDGMfDNfHWRqj9wu26aGcLp3925Wc7Z9D-X_aem_xgyXHXUQvetYoJ3hcDV4VQ
+
+
+
+Sobe a Pele 
+
+
+https://drive.google.com/file/d/1c5SP_7zrfVW9ynDeu-IrvANSBDtI3YRp/view?fbclid=IwdGRjcAWHgmhjbGNrBYeCZGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH1Py-nmK7W9xvGY4uZPip24TY2L3fkC5f6Wf9T3S-kDeAbvomwNNArhBxmPa_aem_UbvJY0ezLde-RBCknOKi3A
+
+
+
+Contagem regressiva 
+
+
+https://drive.google.com/file/d/1BiazWdrAXavlAr4GV31p-TMjje_IJVQa/view?fbclid=IwdGRjcAWHgpNjbGNrBYeCkGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH4M1PtYV-YksUZ84zfiiriTQiPz-uCXHt66Rnfhr4Zp6usVxdRUE74tD0lfe_aem_UbvJY0ezLde-RBCknOKi3A
+
+
+Interistalar 
+
+https://drive.google.com/file/d/1RUS5ttuA_AjCU6NriW6aSuqqPdXDEO0l/view?fbclid=IwdGRjcAWHgw9jbGNrBYeDBWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHxgajHXXNT386yg7rgKGO1QWv6J7wQ-sVjiaweXXEgkkl-vVy6r-Ak4oBlT0_aem_UbvJY0ezLde-RBCknOKi3A
+
+
+
+20.000 Léguas submarinas  1954 
+
+
+https://drive.google.com/file/d/1lG2-VVQlIUEqdmxFegOHVioCPTo5-ySn/view?fbclid=IwdGRjcAWHffBjbGNrBYd97mV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfkXl2gu_J8lzzuulsmX8chD7q2Yr5H4TUO1f_CCSOwO9DbJZ1sTVptXqdiWM_aem_EZ0PQwzlTGW47tcjoeZeQw
+
+
+Con Air 
+Rota de fuga 
+
+https://drive.google.com/file/d/1V0FTIT-4OO1qgZfi6sTaiECYcYlhUFwl/view?fbclid=IwdGRjcAWHg5ZjbGNrBYeDk2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH0BRq8Yq7Dh486kRX39MJPDa1jJvfrj4ZSPj1NQTUm5IiFGlD59i-w2fBRWy_aem_1P06HuOwM6ckm-UcmNgrUg
+
+
+
+Entre o Céu e a Terra 
+
+https://drive.google.com/file/d/1zjsgLJc9D6MUX7Vls_FDcU-DLIRcyWOi/view?fbclid=IwdGRjcAWHhG1jbGNrBYeEWGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH5_FxjW5UVX-6yRpAZXiWs_Xh5DG6MG2QaslZ22SHehlfgRv_bDuVX7T4KO__aem_1P06HuOwM6ckm-UcmNgrUg
+
+
+Instinto Selvagem 
+
+https://drive.google.com/file/d/1ZVCFrLhNbnQ1TllFYJ30kHzaDJnnd1Ed/view?fbclid=IwdGRjcAWHhIxjbGNrBYeEimV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH8YuIJxml-tEg7fdtOpE3_WjAFuUDMsmNLHCgVubn1_WU4MtKOz2TyDcFjuF_aem_1P06HuOwM6ckm-UcmNgrUg
+
+
+Um Crime perfeito 
+
+https://drive.google.com/file/d/14UzjVkVpt0lOwlBUnfMAyLQ_YCN95FB_/view?fbclid=IwdGRjcAWHhNBjbGNrBYeEzGV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf-Zv62KRFBC3890X_pnt34GGDyssxkS1w2t3qwUMinGpnaXZBWGe-GxxG7Sk_aem_Q0HhhfKi7z9RSBgseCjGYQ
+
+
+Série 
+O perfume 
+1 temporada 
+
+https://photos.google.com/share/AF1QipPFKBVqF3mcfGOyMg15y-SkR2VJ3-Wo4p73U3-pcWVhakiPv9mnPXPJ67IYpb-kgw?key=MXFrdHhhZHZVYVpDTnlBbnhsclQ1Q19fcV9pMW1B&fbclid=IwVERDUAWHiPpleHRuA2FlbQIxMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH2y5Ieaola8-FqQ_tDPCRLQ2hboHTtnjL4ydo_eTj2YxN0bX3HLEsBiVxUzI_aem_EaMScqK-I1W2cGLRBplwyg
+
+
+
+Fantasma da guerra 
+
+https://drive.google.com/file/d/1EaiaDtSgIc2CwDvqt7z-vzmL6vCZvdf5/view?fbclid=IwdGRjcAWHinVjbGNrBYeKbmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHxRG4iJ1VxHI18KUwS4P1Kj6gVSVK7H0xT8RI6RgbXdQF4cWrGFf9XdQ8Xm0_aem_1P06HuOwM6ckm-UcmNgrUg
+
+
+
+A Outra Face 
+
+https://drive.google.com/file/d/1ZkxiQ10PSQ454p9NOhApMzgQSVj5YVmB/view?fbclid=IwdGRjcAWHjRdjbGNrBYeNEmV4dG4DYWVtAzEwMABwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHwQQ5rUBsx0JeWnt-FZNO8YZWpxoKGj3V-WwMUcm_h4v5ihSXW7-r2U75Sy4_aem_xgyXHXUQvetYoJ3hcDV4VQ
+
+
+Jogue A Mamãe do trem 
+
+https://drive.google.com/file/d/12xPvYuEwjPTYXE8VXzaWPe6y4qF1EzlU/view?fbclid=IwdGRjcAWHu4djbGNrBYe6wGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH8ZIfVi5D5zR8nwdjAcWmRoZ5Y8MHBOAklfqnPU_5zPmnv2qgNhAwjXsWbvo_aem_zp18Jxe1axYy5wPK6Furig
+
+
+Série 
+Loki 
+1 temporada 
+
+https://drive.google.com/drive/mobile/folders/16ZyGOxem6YCZe2ep49955vLIr6buIlOb?fbclid=IwdGRjcAWHu_5jbGNrBYe772V4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfEmIfGMDT8rS3R9wExrrIQaSj10UNdaIbct6-VV3hxZEuG1mKTHQR7IJJKY0_aem_Q9Xr3rBvZ3kgj0eQ9pHhlw
+
+
+Série 
+Loki 
+2 temporada 
+
+
+https://drive.google.com/drive/mobile/folders/1JT1_qeIORSgna8G_C0Jj9Dzike7AaCSq?fbclid=IwdGRjcAWHvB1jbGNrBYe8GWV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfSLfqiJsQpa6Ktovt8AFWDHMIjw6Z0HK3bt--kvzkQYY4sbG3JzEwQF-x1vs_aem_JLFNHKA-Qpg5v5pN9dzaEQ
+
+
+1911 A Revolução 
+
+
+https://drive.google.com/file/d/1LG0KplCbmTWDZ0GjRuhHlaiPWZcmthvV/view?fbclid=IwdGRjcAWHvHJjbGNrBYe8Y2V4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfsoDNJC7rw1qcg1ripdp7ZC28QcD3hkKi1BK6sB1NfkF6NvNeahbhztxF1aI_aem_a2ipjSU7cMICszeW2Mimwg
+
+
+Segurança de Risco 
+
+
+https://drive.google.com/file/d/1_d46K9MFQUnOYXCP07oiHTM_NYRMyaWJ/view?fbclid=IwdGRjcAWHvJ5jbGNrBYe8h2V4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfVjCBPL9ol4jUdB-WJ4XNDmrR_LQeFn7h8Ly-Y_GJJs32mqsTfv4_RDPVWVI_aem_2Isakiw-S4MQFI4Ctxq3sw
+
+
+X Mem terceira classe
+
+https://drive.google.com/file/d/1cj-oBFcacPJeM9Xa_iPLUp261-Ny9Q6K/view?fbclid=IwdGRjcAWHva5jbGNrBYe9q2V4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfg-LEziDrW0CrM4XjQgs2qC4VzXDsBSP8JI7NFHfZLBciH0TB1Zl2EToEZzc_aem_Azex36eq56Wzvqn2jam1OA
+
+
+
+101 Dálmatas 2 
+
+https://drive.google.com/file/d/1-AYfVX0TQ_iLsONTtQ4lTBkApdZ705wT/view?fbclid=IwVERDUAWHxaNleHRuA2FlbQIxMQBwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH4V9V3DbnWSToNHt2JMc58A83g7SkqxCIawH1FLkWG-sQS6uOhb2S1OsCeqE_aem_6i5ufdwgWrAxe8Ayr44I1w
+
+
+
+Série desenho
+Corrida Maluca 
+
+https://drive.google.com/drive/mobile/folders/1ENvzMCpJb76YwvSZZqpzmAQmbT0Tqe72/1XwmFb78oe5mlVl4JLkWoER3VIhl73YKY?usp=sharing&fbclid=IwdGRjcAWHx9RjbGNrBYfHsmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH-Cj0PhwuBA5ddjpz7SiwBdLigHZuJ_VT9vd5BCuNtXfWnUz1o75pHgI1S0L_aem_cc0CoLrC93OVSSvlBWzagA&sort=13&direction=a
+
+
+
+Caminhos do Crime 
+
+https://drive.google.com/file/d/1mrn8p2nn-oDytW91-n8gIEsZ6CLCzdT2/view?fbclid=IwdGRjcAWJAtpjbGNrBYkCtWV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf20i4h4Rb649zc8UAqT5BWMjVAcV5OOnxyjYSHSixzLsfoXSkY1tDVizYdjw_aem_Swqtbp2xyLRksY_AaoSUmQ
+
+
+Estrada da perdição 
+
+https://drive.google.com/file/d/1CX-rbptr1AdhQvNsP9PQM6aZxBt6ZC1K/view?fbclid=IwdGRjcAWJA3ZjbGNrBYkDc2V4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfJQWvNA_wTCR5Qj0lOv4ZHzCtQ8tw3ByAgCTUGZMAkyKjxZ52A4wfetbt86U_aem_WBP03WDDygYlipN_YX9jBQ
+
+
+Os Vingadores 
+O Ultimato Incorre 
+
+https://drive.google.com/file/d/1ZVo9FVw9ppkbQO9T4_SGx_FFEZbTjs7g/view?fbclid=IwdGRjcAWJA6JjbGNrBYkDlGV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfsyhLS3QFDk0p1vMBTc1VFRUSdMv2GT2YbtddUlcWuapkzvgDltpWkqmDz7Y_aem_xCZh4Y87v-2ZQz9LNFU4FQ
+
+
+O  Limite da Atração 
+
+
+https://drive.google.com/file/d/1aH9Oa4ODXjBhzVqJiT5k7QlfH0SRrnyB/view?fbclid=IwdGRjcAWJBBJjbGNrBYkEEGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHyNKovxBsJ_3NtDr3hA7O1FzQMaS8vn5zbbz1pd0KVZ0laAmbv2g560Vgg55_aem_zp18Jxe1axYy5wPK6Furig
+
+
+
+Série 
+A Noiva Da Presilha Dourada 
+
+
+https://drive.google.com/drive/mobile/folders/1ZQkPS9zpX6MqksxJsVy83tWuv8NBRZUi?fbclid=IwdGRjcAWJBDljbGNrBYkEMGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH4YouS_CGLUYtWa7jIAFBbOqyZtOSjL-wYOSIotLy68IUq2x3VeE1hLqvWls_aem_zp18Jxe1axYy5wPK6Furig
+
+
+
+Sob A Pele 
+
+
+https://drive.google.com/file/d/1c5SP_7zrfVW9ynDeu-IrvANSBDtI3YRp/view?fbclid=IwdGRjcAWJBJdjbGNrBYkElWV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf0ngu5oyjrsYWB8lWr0pfqzAbWns-0kjIpOQsvlx0swosAGL6A8sYDueclCg_aem_u8glDCSMtM29jpHtO-Np5g
+
+
+
+O Sentido da Vida 
+
+
+https://drive.google.com/file/d/1Jk60030WjKQnT029rLBpno9jO0c4H3x9/view?fbclid=IwdGRjcAWJBN9jbGNrBYkE3GV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHzgH9o-sr5-BbH1Vb-c_fJUPqjaM5kBmlOT8MsutxFLccGzgLaQh45MdG3iM_aem_zp18Jxe1axYy5wPK6Furig
+
+
+
+Psicose 
+
+
+https://drive.google.com/file/d/1-jdZCsXvCaOyInPEOIKtKc4rY4myHISA/view?fbclid=IwdGRjcAWJBRljbGNrBYgHX2V4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfgnPjhYVLsmRpBcL35xZrYm9kBZZmzuRNeQJNtYYDSPGlezIZ7cqeilMjO9Y_aem_edEYOf_Mrx1_Kdm4Yub4HA
+
+
+O Jogo da Viúva 
+
+
+https://drive.google.com/file/d/1b57yvUG5qNWRqSyJU9hWpY2kv2M2YHqd/view?fbclid=IwdGRjcAWJBV9jbGNrBYkFXGV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfug3cDxRL1LEcgfFL0Hm2987IyrzHabv3AQjlwuX0n3EZzdD8nsgoanrWMYk_aem_Bb_AmdCj_fY1NEBwRnsEGg
+
+
+
+Smurfs
+
+https://drive.google.com/drive/mobile/folders/1AIdx537KaqHfwaOTx4J_Nub2Ua_xFPdj?fbclid=IwdGRjcAWJBXFjbGNrBYkFbWV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfPvBgxmc0T64kZf7gEVISNT1SmOX2UlekO82sd9v3Naps4h845AOqXvkGEMg_aem_PWFMuBkvriasyx0EShx_RA
+
+
+
+O Senhor das Armas 
+
+
+https://drive.google.com/file/d/1EWOC6pw_tHarnEVGNaHnw5C1ikPZFjhJ/view?fbclid=IwdGRjcAWJBaxjbGNrBYkFn2V4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfYtjVo0XZIR5nVkdZ5W3IBNx35DWAFQ24pX5pZY_QIFF-FPglBqMI0wTCJ7o_aem_GImqB0jH0jo1dN3rLKHf3A
+
+
+
+Jogos Vorazes 
+
+
+https://drive.google.com/file/d/1GMytiTmB-Yhhn-ksAudI8BTIKNAJ3vmg/view?fbclid=IwdGRjcAWJBbxjbGNrBYkFuWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH5nkNabr3eVqIwMMAdElfB_JhTDoqPHjTh1iWRDpg8EpgYZjbQT6cafaCAs5_aem_zp18Jxe1axYy5wPK6Furig
+
+
+
+Carros Pixar 
+
+
+https://drive.google.com/file/d/13Wce_65ojZpnroI8Z184Lfruu4rDukT-/view?fbclid=IwdGRjcAWJFi5jbGNrBYkWKGV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfx1eoYfOw8225myBvAEKvXN4Qv66MXC2ZG6QopUD7dhiUG1HiNlyNgeWh7ck_aem_FwWxpO9GgnKjGmvY8hMDpQ
+
+
+A Divana comédia 
+
+
+https://drive.google.com/file/d/1ESUHUoVtlu2WhG0CPO5T3t7xFWYp6yO8/view?fbclid=IwdGRjcAWJFmVjbGNrBYkWYWV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfoM_0pTHGwcbLE4VWzjPled-SO6GdWyI-2QpjR9mjHThMb0iAm7YHReG6jLs_aem_ZmFrZWR1bW15MTZieXRlcw
+
+
+A Procura da felicidade 
+
+
+https://drive.google.com/file/d/1PMg83KnsyHBnlwO5BedWXbyxgMQYU4kR/view?fbclid=IwdGRjcAWJFpZjbGNrBVTmn2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH8RtxJTMftbqqsV-4kqk74jNQn3FtN8wnC88YAKewifkaJdCamg7QVg74nUc_aem_PrTVrPQyh-zyXjqNf76kxA
+
+A Cilada 
+
+https://drive.google.com/file/d/14Y7AfmzrINaPt9G9RorxRP0VHNs66Uxk/view?fbclid=IwdGRjcAWJGrJjbGNrBYkarmV4dG4DYWVtAzEwMABwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH966CsJB_fwggbb66crOV2i-A0QnRBMyC1T60IXBonwi0_HL_39LvbssbVMP_aem_xgyXHXUQvetYoJ3hcDV4VQ
+
+
+
+Instinto Selvagem 
+
+https://drive.google.com/file/d/1ZVCFrLhNbnQ1TllFYJ30kHzaDJnnd1Ed/view?fbclid=IwdGRjcAWJGxtjbGNrBYkbGGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH_kGPurQci8xIg9sDttFu3V5zVv6iPP9Zkyuk0-Nbl5IlI8j8WTuBJwElj25_aem_wObiO-ct5jQviB2pYtwMIQ
+
+
+
+
+
+
+
+
+
+
+

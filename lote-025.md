@@ -1,0 +1,139 @@
+
+Você é o Próximo 
+
+https://drive.google.com/file/d/1R7QKb1ZXLXsQCY2ooAqsDJXkV2ZzAZs-/view?fbclid=IwdGRjcAWJ8kJjbGNrBYnyMmV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfeSdiL2dHCkOhA2QVQHRKAy_bLendYZSCsNFLyMI141I_ifT9WXh7w6oCpZQ_aem_Z6rrylBlh7luCMM0M6u1xw
+
+
+
+A Odiseia 
+
+https://drive.google.com/file/d/1rcwqlhlCcMOwse2xRaOO3E3jPm-y6IrJ/view?fbclid=IwdGRjcAWJ87tjbGNrBYnzlGV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfddULUgrJM-jxtgCw40JQzQikIX7WcQvOoFitOh4EPJFTK_8CrE9VJhoLv34_aem_HScUMvnoGyh3F0iJmM8inQ
+
+
+Desenhos 
+X Mem 
+
+https://archive.org/details/X-MenTheAnimatedSeriesDublado
+
+
+Desenhos 
+Neon Genises 
+
+https://drive.google.com/file/d/1vG4D6Q0qJH41fpddAx_q_IGn9qndxPlz/view?fbclid=IwdGRjcAWKBaBjbGNrBYoFnWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH69QtQwx-cxU2-XYf8NSh1aUX1K9GVI_8K1407q4Fu7Fw1Gsa6u3ipVmpS-8_aem_wObiO-ct5jQviB2pYtwMIQ
+
+
+Desenho.
+A Origem  Guardiões da Galáxia 
+
+https://drive.google.com/file/d/1km5xx3H1ERsjkNVvAw_AU30rWNSnYBj-/view?fbclid=IwdGRjcAWKBe9jbGNrBYoF7GV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH5PGncq4A5D3d0j5HhnUd4BSMoUfEZcF2P8rLDIC-WfusHsPcV67-2qBBFm__aem_n6uuB6p_BTZpBFMevhRFqQ
+
+
+
+Desenho
+ Carros 3
+
+https://drive.google.com/file/d/13Wce_65ojZpnroI8Z184Lfruu4rDukT-/view?fbclid=IwdGRjcAWKBhBjbGNrBYoGCGV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfx1eoYfOw8225myBvAEKvXN4Qv66MXC2ZG6QopUD7dhiUG1HiNlyNgeWh7ck_aem_FwWxpO9GgnKjGmvY8hMDpQ
+
+
+Desenho
+Predador: Assassino de Assassinos (2025) 
+
+https://drive.google.com/file/d/1GEhnfA6qnh3dyW8saV8ArGiZeycEwSSr/view?fbclid=IwdGRjcAWKBlpjbGNrBYoGV2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH2ysiPdmn-V23RWn_A-vj-S53A0ABji6js7CbfgqvjbJSgY2e-TcIZ0-BdIA_aem_n6uuB6p_BTZpBFMevhRFqQ
+
+
+Desenho
+ Rick and Morty  temporada
+
+https://drive.google.com/drive/mobile/folders/1fCR-bF0WYTpD6YvHN7Bb3O2C0m3tdcte?fbclid=IwdGRjcAWKBsZjbGNrBYoGwGV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfSp6xwgMB5l6M5YXWP071hHYiVi1Mt5CbamzjXo47jN_-POH6x2KHAEZM2z4_aem_bPxHqKgzTEQmxdfRbnId2Q
+
+
+Os Doze Heróis 
+
+https://drive.google.com/file/d/1jGU9cV3FmMJGkiEjdyr2GY7ZJ_pWAeaK/view?fbclid=IwdGRjcAWKBuhjbGNrBYToBmV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfTIlPT0FL-kMW6hYgI4jJK5WbBfQqX6EBt3Ygzw7Vntf1Z_D-X92GhyDKBIU_aem_3FCTSBkKqJitHB3lOklKmg
+
+
+Backrooms
+
+https://drive.google.com/file/d/18dtyLKCun4u2g9glNvN8dNr9ZPeq2jt0/view?fbclid=IwdGRjcAWKB51jbGNrBYoHhWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH2kazs3WKas8JwkWWK8XC9XdLxgUmYsqDAyyzclLnTCM-3r0AK3iSaJDZ1Yl_aem_n6uuB6p_BTZpBFMevhRFqQ
+
+
+Capitão América admirável mundo novo 
+
+
+https://drive.google.com/file/d/11RqzRH7keNF3iawsKa4mSFBO9zibOzaG/view?fbclid=IwdGRjcAWKB9JjbGNrBYoHz2V4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf20ivcoMVbjm-IETHJZiS5_2PvxgUX4jR5bMF4WE4DYu85Q6jG_AwKpmGYF4_aem_PEU80K0h9HXwyo9e9Hd1og
+
+
+
+Fantasmas
+
+https://drive.google.com/file/d/1FLLQFN6fpNIhTVxoavnqk_4gEvjGKLHU/view?fbclid=IwdGRjcAWKCIhjbGNrBYoIhWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH8RP0CFAiQ2ZoEqp7PkZETaapXnG8xrLYSV72DoftfXgFNtBrrjBy-z63CfD_aem_n6uuB6p_BTZpBFMevhRFqQ
+
+
+Fantasmas da Guerra
+
+
+https://drive.google.com/file/d/1zHeRuONF2RCWrHO5d0d--hBGJ5osHPci/view?fbclid=IwdGRjcAWKCKxjbGNrBYoIqWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHxbnNh2Erc8q9mNV9WgH8sq1Kbl9biAGZBnBojF7WpZqe7ZybRXFtLs8P1RP_aem_n6uuB6p_BTZpBFMevhRFqQ
+
+
+
+Fantasmas de Marte 
+
+https://drive.google.com/file/d/1J59V1B94tneDAMNC2gF2KnfEp-jV3dfS/view?fbclid=IwdGRjcAWKCNdjbGNrBYoI1WV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfnNvUICpCodBr3JIT9vnVCfVnzAlEsX_ElohQVK2kxtfGgyFdgGyPfDzKJ60_aem_SLOqvnGTjN2DtmaoZ78OGA
+
+
+Legião do Mal 
+
+https://drive.google.com/file/d/1kx9SbL71pkvM3pbXDgmWzxwhxoQEZl18/view?fbclid=IwdGRjcAWKCWxjbGNrBYoJaWV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfh_RDckJIku5_x_kiT0zkLI1indWZDEIiMzL-GZgWOS_-uY5Y1MO1rYU3pvQ_aem_vj5fOCrJQLqMlYGSt_5ykw
+
+
+Mortal Kombat 2
+
+
+https://drive.google.com/file/d/1EGiE2393f654W1Wvs8kx7I_eoBXJVzHZ/view?fbclid=IwdGRjcAWKCZNjbGNrBYoJkGV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfdZpxW_aJO94bAtEstPR41rdZbK37-n0E4Sg_9ullDZM4sbEZLb-4xS36q3k_aem_gCHOJ3ZPNGiBSRjAq7tGIA
+
+
+O Diário da Princesa
+
+
+https://drive.google.com/file/d/1tQfc5kyTg3_mlhpVAMvJQJUTz-z9ExFf/view?fbclid=IwdGRjcAWKClxjbGNrBYoKWWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH3qgaJoizBki6h6PrhzCFVOyPDDyhZHyOakl8gs3g9-mCj7sAcnm0Nd3WIGd_aem_n6uuB6p_BTZpBFMevhRFqQ
+
+
+O Predador
+
+https://drive.google.com/file/d/1BVLxxXgTkEBMEf_ee2Zn37neQ50UXryW/view?fbclid=IwdGRjcAWKCqNjbGNrBYoKnmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHwf_xWMNnnwGMsPXG6PPwOvRNeZDZFoM6ht0x_59z5ffDBz1kVM0k_kIh1QM_aem_n6uuB6p_BTZpBFMevhRFqQ
+
+
+Passagens 
+
+https://drive.google.com/file/d/1gF6ynDiROoMgiLiHI3xc0eyZYBHDWlma/view?fbclid=IwdGRjcAWKC_FjbGNrBYoLkmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH747LWXMeoQtrKx2rtH0yn5ANiOVFk9m-qqtodqh6Q6Qf-IYW64qtVyph5Jw_aem_wObiO-ct5jQviB2pYtwMIQ
+
+
+
+
+Quasímodo: A Alma de Paris
+
+https://onedrive.live.com/shared?listurl=%2Fpersonal%2F9dbe2ad90b50a5e8%2FDocuments&viewid=7edc6d14-e5eb-4f24-8272-293b0dcaa4ff&fbclid=IwY2xjawWKDJVleHRuA2FlbQIxMQBwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHwdiLd5iXDZYFjtCRnXrr7euXyEKFdUtYOUCSQw5C94a_szRjZU2Zu5zEKkB_aem_8_uNqsdWW_EkrBlH1FXLuw&ga=1&id=%2Fpersonal%2F9dbe2ad90b50a5e8%2FDocuments%2FQuas%C3%ADmodo%20-%20A%20Alma%20de%20Paris%20(2026)%2FQuas%C3%ADmodo%20-%20A%20Alma%20de%20Paris%20(2026).mkv&parent=%2Fpersonal%2F9dbe2ad90b50a5e8%2FDocuments%2FQuas%C3%ADmodo%20-%20A%20Alma%20de%20Paris%20(2026)
+
+
+
+Você é o Próximo 
+
+
+https://drive.google.com/file/d/1R7QKb1ZXLXsQCY2ooAqsDJXkV2ZzAZs-/view?fbclid=IwdGRjcAWKDTpjbGNrBYoNJmV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfeSdiL2dHCkOhA2QVQHRKAy_bLendYZSCsNFLyMI141I_ifT9WXh7w6oCpZQ_aem_Z6rrylBlh7luCMM0M6u1xw
+
+
+Série
+ Alien Earth
+Temporada 1
+
+https://drive.google.com/drive/mobile/folders/1-AdAuzjyH9jvGl-rINi3oAVLWeogtLKf?fbclid=IwdGRjcAWKDmBjbGNrBYoOXWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH5il0J3ruA1ma9GHhg3LHrzeD2ePkhqLRsEiDCvDHgGeMcL03P6rLKv8JKGh_aem_n6uuB6p_BTZpBFMevhRFqQ
+
+
+Alien Earth
+Temporada 2 
+
+https://drive.google.com/drive/mobile/folders/137PGQ60a3jmwJkjNj2gMYWaN_hFhJC0t?fbclid=IwdGRjcAWKDotjbGNrBYoOh2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH7bKIaQMWgtZV5rWr1P0D6NveYutM-r3REMIKfsH5Q8WO_mLuZIxDhk7nEyz_aem_n6uuB6p_BTZpBFMevhRFqQ
+
+
+
+

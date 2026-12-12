@@ -1,0 +1,453 @@
+Dominada pelo ódio 
+
+
+https://drive.google.com/file/d/1d9zGKGj8oxqUTbnhmZAHy6-1TtqYseXR/view?fbclid=IwdGRjcAWEAExjbGNrBYQAR2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH4YYJwdkUuuUh1B81D4eFXMK2H-NBAbMduYw4AWPn9sJaK9nQHYCQCx7Cjwd_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+A mulher que pecou 
+
+
+https://drive.google.com/file/d/1g1yIvPmCgcLJzc2DMnZDb23guGgTi6kD/view?fbclid=IwdGRjcAWEAIpjbGNrBYQAhmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH6cPxIGKWiNWIqA3hOXKqX_31-KNYHC3MUiij-LwQiE-L9e6U7i7U5U5sUyv_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+Três fugitivos 
+
+
+https://drive.google.com/file/d/1BmaTkr_k6lqWB-XedHrfvb9LljnjgMVj/view?fbclid=IwdGRjcAWEAKdjbGNrBYQApWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH9Shx32uvzeDF__Vs8EXiwCIf596ndy1ePpq9HCEo68jDxHVsEvdawD3EA-y_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Space Jam 
+
+
+https://drive.google.com/file/d/11N_1w8IFBwQwi1bj1pejHl2AJ2TPIJT2/view?fbclid=IwdGRjcAWEAQBjbGNrBYQA_WV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH-3k2XkMECYeUWK5Yl0rDYav76Jhp_dxHWz-fhyFS51B4uhC2q9fYVilZM9K_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Uma Cilada para Roger Robbit
+
+
+https://drive.google.com/file/d/1omizacFBTSA1DuKFoSAwF2-otzX-43xd/view?fbclid=IwdGRjcAWEAS9jbGNrBYQBLGV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfEh_oJCW_aI9RyyMzTUYJj5UvG8bIPZ3ScS4mXFuAsP8pZxBmTenfQdNTGhU_aem_kOh-5WH-Hsnfk7zPGcB89A
+
+
+Testemunha Silenciosa 
+
+
+https://drive.google.com/file/d/1IbGoTSJrChg_uOmdhQg5iIaMnScPaicO/view?fbclid=IwdGRjcAWEAUxjbGNrBYQBSmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH4RZD9ZgU3oJ0vjHq2qb-8O12JryM02MU7EbPs7D9PWuyl_jtMffDO0CPOO__aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Um Distinto Cavalheiro 
+
+
+https://drive.google.com/file/d/1MPyQl-xyIwYokcFPTBJjudHLgXf3wRkT/view?fbclid=IwdGRjcAWEAXBjbGNrBYQBbmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH5re1el9vYfouy2XdptI1UKhSZ87lJN9O2utgUMISaTOotsaQnueef_8J3gX_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Fantasmas da guerra 
+
+https://drive.google.com/file/d/1EaiaDtSgIc2CwDvqt7z-vzmL6vCZvdf5/view?fbclid=IwdGRjcAWEAZ5jbGNrBYQBm2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHwOWLjCv2lJbAX9wE8Bfj03SxeZMwCWeH08tVL-x9VoUvmgv41C6oxboCJcS_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Revange Final 
+
+
+https://drive.google.com/file/d/1c8cu6sMWQMDvz76bptAgEBcF9gL9ddg8/view?fbclid=IwdGRjcAWEAbtjbGNrBYQBuGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH6GNtGCLqIYzxnqTNUu3HO0gu-_jud1s7C2HO2-KizFjR0AyoHNWfpWyegv7_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Sherlock Holmes 1990 
+
+
+
+https://drive.google.com/file/d/1Wl7kGKb2ez2gGTcgM87Yi-v-z00ED15u/view?fbclid=IwdGRjcAWEAdljbGNrBYQByGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHykgJ8WX3wpun7VdRwQaMDqR-tFCOiO_HodAn-uw70pigOyIYPpVO0XSQTHM_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+As Barreiras do Amor 
+
+
+https://drive.google.com/file/d/1sa2IGPzNFZocJM5o9tegcBBi3A1UqXNF/view?fbclid=IwdGRjcAWEAmhjbGNrBYQCZGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH8iFgHoDQeKXMOQkqX7HrHxt8Dc9zwxk8R6I7gvIbspvLcG2eYRspFFRck15_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Malandros da Rua 
+
+https://drive.google.com/file/d/12hP1G0N_a5vVCNqasFftsIIu9pT276Uh/view?fbclid=IwdGRjcAWEAoljbGNrBYQCdmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH7PSqOwpVUjD1tldVn8ECIvVrTvxl2aJo7eUpDQuzw3Ilr-16BGMCpKZXqo4_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+Um Diretor contra todos 
+
+https://drive.google.com/file/d/1JOURMl3GBog-skrFk2BBEIW3gX38FeaZ/view?fbclid=IwdGRjcAWEAtRjbGNrBYQC0WV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH-Q39j45brI9ueLRH5RnKqlu5U3o4_3pMghtKKvND5HEyMMkzIQzp51VsxgO_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Gremilis 
+
+https://drive.google.com/file/d/15Wd0Gmvy8NSzNsHXAjLogiGxOZI9agDU/view?fbclid=IwdGRjcAWEAvdjbGNrBYQC9GV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH34fvQwOtOJgrfzqYGuE3UpV4xncmkHzpRZTPOIA0gPZm8vcm08fwxlkUTYi_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Vice e versa 
+
+
+https://drive.google.com/file/d/1grmQfamhrNTSDfe9eL-yhIEDUgR1lpxo/view?fbclid=IwdGRjcAWEAwljbGNrBYQDBmV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfjTjzPCwS_vLPJyjC6RYFiYV6uZdPp2QXEtlDJpc1XqmruKyhDVLy43ssoiE_aem_wqr8i5ZoPDoHayFI9CvasQ
+
+
+
+Floresta Negra 
+
+
+https://drive.google.com/file/d/1O2jnyNpOc3CUD14gEXpydj-e_nkGYIiA/view?fbclid=IwdGRjcAWEA0FjbGNrBYQDPmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH3y-L3cmJsxRl-nPymvoZDAF5Px577MifJcKrjiJ-zdIoS3V3iv3dzbEMiXH_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Jovens Bruxas 
+
+https://drive.google.com/file/d/1QAsmbgy1oWymJyMpVaeEooFtvYuQ_VLD/view?fbclid=IwdGRjcAWEA1pjbGNrBYQDV2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH3h-67OawAMRcA2ZN05BrtLAt96v8xH1rOURTfN66-x_VBNAJyj_6jvL1W-j_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+Patolino e os Caças fantasmas 
+
+https://drive.google.com/file/d/1ipFNNsbwcSVXM3WxUZKej7Uz5273ZLa9/view?fbclid=IwdGRjcAWEA5FjbGNrBYQDjGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHwGoyaWtFeNo-mOxvNm7xRQkcOJic0MFBM7nfSdXRm964yUxMEQI8JJz7p8x_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+Caça Fantasmas 2
+
+https://drive.google.com/file/d/18d7BwAmlhTBlmax3FJFNTF_QZ0cWuN4f/view?fbclid=IwVERDUAWEA7BleHRuA2FlbQMxMDAAcGRvZgFzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR-QtekGQ5fdpqMfEh2maFmn6BGXyAhagWaGbBT7CgXbF8d3H8RvldZI95EWOA_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+Mamãe nota 10 
+
+https://drive.google.com/file/d/1DQjTppAthD_4nax4aaUBjoxZvy_kRq_g/view?fbclid=IwdGRjcAWEBEZjbGNrBYQERGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH-qX7LCHeOUvfmiXMSG_4h7ZBDacq2Q6V4cglR-cpKSwYzUZ2r38uOItvJuk_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Era uma vez na China 
+
+
+https://drive.google.com/file/d/1QX1cv8s5bJqAPgsVV4hdbymTBEL_xrks/view?fbclid=IwdGRjcAWEBJRjbGNrBYQEkWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH4gKsGNUoKsXnCzbSbOEGb-CSTvSxiRVRqAqc_jKUVQltu4ncbnY7yXB1xas_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Era uma vez na China 2
+
+https://drive.google.com/file/d/1lul5jmJZMhH6UGRDzL9_doGOVK2ZQ-Qj/view?fbclid=IwdGRjcAWEBMJjbGNrBYQEvWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH6odY1ZpHEe3aGENpQ8Xxu9wjIrt_sqpIuf7-zWXefsOuNo8lk9Fs3_Xs3yU_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+
+Era uma vez na China 3 
+
+
+https://drive.google.com/file/d/1KHG9JFgJOjZYSDk_1_7ymK8QUJPary8C/view?fbclid=IwdGRjcAWEBKNjbGNrBYQEoGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH8MJ-CWrkt9_ASLusp28xUAeEqHADHQvkKtHzC2pP-bBbbJg7Kg-nerk8_da_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+Furyo Em nome da honra 
+
+
+https://drive.google.com/file/d/14tjMmPP-gEFNyILlv7NWxECLu9AMTd8n/view?fbclid=IwdGRjcAWEBXJjbGNrBYQFb2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH_mXVnzsDu-bCfxag3k2cez-xGr0hS71IWXpR0ceMukSnu2z6mwQVXRDsf3f_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Eternamente jovem 
+
+https://drive.google.com/file/d/1Qtj8B3J6XblZU8J3tqJ8D331Jp-Q6rKb/view?fbclid=IwdGRjcAWEBbJjbGNrBYQFrmV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfvWhheJWfRCyBfNAX5VhESoI1O_2rvin2lUmGn_4ZsNF4FP3I7nF8Jpg6hOM_aem_YeINXfNtqAYkRWxai4NO5g
+
+
+
+Uma segunda chance 
+
+
+https://drive.google.com/file/d/1YnI9RWNdZp1bfb2Olm2vYW5ZfNYAeq_p/view?fbclid=IwdGRjcAWEBeVjbGNrBYQF42V4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfgBJ5abUQpvmBi5G35bHz1-9DeDnm4BxETUzWE3YUWCBl82ts-Gb_P8EdmOk_aem_oStaAtmLWlqWn_-xDF-u_A
+
+
+
+Bandite 
+
+
+https://drive.google.com/file/d/12-S9guUEvCY2vFCd6fNKYe5raTX7ccia/view?fbclid=IwdGRjcAWEBgxjbGNrBYQGAmV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfp0EMSLEsB7RBOzdkYGVu26CsQ2zeoybIP1ClbawddT5b9yJFTfp9fuuvJ0g_aem_AVIPnZk_0t9v_0-RKgdf1g
+
+
+
+Memórias de um homem invisível 
+
+https://drive.google.com/file/d/1HzucTH1YF5l4d-yJNYMNYxESWPwKiaoh/view?fbclid=IwdGRjcAWEBixjbGNrBYQGKWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH59ALIhybYh9dN4m8r9GnMRMh7d9gzYfR-yzcNneN_4IidRu8GC5LbpJf39d_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Espião por acidente 
+
+
+https://drive.google.com/file/d/1f7GplfC82Dc2156i81FwtDOIefIfxDdD/view?fbclid=IwdGRjcAWEBkhjbGNrBYQGRmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH-DtaMUN3YduU_Lurqq6lLRBlETrEyTirgbIP5ORXgLuJVO1CBpcQ9K4eTpK_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Perseguição sem tréguas 
+
+https://drive.google.com/file/d/1BxSwTi7aZxeca7q3SONHM6o2KyssmQBZ/view?fbclid=IwdGRjcAWEBsdjbGNrBYQGxWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH3O8jefmCx0IijpkNx9qob1O0qPzmvJAdXZHoyCsklH-5Q9CiSdaYwSxpnMZ_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+
+Tornado Missão continua 
+
+
+https://drive.google.com/file/d/1EMEgBMDQshUbs98QIY509-zxIFhTcNSq/view?fbclid=IwdGRjcAWEBnVjbGNrBYQGc2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH8q2BRHujrvkpcHelpUo4vc6_AD2BeT0_2bfIAb1bpmAcrJ_f3U4LMwm7spk_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+A Menina que viu Deus
+
+
+https://drive.google.com/file/d/1rNaHsX_V8pm2VsV1Yz0FKVlFn0UJpldN/view?fbclid=IwdGRjcAWEBuJjbGNrBYQG32V4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfcTP-Z68PKbd7NqQ2iB-c_KluzxGNXD_7v_G1vhKErFsQRk99epIhk-dHM0Y_aem_SQ_O-yEP7Z2zqvBfB_AXqw
+
+
+
+O Menino Maluquinho 
+
+
+https://drive.google.com/file/d/1QV9msAMibImJQhi24BcItG-81aCyjxYO/view?fbclid=IwdGRjcAWEBwBjbGNrBYQG_WV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfK5QtnK_EllT4vtfXjSFmB6My4GRujyjActCKnzQpEs3qNZwf2R1r8_xizDI_aem_jJtCohQsDBTwZ_cT-YB_ow
+
+
+
+Beethoven 
+
+
+https://drive.google.com/file/d/1il1W5cGSnIoxuqxWM9i8g7Bb6utQdGcq/view?fbclid=IwdGRjcAWEByRjbGNrBYQHImV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH2jqcL_-MruinPhcN_3W2OZ-vs-RzmOLj1SUn_NxGdhlFxvenGI89ToS000h_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Série desenhos 
+O ministério de Jesus 
+
+
+https://drive.google.com/drive/mobile/folders/1MwUcxsqOF4gd7GO8WcwBy447dniVcTd7?usp=drive_link&fbclid=IwdGRjcAWEBz9jbGNrBYQHOmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHxOIrOrc9gygLsDqgH5jx8zqA7U6mZ9lE-Gtd-spvKN5O_f1mD2xwwIU3sIO_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Desenhos 
+As Aventuras de Baba 
+
+https://drive.google.com/drive/mobile/folders/1VBXcZlA6TezP-paNxCvhC6kPKwPXrkvU?fbclid=IwdGRjcAWEB99jbGNrBYQHyWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHyk7_E1kwHngGy3uFYFcbtujatVJFGYU2BUGwfmQZeMcs3tEXnY-DXD7c0T2_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+
+Série desenhos
+Super Choque 
+
+
+https://drive.google.com/drive/mobile/folders/19MvqrbGIAHmnrgDaGGNjiFW-_3FoVFKr?usp=drive_link&fbclid=IwdGRjcAWECBpjbGNrBYQIB2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH04q67xjcT7aVmHqn7hYzbgJ71sNzhOs8iDSuF_zBb-32XmuStFC8ACsK5Yn_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+Série 
+Esquadrão Espacial Inspetor 
+
+
+https://drive.google.com/drive/mobile/folders/1rkrUmhSe5zrU_d2jn3EMIKp7-xLY6SXe?usp=drive_link&fbclid=IwdGRjcAWECHljbGNrBYQIdmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH63Wp6MNGaboZ9vv12p8d0Nv3ZxV0iDeHfW7DNOpVqeo9I_9qXJJKPQ0CuE1_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+
+Resgate fantástico 1976
+
+
+https://drive.google.com/file/d/174wSQ9FqE-JuRa0WseCe_RyZ-bX1lSLE/view?fbclid=IwdGRjcAWECPBjbGNrBYQItGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH9b5zKCCNilf-wh8tiw45iN5j5Cs1MAObUQgIPNmGCJAKVT412nqneyk8pEv_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+Terror em Chicago 
+
+
+https://drive.google.com/file/d/1ST5vv8j2vauvWE3ikSOYh8PMJ6YP8wYf/view?fbclid=IwdGRjcAWECY1jbGNrBYQJgGV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfh5og7EdmUPscp-_90aAmGJ_B95CXDLkX_IpjlgsW2GMBYuCcwDMGR-lDv-A_aem_WTl68vooUjBGFf-p7cmClw
+
+
+
+Operação Cupido 2
+
+https://drive.google.com/file/d/1BpjmE-uP4o1qbrgmk9kguX4nGihFsIax/view?fbclid=IwdGRjcAWECdFjbGNrBYQJz2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH6ezPIPS9EQO-BFyvDKrCD40P6qXDVIqhSIqmqDzCh9uZnjd5nsSs5X-u2-z_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+Caçadores da Atlântida 
+
+
+https://drive.google.com/file/d/1-Tbfe41iPIiUmLPgjytsu9hKZRDmFGxs/view?fbclid=IwdGRjcAWECgBjbGNrBYQJ_WV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfN3VBXd_MhkPWEPHeLuteAEuVTykdg10T4FbEp7ENn8zJr9P0hlqxKj8InS8_aem_sTfBPVq2rJRhf3mOjhwdZA
+
+
+
+Nós Somos Campeões 
+
+
+https://drive.google.com/file/d/18L1uK1Bx-rcTWNBf77jSpqdEzCm6dwMc/view?fbclid=IwdGRjcAWED_BjbGNrBYQP7WV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHylLafUDJ-IqSDIlIln8ZT0ub29BZBqoUUg-XsffLZ_1Nz2NsbnEk8Mx6RvD_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+A Ilha 
+
+https://drive.google.com/file/d/18f1zxEIhtDWOLymwbHn2TbjmxON8bcAp/view?fbclid=IwdGRjcAWEEBljbGNrBYQQFWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH8ThaW1O6W__QbJIHCkASOaUmXhBBXDRHqJA9Y1M1GeH2IpoHlnIWn0YoETa_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+O Preço de uma Paixão 
+
+
+https://drive.google.com/file/d/1uJ_mpvuB3zz2egXwwdCtKPjuGGmiBvmd/view?fbclid=IwdGRjcAWEEDVjbGNrBYQQMmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH2c3-8kWBUniFONicf6QhEMfUp_9oq-n6Y3ZEUL0uMXLQA_gEqJ82cxFLrMN_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+A Ilha do Topo do Mundo 
+
+
+https://drive.google.com/file/d/1gchQo62K6PpfayXXJNsDY41WwQL3TxtK/view?fbclid=IwdGRjcAWEEJpjbGNrBYQQmGV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf0_wNVdrJqLebSqXhsdSSXv7yxsxvtwPlVvWu-q3MLzN7kGI6lkXLN8r2nyI_aem__6roZG3m_uXq_a-dnHmgiA
+
+
+
+
+
+O Terminal 
+
+
+https://drive.google.com/file/d/1lEzGF6G3o2MXlwr1LazOU8GiSNMRWOy2/view?fbclid=IwdGRjcAWEELxjbGNrBYQQuWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH1i-wNgAk49p0THVu9ws_pK5qKF_ePQ5czxAz1lcAHk0JFHReSxAdJfdwX4y_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+
+Os bitutinhas 
+
+
+https://drive.google.com/file/d/1ISFXyrButjUqJFG1LAgnWLNwDkUla6a-/view?fbclid=IwdGRjcAWEES5jbGNrBYQRLGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHxxqFZISEokclcrgxCnF2MNsL-uTb2DuVAjK7I3b9Jr3Mza6vGl4st_o8zPy_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+Olha quem está Falando agora 
+
+
+https://drive.google.com/file/d/1d2w4MyBxJZvkD_2GJQvpAK6_3KNE8HfJ/view?fbclid=IwdGRjcAWEEVBjbGNrBYQRTWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH8OVAqMEidMfSquU7Ek5IvcJ32Z6wLMioPtaLSAgeCKzKu4JWnpXvAK-q0yD_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Olha quem está Falando 
+
+
+https://drive.google.com/file/d/1_8yjDp1ubKRnfT9z5A3vfHs9hAUC0-5K/view?fbclid=IwdGRjcAWEEW1jbGNrBYQRa2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH1Y3ROwGGOCd1yA3g7j6pHjmrZ3SBVz1eqwkGornBItGfkahxNWvlBUyddfA_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+
+O Que vocês fizeram no verão passado 
+
+
+https://drive.google.com/file/d/1LOqvuqIunbRaYFLHoFZnAHiWDct-BoSr/view?fbclid=IwdGRjcAWEEZRjbGNrBYQRkmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH0g0EIpn61QOtkumifToU-dUfqvSD35gP4vTuNUoJK5cwZz3dupgNTla0WbW_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Eu Ainda Sei o que fizeram no verão passado 
+
+
+https://drive.google.com/file/d/1mLO5ZwBTMnw2U4AVAHwjrZb_WNnDPu31/view?fbclid=IwdGRjcAWEEb1jbGNrBYQRu2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHxcZPbR3A5QUuo_xIxB3WlZ7zIhSHsn1i8o66qrYOpbrJ4XiY_WCuJ5bGO2W_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Eu Sei o que fizeram no verão passado 
+
+
+https://drive.google.com/file/d/1lW0H5OPKNA3UOrfIL-sY5f9FTnBiApru/view?fbclid=IwdGRjcAWEEhJjbGNrBYQSCGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH7fKVZfrK37jmXFgC1OzN4bvZUtCf7PGBnjv_FqkJtO978ElKwaY7eukbqGs_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Coração valente 
+
+
+https://drive.google.com/file/d/1zOX2UcYHxSm5_FBowR99fvi6NG39ZpvP/view?fbclid=IwdGRjcAWEEixjbGNrBYQSKmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHxVFzbOIi1TVwQwh2EMwvsuLvGLML6KtNVhdnrd4altgfPw9eOnQtT_Ges27_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+
+48 horas 
+
+https://drive.google.com/file/d/1ySON-vLQ_NrRptXkIDVrPsoUUiAGMoRw/view?fbclid=IwdGRjcAWEEl9jbGNrBYQSXWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHwa8fkRTs4qcM-8K4XJmXByFWBAOeVZNgQ2OkS7aDf1yjwVEcfCj0xWSq-gj_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Expresso de Van Rayn
+
+https://drive.google.com/file/d/1yMZssFDLToaaNMlhIzrj4AM_ix8l9s3V/view?fbclid=IwdGRjcAWEEo9jbGNrBYQSjGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH0FvZ_YOgJuqnSsSCAVAlIK8hOWcy1sRXEICs1lKSU7MBTzOame7ujJYdfsq_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+O Show de Trumam 
+
+https://drive.google.com/file/d/1oRgDn14z8rx8WoF-fJKTyaVi5yAajtBI/view?fbclid=IwdGRjcAWEEsVjbGNrBYQSwmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH6f2YFD0V8907DGgv5B05g0G4fPnL8FQMZdxRDzfV18urBE2V_nsPuZ16UT5_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Os Jechesons 
+
+
+https://drive.google.com/file/d/1E3nuY6xTYk2RPM_6o6q2pl0pUuUeQFsk/view?fbclid=IwdGRjcAWEEudjbGNrBYQS5GV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH0rsL1GDR5eb8I_35jLzNykmQZ8GMyUSOrm96dZLeMteKn-WKmnN1KeTejUX_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Cadence o compasso da vida 
+
+https://drive.google.com/file/d/1dSIf_XKxmc_e8W5fmcO9SLYJxbzUIVoI/view?fbclid=IwdGRjcAWEEw9jbGNrBYQTDGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH4zMR6rBAc5D5F2X5GtJWek7M0JVCOBRbazjgc99OmWp_QCPr94HOIU6FpSc_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Tudo por Amor 
+
+
+https://drive.google.com/file/d/1tuOvxFIhqbkUcALYjjrYwqRHevIZtfWv/view?fbclid=IwdGRjcAWEEzBjbGNrBYQTLWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH5wxbsgkzbch_MyuMdHgH6IzidDWNRInro5dWVPlSumGMqOhmfZ80zN7o4eH_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+Parado no Tempo 
+
+https://drive.google.com/file/d/1-GEErH4jtm2Hy63J_FwmKz8DKvlUzNTs/view?fbclid=IwdGRjcAWEFHZjbGNrBYQUdGV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfse7hUxI1_ZU3vEy2mPnqhrlQVA6pi2hDWkUf8uBiOX03t8SuyYSC9IRea7E_aem_Dr9YI1AiF5_xasLSitXDZg
+
+Malcon X 
+
+https://drive.google.com/file/d/19maYQomAViA9ubhKlPLWA_C7frTOBzMk/view?fbclid=IwdGRjcAWEFJJjbGNrBYQUkGV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfhExsgzR7E5d4mwmL419H3e-twXMnK5lZSycAU9XDwRJ85AsbaqsZoBcZu6M_aem_B7QhP2XmTcJ3e0I2mBROtQ
+
+
+Free Wily 
+
+
+https://drive.google.com/file/d/13m9kXmo0MfwyxY-OMvQckH5L84YiaI6p/view?fbclid=IwdGRjcAWEFOBjbGNrBYQU3WV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfiEAXByKfL-8Q6m0tY1EQqd-Hq70naQUaTZKsLDD9lcen9R_Uby9KUntY9PM_aem_0EV92cglVnMgBgKQB9fKXA
+
+
+
+Força Área 1
+
+https://drive.google.com/file/d/1n4mS5OHD94COc4x8fXb7SMSf1BaTcgei/view?fbclid=IwdGRjcAWEFW9jbGNrBYQVbGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHyAeoKril0ENqVqHSSK7vnOGT2N7Cgrnna9zM-bd0g5SLM-FBppJfrJN5eXt_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+Nós jogamos com os Hipopótamos 
+
+https://drive.google.com/file/d/1p4WlZiGJWZNWJwVS96WwEugnDgXA_1g2/view?fbclid=IwdGRjcAWEFZNjbGNrBYQVkGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHzBhwH38-e7euINumNX1Gk16uO8AzKeZzeOLc7OD_C4EaEDDnCJrmU9NK_BN_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Bad Boy 
+
+
+https://drive.google.com/file/d/1BvrHNXGKEaR-1YQ1CtFnq7eS65SwL3Aa/view?fbclid=IwdGRjcAWEFbdjbGNrBYQVtGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH0NRj5fZa6s9BtJ8Ik60J9JqSjH4sadDfoJwOZJ0R8k-SysbnLkE8rXQ6lMh_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+A Fronteira 
+
+
+https://drive.google.com/file/d/1K-jKfj0EnOeeBzXgzNk7hqQe9gaqsjWb/view?fbclid=IwdGRjcAWEFd9jbGNrBYQV3GV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH93mdqzzVgpEeJS91b13mxZLNGaFrc4z63RedL84okIC9hfjGzen_jTk-Y8p_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Nunca sem minha Filha 
+
+
+https://drive.google.com/file/d/1AihCSfhN2H_AwVaj3VNBc4uvusEvqZUG/view?fbclid=IwdGRjcAWEFhZjbGNrBYQWE2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH0Zh4Z4aa91-4H7UcZsU8cE4-vpthg0xiK8bHyjcfOjh7U7UF2TPT1YaqqyZ_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Central do Brasil 
+ 
+https://drive.google.com/file/d/1Eug5HnujdT5C6ORonKt3PeOpNXVTgHwE/view?fbclid=IwdGRjcAWEFj1jbGNrBYQWOXBkb2YFZXh0bgNhZW0CMTAAYnJpZBExdzZRZWN3QnNBdzc1bmZoS3NydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR5ws2PUD7lBW49a6k9qHsRMClM4gOrRYJq8HkQP-q0z8g0jPF40rbUOy3kNlw_aem_YKhaw6FhE5IU74gVxfLaFA
+
+
+
+

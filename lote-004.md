@@ -1,0 +1,593 @@
+Filme 
+O Profissional 
+
+https://drive.google.com/file/d/1q8VAR8QiJIC-rIavJUsXTjM0fyZBVxkE/view?fbclid=IwdGRjcAV2Fr5jbGNrBXYWe2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH3v1pCq8-XWO5dYvPoLIWR09HR0C4ejyOi5MUxyQQbetlQ84I5DpFl3V-O5__aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+Filme
+No Google fotos 
+Obsessão 
+
+https://photos.google.com/share/AF1QipNHV7tnZNVcYqWAO-E1FLV__WUz-qVbiIKS3wSh93FyphsiCTZ40e_SPFkHgNxzFw/photo/AF1QipOIwhEEot4QW2wBuM46doArnqzSNkbJ2vBl40s?key=Y1B2QUlJRG12OHEtbVVMNmRoaXhGRC16OS0zNFdn&fbclid=IwVERDUAV2Fy9leHRuA2FlbQIxMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH_tcjeTl2nnyybG_cucg0Bb6VEgm6FNUdIQt8mFRgoznvFh5qoBiYwa3shVv_aem_RNJCbsXfzj4PK1WQRNVY5A
+
+
+Google fotos 
+Série Band of brother 
+
+https://photos.google.com/share/AF1QipOsrEKWItBVE0Rtp8bMVm-j6hPdJqimo5Ctr-VBYh4cyCsWV0mQQzhs31gQjUN4xQ?key=cFQtR1AxZmt3b1pxbTY4VWQyT3Zpajc3bWx3MTJB&fbclid=IwVERDUAV2F65leHRuA2FlbQIxMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH72wPNGG20-dtRS8qU_i3bZoNwdwvlquRxfN1uCvibIRgOQB9ye_tG1aLF7v_aem_Yon0-omiLw9dOXt9lX46cA
+
+
+
+Documentário 
+Apocalipse now 
+
+https://drive.google.com/file/d/1TwOcaUfyE-FjDxeLwRcqW6ehNVMMaUFD/view?fbclid=IwdGRjcAV2PGFjbGNrBXY8JWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH5aiLyO1ca27IZsISx_Oq2niziuHRUVf9iRehKL67XQRhL-j4GZunEX1PrXc_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+Filme 
+A Queda 2
+
+https://drive.google.com/file/d/1p23F-p8-dZlqBJ7yvbaPjc7DWpjjbR13/view?fbclid=IwdGRjcAV2PhhjbGNrBXY-FGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH1MS3IWhALLLsStGlAceLQOVdzy1GUnT_qvI19prAQl-mTcLqA3Ql2o2OpEh_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+
+Filme
+Perfume 
+
+https://drive.google.com/file/d/1GYsqvHFB_vuD37cyyBaVtPZXp5qrSdMF/view?fbclid=IwdGRjcAV2RARjbGNrBXZD6mV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH8TB5TOHBRrAyeAyL64DsYgudGjZpAeL-8UhW_Mg49RWPGaclZuMzPObmt84_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+Filme 
+Falcão 
+
+https://drive.google.com/file/d/1l1g8IOyBCkeXi-fpuQabjJfUaUgQR7vm/view?fbclid=IwdGRjcAV2RERjbGNrBXZEQ2V4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfaIweyO1hh3arMBGADz9WlzyqKV-VjFz9AwylBfobGPGrynb2NItAdjeH4c4_aem_XKwhtbG1FYWM0Cc4MYv9uw
+
+
+
+Filme
+Tartarugas até lá embaixo 
+
+https://drive.google.com/file/d/1UICdhSWGROfQ2SG4a3ZiJ4UJNJ3v5tkt/view?fbclid=IwdGRjcAV2RYxjbGNrBXZFimV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH3I56ts7jqt8uN2PeUOhGe2shXM54ywa03j10UbzRxMC4sDgLkFgfjd6QBXj_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Filme
+Bom Gigante Amigo 
+
+https://drive.google.com/file/d/1QTqU7Te1sJoU0fAA41VcQFsTYOgiBqOb/view?fbclid=IwdGRjcAV2RpNjbGNrBXZGj2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH4IVcJ9V-WbgSnciCF3RMYYyw5IkCVwn4_2SzM8N5_kAQ4Z43nq2mx2nGVCo_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Filme
+Mississip em Chamas 
+
+https://drive.google.com/file/d/13awVq5YMxqEGFCtBQKSV5iZyDVvP1oBm/view?fbclid=IwdGRjcAV2RwxjbGNrBXZHCWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH3j0ZwkyZHhuh7tPqBQ1v7qQDED-2ToFCpuexR5F-MpSMya6KfQALFbrSz72_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Série 
+Habeas Corpos 
+
+https://drive.google.com/drive/mobile/folders/1EAHfSs6RXxoCcUC_5_W__GivMA2iyEdB?fbclid=IwdGRjcAV2R9xjbGNrBXZHwWV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf1WtmXGc3tHxN90xt0p1aBByldpcC51n38V_3TkfEgmr3_i-geWOegFvw3iA_aem_HD9E8dtpBl2qaJqrqwQ94w
+
+
+Filme
+Os suspeitos 
+
+https://drive.google.com/file/d/1iVrx50_0BXZGxLYI1KbIRfwUuhfGYjHY/view?fbclid=IwdGRjcAV2SIZjbGNrBXZIgWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHyWnas3Ub1O_WF-h1NH3EUan8vHzg2a7pKwrTaWEqIDasYk_ZlZRfWjSP-eb_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+A Letra escarlate 
+
+https://drive.google.com/file/d/17hXkUcVacpj2y9kMWm5Tjvl5y_6XRFKM/view?fbclid=IwdGRjcAV2SO1jbGNrBXZI62V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH3YRfkPn6uz9u7F9AqIfV8mkLyYlxpmuWJczBw3KVoWGoJTZ0hp1Ezou7nCQ_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Filme 
+Janela indiscreta 
+
+
+https://drive.google.com/file/d/1Olr1PtwqcnkYWz4pKnUNtnnGjJqQMFT-/view?fbclid=IwdGRjcAV2SRZjbGNrBXZJE2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH3UE2uCyQuLS7finRyczKd5j92z8Dh_U_2Or-TJwxqibf_OR2rKKyx7tOgse_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+Filme 
+Aprendiz sonhandor 
+
+
+https://drive.google.com/file/d/1nHMJ7HaoiMSB1GjgQ1EeLtqnj7Ty053_/view?fbclid=IwdGRjcAV2SVljbGNrBXZJVmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH5-B8Ih6BJNwGihMALV5mYpuA_CJXeUunFTIsglypNsPFpqlOc-xY4ymSbtG_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Filme 
+Os últimos passos de um homem 
+
+https://drive.google.com/file/d/13hFj4r-63TO8LKkJ5XxuaPAGodLcLrK_/view?fbclid=IwdGRjcAV2SbljbGNrBXZJtWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH8su5woLXldBG2Y8bYUZZTyjhvyPiHHrfJ3YajPIJGyI81niF8UzJgAKNi6Y_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+Filme
+Lion Uma jornada para casa 
+
+https://drive.google.com/file/d/1KyqZ038YIpJEU4jFZte_DqJY3fVpOuDK/view?fbclid=IwdGRjcAV2SgpjbGNrBXZKBGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH9KxjRpVA_eTiwqxLa5egaeAV-kysz1_9miO2Py-3srjfKK74nCsl9oTMpV9_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Filme 
+Até às últimas consequências 
+
+https://drive.google.com/file/d/1ypqjlRVycXNnrXqto_OrXAP4EWRaCKCd/view?fbclid=IwdGRjcAV2Si5jbGNrBXZKK2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHwoRgtrCPKtF6V9LX57rLUgrrHnKXbw91dkFObp0FCb_KiJtoo6EIcxK4y6v_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Filme 
+Fogo contra fogo 
+
+https://drive.google.com/file/d/1PBGsRlQbOtgL_XVlXUlElR8K3aBtQ4yT/view?fbclid=IwdGRjcAV2SnVjbGNrBXZKW2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHzWYGwt97KquFXkv-__uKEN_NuMsLP2TB6VCKsv6MgBsC-gVvsg5YbnI6avQ_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Filme trilogia 
+A Colheita Maldita 1 2 3 4 5 6 7 8 
+
+https://drive.google.com/drive/mobile/folders/1i-bBooF3yZS_a1l6v15wk0gmxffTNRaL?fbclid=IwdGRjcAV2SttjbGNrBXZK1wEdoivfOmlHseCJQuGQEHVSgNk4_jQoYEMU5BasvjheLLX-v_tcnxEISAks
+
+
+Filme 
+Incêndio 
+
+https://drive.google.com/file/d/16wNu9DH_8LbpwUqX5Ju5UzpAugo-A250/view?fbclid=IwdGRjcAV2Sv1jbGNrBXZK-WV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH1OWSWvNSkuMeTcpOg1dlomn_N9020PV24kgAsBAbOrIUNFC0SN-_Nwuq0r6_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+Filme 
+Dúvida 
+
+https://drive.google.com/file/d/1IcjdbtyMRQBqrLifj3jY0a-VLTAc1RpX/view?fbclid=IwdGRjcAV2Sz5jbGNrBXZLO2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH6UU9tZOwuT_juPPh3bbTcur3NiW2LxNGaAcOgeT0M8xh5IaGXpV8HsNP0JP_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Filme 
+A Dália Negra 
+
+https://drive.google.com/file/d/1a70gJaH5TX5zilWuoVjNgHogmas-F2G3/view?fbclid=IwdGRjcAV2S2pjbGNrBXZLaGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH88DSWF1UBHPU3ACaLsS1--_STUIRX2jYLOwD_DoDSNll3ODj3pmdIA8xYm4_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+Filme
+Hitchocok
+
+https://drive.google.com/file/d/1i29muk37F9WqtTZF0H7cYvSGhcRU12MQ/view?fbclid=IwdGRjcAV2S6NjbGNrBXZLoWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH_D-mFYEwNgAjh2Tl9aVdrvxPLZI9kR0IQujLQR-j2nyfEiPlaxaaQ-hnbQC_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Filme 
+Comboio 
+
+https://drive.google.com/file/d/1OlTTrQhWvsfv7tE8VzPuKQ6De__S_4Qp/view?fbclid=IwdGRjcAV2S9FjbGNrBXZLzmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH2i4ChXEPKJ6_V9VqHfIk4TvM-R659Rkrxg0_sgPXzGKy8uRUhIUs0b7S0w5_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Filme 
+Sexta feira 13
+
+https://drive.google.com/file/d/1C29Xq_AaOCXEjz6G3--LErXUkvaAabla/view?fbclid=IwdGRjcAV2TAtjbGNrBXZMCGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH6Fgyi_ugmyzxMAbUT-u_39H7ucXDNooaIBCCrfb7oANgbYPLY0xPs72KrxE_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Filme 
+um corpo que Cai 
+
+https://drive.google.com/file/d/0B-0RhFm8bRvCYkxSRWZERHZXczQ/view?fbclid=IwdGRjcAV2TENjbGNrBXZMQGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH1NOntq7vmmx1_Qn1NoNxVzZQIPvJsEgqZioKhKw9a2EMIJitBqoVc70bL3B_aem_06CAk5DkCEeKv-UI4dxBfg&resourcekey=0-JUFdcWtDZ5olUECNqWQHrQ
+
+
+Filme 
+O Que será de Nozes 
+
+https://drive.google.com/file/d/0B6UOnALGOJOcZGJCd1VuTmdMQkE/view?fbclid=IwdGRjcAV2TG9jbGNrBXZMamV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHzMhDfCPwpcaBQXgO0-XGrkadZJZKejWtnIo_iyZVAgOfCignNLGzWzAg4os_aem_06CAk5DkCEeKv-UI4dxBfg&resourcekey=0-uwGRKK-6o_4Mv8rxJF21tA
+
+
+
+Filme 
+O Resgate do soldado Rayn 
+
+https://drive.google.com/file/d/1G5xfkf1JFCJRXDiyq7W5PuILUppx84aR/view?fbclid=IwdGRjcAV2TMNjbGNrBXZMoWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHz4PfUcfogesRg0WbVs5dXqKQVJleRhFfN9VkMepW5EH8xzT4k7qkBS7bwSW_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+
+A Juventude 
+
+https://drive.google.com/file/d/1bouyRhhb8wvFt1PMu13RhNUsp_zThYSi/view?fbclid=IwdGRjcAV2TPBjbGNrBXZM7GV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH7pw3n9O2p0_7Haj0zD8A8O-To6ueNptgHsXt0lVS0CIyl5TiuxlcWycpMbC_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+Séries 
+Scooby-Doo 
+
+https://drive.google.com/drive/mobile/folders/1rEUQmIV3B4jlGeUaC3Wo__f6gkSt8sKB?fbclid=IwdGRjcAV2TUJjbGNrBXZNPWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH0yCb8AMl6Qgbh-jYhXhM4XWFnKBMZAmQKzGpZtac9SlKh-N-CyAtb3-fH_2_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Filme 
+De volta para a casa 
+
+https://drive.google.com/file/d/1X0DC3dkVIytSQVMYMulbubx--23l7Ljj/view?fbclid=IwdGRjcAV2TXhjbGNrBXZNdWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH1Ji8wrGm4uXR3Rj0RG5I-wx0E4cb7lB6IpuDbvkhA9TxPPKBQEa_Cgvunwy_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Filme 
+Clube de compras de Dallas 
+
+https://drive.google.com/file/d/0B5RDbSaeXYxVQ0pNNUxNdjZKaVU/view?fbclid=IwdGRjcAV2Tc1jbGNrBXZNyWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH7Y-sAgfBz4wSbDjRdycbEWOUZ8a-oF1qOYXpuTlmsnVT-5RHr56jMLjek8F_aem_06CAk5DkCEeKv-UI4dxBfg&resourcekey=0-QQWkdvOoHkqgdrKGcJ8kkw
+
+
+Filmes trilogias 
+Residente Evil 
+O Hóspede 
+
+https://drive.google.com/file/d/1LwEKcREKAbWPWQeq6kLnjTio_O9DuQMl/view?fbclid=IwdGRjcAV2TkZjbGNrBXZOQ2V4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf7OXv5tb8F08YBhsb3AbDXbrHnZR88UspJ8kIKhJbD-7xr8lq5Mrf2FqFn-U_aem_KkKxnoH05ziCXUMf_4e0BQ
+
+
+Filme 
+Residente Evil 
+Apocalipse 
+
+https://drive.google.com/file/d/1h2lTBjMT1b5L4dq5lz_8rOYUDiAAsfr7/view?fbclid=IwdGRjcAV2Tm5jbGNrBXZOamV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf1jAMqBe7ONNtE2e3MszzAYZdpkt1S6qBNPpY1oq2xwO6bbpEvE0h4QOIc20_aem_Xm6NRoBK0g2KIGXKNZlR3A
+
+
+Filme 
+Residente Evil 
+A Extinção 
+
+https://drive.google.com/file/d/1jBc0FwQkxbqdfqMe2KlPyEUupv20CbVz/view?fbclid=IwdGRjcAV2TpdjbGNrBXZOk2V4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfr2pzLw4L4FLu6qFaKMEpiwtnnjeIymeqyRhb5fBW_kQMTt8NCJrxXpq5jnM_aem__UuUP-vxd6A9g1-27dnnPQ
+
+
+
+Filme 
+Residente Evil 
+Recomeço 
+
+
+https://drive.google.com/file/d/1PN05VYRrsPY0mGriGU5UUdeMkJjVK2OQ/view?fbclid=IwdGRjcAV2TspjbGNrBXZOxmV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf8StW4aYXYo81YLZVQzDTtHORdqoEG8WuEsVkDqjukcCnRlbN_In3lGPkNRU_aem_NqZWVcP_H-i3iQYYAaqikw
+
+
+
+Filme 
+Residente Evil
+Retribuição 
+
+
+https://drive.google.com/file/d/12IWVpgTs3Qv_24aIz4rRBdxGfChoMqDu/view?fbclid=IwdGRjcAV2TvZjbGNrBXZO9GV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf95CaeYciAkaRlJA6VOCD3b7GCX2TW0BNg1xLbOEYQjq_cl5s9epe5jAnRdc_aem_vx20vyjYwGc3MtTiCqkyWQ
+
+
+
+Filme 
+Residente Evil
+Bem vindo a Racoon City
+
+https://drive.google.com/file/d/1563s6ByT51W59x2LfgU417KQGSNReo42/view?fbclid=IwdGRjcAV2UAFjbGNrBXZP_mV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH3K9oL0GCseQSTcln7wvrqyvx6NoOOmJ5Rz-YuZ0lDBysF4vv65NH1-IWQIW_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Séries 
+ShamdownHunter
+
+Primeira temporada 
+
+https://drive.google.com/drive/mobile/folders/1w9mAcen6EMGTsyWDn9WYs7VNUWHlyAef?fbclid=IwdGRjcAV2UGBjbGNrBXZQUmV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEffQjgIRSSvKcgypuGJjIWi7YB3nh-WQaXIDO6kLnGp9SlrUw4Fo88gIHk_GA_aem_EDy93HU42CD_0Wm-BEPr6A
+
+
+Séries 
+ShamdownHunter
+Segunda temporada 
+
+https://drive.google.com/drive/mobile/folders/1B-jw2qwBhCmJl9o7630Mr15F-I4XLnll?fbclid=IwdGRjcAV2UJJjbGNrBXZQi2V4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfqY88mVuNHE7XZbGmU4_I8KPdrkcyDVPqAAJRKP0mSHgJnqCE7QwbKBqyGTc_aem_tcYDioNimULGl5re2UPbAw
+
+
+
+Séries 
+ShamdownHunter
+Terceira temporada
+
+https://drive.google.com/drive/mobile/folders/14qY5zzkYop3sJG1q_RS-Wv_ni7ibRGmT?fbclid=IwdGRjcAV2ULljbGNrBXZQtWV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfKf8VN45JZ2djH6U30vagPCkPr_HsGV375J2x3jhTRxW6N26vE5G9yTbEySk_aem_RykARVw-50ildOmlGX7ofg
+
+
+Filme
+Extinção 
+
+https://drive.google.com/file/d/12H-avNyV6JN75Oufn7i2wNCNamPwZDkV/view?fbclid=IwdGRjcAV2UN1jbGNrBXZQ2WV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH6E894y5DMwLg5G8tsev2SwOn_Ham0jJ71gdeVKyscXSPsvD9SGXWIwyDCmI_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+Filmes 
+Guaiola das loucas 
+
+https://drive.google.com/file/d/1Vx7tLt-uTTrQIx5CuNEzJ3JM-psAXlCf/view?fbclid=IwdGRjcAV2URVjbGNrBXZREmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH0yPrMctiSO_4x5MWduKMSAFTqdfUShRMyJjGIo0BgxnkIF0Mg33mPl15wW-_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+Filme 
+Toy Story 
+
+https://drive.google.com/file/d/11PXwTQ6mTeGOYljIO9uWLL2pm25KxgN8/view?fbclid=IwdGRjcAV2UTljbGNrBXZRNWV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEehbj_KFo5gFr3m3T5LsnrK9BKFE4mhk_7IIXEMWQwtU2u5sLQQwyWnkFmvgY_aem_xM7Nb2G3DEbGadB3MNHDHA
+
+
+Filme 
+Gente como a gente 
+
+https://drive.google.com/file/d/1v2T1GY1VPDsMB7OcQqWj2qzHq0xvWT1v/view?fbclid=IwdGRjcAV2UVhjbGNrBXZRVWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHx6Z3ZctMjlE8U3cBGhsXZWpUXT8zsuiv4vkZlvYQ62K4tPRuOtN-xOoLItW_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Filmes 
+Valerian as cidades dos Mil Planetas 
+
+
+https://drive.google.com/file/d/1djbyk1mfhLFYnyQTf3pSw4LnOxICTb73/view?fbclid=IwdGRjcAV2UltjbGNrBXZSWGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH55bOWSEFDpWKR3h-wfdVI7fCZZ_VmGT86qfVF90mTsSDvcl8W3bNmrqvCnG_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Filme 
+O Infermeiro da Noite 
+
+https://drive.google.com/file/d/1GvJBLz6WW0O2H_tSAJEGAagKPaLQPlXN/view?fbclid=IwdGRjcAV2U5tjbGNrBXZTl2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHyaetDCd_FQUhWCpBKeO42roZbCHeF2Qkk8fUNLH2dFyRuR11R90LgOxYjWl_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+Filme 
+Os segredos dos seus olhos 
+
+https://drive.google.com/file/d/1bcKurGAqfDi3flOym_uz1RbAX5WIbH-4/view?t=1&fbclid=IwdGRjcAV2U-pjbGNrBXZT5mV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHysjzMPTwnIMBaxwmbYPG3Z7HXFJY9crqFHL-wIJlAeB3qVF-ZU5l5bObTkt_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+Filme 
+Convenção das 
+Bruxas 
+
+https://drive.google.com/file/d/1ZsWQn9SG_v568iKcLtX-tUM4BCHTh7Jm/view?fbclid=IwdGRjcAV2VF5jbGNrBXZUWmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH4rKUT1ZIL98-CgxpBHPEwmDIk19Jr-MPNRgjGXSep7QuCya65Mmm77ZL_k4_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+Filme
+Sexta-feira 13
+
+https://drive.google.com/file/d/1OBTGd15aFMIj6TVl_j7zb3gmeQCnEo2T/view?fbclid=IwdGRjcAV2VMljbGNrBXZUxmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH9qYPJIslHCNdKP23SSTsDjhNML684bDpRIR-G8s5EGAR9wuDOBcd2KgkMEH_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Filmes 
+Sete faces de Lao
+
+https://drive.google.com/file/d/10Fytxx5huFjPibBVSnq-wKAzDh_F233y/view?fbclid=IwdGRjcAV2VRljbGNrBXZVD2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHzlIz2fcnIH86SSiNFn7UuICtUWvMgLCbBb_0t_hWZl1DmVwXpatS4YlQFpU_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Filmes 
+A Noite dos mortos vivos 
+
+https://drive.google.com/drive/mobile/folders/1MnzQieNVaeCJ1NtmJvSpFw1QworWawTb?usp=sharing&fbclid=IwdGRjcAV2VUZjbGNrBXZVP2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH_v5o1KUBTDnGvry0su-9t-07UQoMhOdftcaY89g5FnEFCIIL4EBl4GcO8x7_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Filme 
+Desaventuras em série 
+
+https://drive.google.com/file/d/1t5DB8K5I5wq9joxah5oaN6-djMuoO5XX/view?fbclid=IwdGRjcAV2VbZjbGNrBXZVtGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH26HmfZyEtAev0At65os4WpODZRqavKRbrnXf9JY_NsHcuBwpWvJVMQc5URi_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+A Profecia 
+
+https://drive.google.com/file/d/1ZVcTjqdMWh2zLUOmivuWmTauKU9s-fD3/view?fbclid=IwdGRjcAV2VdpjbGNrBXZV0GV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH750udAp8DJWxl456i-OmFsoDd6BRLhsWe-gHOxGeM8XZmvBs2cfpogY4bPB_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Filme 
+IA inteligência artificial 
+
+
+https://drive.google.com/file/d/1zhbeO-OBVA0XPlv4sVh5jaWJoSVimygJ/view?fbclid=IwdGRjcAV2Vg9jbGNrBXZWDGV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfL5DbzF_0efvEMurUggyZufNGZLxJG3TD2FwfrxAK_uiTHndAbSvsF4e0KXg_aem_W2bFMR5cHZ_7qsYJCwipgQ
+
+
+
+Séries
+Os Donos do Jogo 
+
+
+https://drive.google.com/drive/mobile/folders/1-tsxdB7JqzEuOEB_YeLPDJ7gviGJvsnC?fbclid=IwdGRjcAV2VnNjbGNrBXZWb2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH2cLnVg7-XFDtZ-LI9x2I9q0atevsa3QYdG-Wk5tHcf8LNN4Zuuya8q3LDtE_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Filme
+Sobrenatural 2 
+A porta Vermelha 
+
+https://drive.google.com/file/d/1Ms02qKQPZh1RylRjbkU-42CXcu08sCuC/view?fbclid=IwdGRjcAV2Vs5jbGNrBXZWynBkb2YFZXh0bgNhZW0DMTAwAHNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHkCE93SLiisheZoK3OYCkS_I2PBx0Lwo2N6oHULmyS0wg0zcHsK-WfWjVEe-_aem_8Ok-i7sMew3z2Do_i3uzdA
+
+
+Filme 
+Zatura 
+
+https://drive.google.com/file/d/1L5MIR-vAP2NSGFgf-AE82NtIyg_1l8od/view?fbclid=IwdGRjcAV2VvJjbGNrBXZW72V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH3KlC-i6ZrYUafny82P37sXKVWYsa3Domm-1zKfaNW73MDP-xmujepo61eqZ_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Coleção filmes 
+Google fotos 
+
+Star Wars 
+
+https://photos.app.goo.gl/ZrKuuh7tLVZ49bwh6
+
+
+Filme 
+Donie Darko 
+
+https://drive.google.com/file/d/1hkv4VmmBVH2oejdT_6mIrOU-ORqFtaxU/view?fbclid=IwdGRjcAV2V-tjbGNrBXZX6GV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfD8oN029G9Nr1sCP5gUS5CbG_9bn_LHPtPBTuthASHlC6DqoCo9NXAWizy4Q_aem_xLbbtOq5b73F1HB5g64ZRA
+
+
+
+Filme 
+Ted 
+
+
+https://drive.google.com/file/d/15FkG8zb21FuZim31g458nusoD5As9muN/view?fbclid=IwdGRjcAV2WAhjbGNrBXZYAGV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfojdjHARHdp27b4Thiu7x3hvWwGkZC-D-4gTOGfxVv11poVLQ8dt96QadIxU_aem_LTzJsGr_kWJAwW29VkSg7g
+
+
+
+Filme 
+VVitch
+
+https://drive.google.com/file/d/10V4NtijOXuvpRzupk4AH-m-cNy5Vl97M/view?fbclid=IwdGRjcAV2WDNjbGNrBXZYMGV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf4-PkHfSP4Vl_QK8yIkwB9H_b_ZPkCJCnH8khV6-nbKI5cz9AweT1wFKe450_aem_vWnARJjqzF27bXO0LHaN9g
+
+
+Filme 
+O Homem Bi Centenário 
+
+
+https://drive.google.com/file/d/1vJY_ACjFWIQXf5vsQ9oty1rNTUtYaSit/view?fbclid=IwdGRjcAV2WGdjbGNrBXZYZGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH_GdQQ1APDFlQWbAI0St74VbuS70CHpCJfwdi_GaQTILn33CeOHFTkSB7pdF_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+Filme
+O Irlandês 
+
+https://drive.google.com/file/d/1qDzxO3cJs0CyfIiIW02B2m5ti_qT9v2-/view?fbclid=IwdGRjcAV2WKxjbGNrBXZYqWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHwziSL8TjLyCmvbtbLq4musyxqe7ppfgzuPgyieSml0jBKbSIE9Mr5QBsT3X_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Filme 
+Levíticus 
+
+
+https://drive.google.com/file/d/10NGAqO0zAWVFRllPEOHnUBctT1aLL5vj/view?fbclid=IwdGRjcAV2WNFjbGNrBXZYzmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH0OfACGa9kc9IqQchXWh2JmqpmESpdMFSsuQa5ZrJ2CJOFNjTwCpRA0Ddzit_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+Filme 
+Persépolis 
+
+
+https://drive.google.com/file/d/1BmHly2_8_9Gl-HwOD6IyybsQD4TO8KxM/view?fbclid=IwdGRjcAV2WPVjbGNrBXZY8mV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH73R7sn-YAGIkPETNbPxVoEgaayirzwSpLJamx1EgvwRWpIf8PooedJ-CVEQ_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+Filme
+O Lugar onde todo mundo termina 
+
+https://drive.google.com/file/d/1DODbcNPpK0ByywweqDDiy1zg07ewqst6/edit?fbclid=IwdGRjcAV2WV5jbGNrBXZZJWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH8GISrrMkRytz4qrwXTIQvlG43rQdjCgLF3vkZbnnUaC1B6fnUxJfPDlXVqQ_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+Filme 
+Doors
+
+https://drive.google.com/file/d/1_Dicm9UrROHmGPyKOBREDX79PV82GqWj/view?fbclid=IwdGRjcAV2WXljbGNrBXZZdmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH_o1708rzGQjb1qo6-VwTDivBy1drMDn97UW7sxmXrubJwzmOwPHX5S3rYIt_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Filme 
+Idioceacia 
+
+https://drive.google.com/file/d/1dLaV3PRcKu0xPguTqNhrXMF6qkDUG7xv/view?fbclid=IwdGRjcAV2WaVjbGNrBXZZo2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH76jk7olKf5i3EoA1TDzvyzKvUCbyd8kUSV0b61b1BMXiDEjLznGiMqjJjog_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Filme 7 dias em Tibet 
+Baseado em fatos reais 
+
+
+https://drive.google.com/file/d/1p1-2Erf5bDKPzxxTJ74CjdKGwL7xyJB9/view?fbclid=IwVERDUAV2Wg5leHRuA2FlbQMxMDAAcGRvZgFzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR9iBkfiC7pGSvqXRV1EN1h-FuMzne6mNE9bbZByvaEg2Eh93wO8himdDshZqA_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Filme 
+Sphere 
+
+https://drive.google.com/file/d/1mFZRY2utZaTox-RX4ILcqI_SmCmMMxcT/view?fbclid=IwdGRjcAV2WlljbGNrBXZaV2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHxuwuXWUnyw_OKiPVAG50_9PI-y4gQUie_0aYNsJ-EfzdjIaYJJD3LAslF_Q_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Filme 
+Caçadas sem tréguas 
+
+
+https://drive.google.com/file/d/1Fiqsim6vbsUvHv3zmAKQr1oBXTyOeboP/edit?fbclid=IwdGRjcAV2WqhjbGNrBXZagWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH7Cn1Hpqh3Gft42gz3Emi5bvUwf0KG6CElOh8gY2aCBRftDXpwf4KsZ2E9W4_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+
+Filme 
+resgate no west 
+
+https://drive.google.com/file/d/1Hv-baiMY7zB3XfKmBq33v4OOC5wc5GWY/view?fbclid=IwdGRjcAV2W1FjbGNrBXZbTmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH8is1EVxFD9DwLLwQaTjCgXusLyD67Ik_lWcowGppCPSrCDQRA--M-fmpzpv_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Filme Colecionador de Ossos
+
+
+https://drive.google.com/file/d/116yQPsgvPvVyCYC9grbCHe7wBMosk51S/view?fbclid=IwdGRjcAV2W25jbGNrBXZbbGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH3imGIak2FicggAyqyoCwht0BgToesbgHng70cRrDYR8z4MEIRgJIEQ1VGUj_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Filme 
+Um olhar no paraíso 
+
+
+
+https://drive.google.com/file/d/1xt_hfw8HUdiEdGUDWaKqUX0--ZCJVCGR/view?fbclid=IwdGRjcAV2W6JjbGNrBXZbgmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHzg-EgLKcN71moWM1krHPivHfBFzCKaRFeXG6CCtRkROU0pb0JPYEOcQjC9H_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+Filme
+ A cor que Caiu do Espaço 
+
+https://drive.google.com/file/d/13KvsfWE9Fq-N_E7lsZjwRiIMLzWG2UDl/view?fbclid=IwVERDUAV2XORleHRuA2FlbQMxMDAAcGRvZgFzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR-NlvTpmXpGMcsBpndZ9fcwPbjehnzs4jSg1xunbFAg4yaHzhLIWuze-Y1Xnw_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+Filme 
+Lágrimas do Sol 
+
+https://drive.google.com/file/d/12InquqzbuuFiS--khQ6Sn-0c0bUBOu6i/view?fbclid=IwdGRjcAV2XTBjbGNrBXZdLmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH1FCzwQXF3kpH5J2Ol1kHFYqGhouW5dRWOYd5kH5lURguz53JqkLbQxxA3tm_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Filme 
+Os Intocáveis 
+
+
+https://drive.google.com/file/d/1eljAmgbRQ3HsePumOCoq5gPgWxGpSBhi/view?fbclid=IwdGRjcAV2XU9jbGNrBXZdTWV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfVo3b_WhwpY3i6RGLXkZ64CnYasxNWTP0qKTKrutTghwnDN5oNUSFHDYwbs0_aem_fi6I_XZOSMb7owTkuVXyPg
+
+
+
+
+Filme 
+A Incrível história da ilhas das rosas 
+
+https://drive.google.com/file/d/18fEDGgV33WhcbQ5q8wPqvWMA6ovYoXUy/view?fbclid=IwdGRjcAV2XbFjbGNrBXZdpGV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf1eeHr5b0NP2gNJvqCfEgVo728dkuxjv__K88HsUvGbrECPMaTzWpTyGflos_aem_Ktkzis-pohqmykTC3TlvnQ
+
+
+
+Filme 
+A Família Busca Pé 
+
+https://drive.google.com/file/d/1ZpWi7tTkJmhYP6ylgGVMozpNh56z2GYq/view?fbclid=IwdGRjcAV2XhVjbGNrBXZeE2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHxqaSOVdfmB1IBCfTbv78FUy6Dmwde9G902ALbmVwZSnqTFSnj-6BRgW9Odd_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+Filme
+ o Grande Mestre 
+
+
+https://drive.google.com/file/d/16Es-k5wF88vGYqObxeC63SNwbEYPo_1C/view?fbclid=IwdGRjcAV2XlRjbGNrBXZeTmV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfxBbgD_LcNP31KZow-0kUaylVw-67yPimXopqg8uswFYk7aUUOGTEnAqeo3w_aem_dU_MELZgyciU4d3kkNSDww
+
+
+Filme
+O Discurso do Grande Rei 
+
+https://drive.google.com/file/d/10Zx021L9O-X-p5WEHfklk56aewwzDWS_/view?fbclid=IwdGRjcAV2XqljbGNrBXZepWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHzcGYvGRjts2kR66oRH28qEYqTkoeyj1b4H-myWv9U2ogZAU_9u_xrV129Ig_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+
+
+
+
+
+
+Série 
+A  Queda da casa de Usher 
+1 temporada 
+
+https://drive.google.com/drive/mobile/folders/1_dWPs4eUrR-new6Xt62UsyZ2Mc7iif-D?fbclid=IwdGRjcAV2XKBjbGNrBXZcmWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHyTB6dWpQ6znAUvJ-82JHq-jFOB6OlWdxjrPC2Mn8diYIjTrAjjDPP6PpLyx_aem_06CAk5DkCEeKv-UI4dxBfg
+
+
+

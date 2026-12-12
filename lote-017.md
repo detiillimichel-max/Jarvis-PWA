@@ -1,0 +1,187 @@
+A vida dos outros 
+
+
+https://drive.google.com/file/d/1vBN6x8kVBHmtfsrKqls37NPQLyA0RJco/view?pli=1&fbclid=IwdGRjcAV-fRpjbGNrBX58_WV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH6YIbGJs8HScC24b4Fz4fxE4VefMLynzuWlJaJ3HK6sThDXTKouXlqVx9dzU_aem_-FIuX0bUSLQO5zlJFrI2sg
+
+
+
+Série 
+Capitão Planeta 
+
+Temporada 1 
+
+https://drive.google.com/drive/mobile/folders/1zgAoQgXGedT9RhoIZhAqQHmRHev84EBr?usp=sharing&fbclid=IwdGRjcAV-fXljbGNrBX59XWV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfy0to9XMTVsQMQ5G6zGt6LQoQFyWsqM8AzbzFSXmQ2WeyrdrekrSvY5kHZ-U_aem_2KjtHau9mCgYnIJ8bMf0xw
+
+
+Capitão Planeta 
+
+Temporada 2 
+
+https://drive.google.com/drive/mobile/folders/1vCD_XZONNwxTXfdj21qRgUWE9YOPXwOf?usp=sharing&fbclid=IwdGRjcAV-ffZjbGNrBX59uWV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfRkk93lPuoMwbU5tj3Bkb1ctpvhY1rr8ZTFL6FrZ9pcVU9oLR5acNY-bUHF8_aem_auRANJF0-5Jx_UbqJ0aNGg
+
+
+Capitão Planeta 
+
+Temporada 3
+
+https://drive.google.com/drive/mobile/folders/1h4xhowhLIrmq-_UuFTO6yhWMZD-cGIUJ?usp=sharing&fbclid=IwdGRjcAV-fi5jbGNrBX5-K2V4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfoOvqO_wR5ybmZG4eVHyPPk28PiSHu7z8KRaud07IrJbv559wuPjIE6yf5uo_aem_CK9adcLcy1O9YEXYeCnsSA
+
+
+Filme 
+THE Old Guard 1
+
+
+https://drive.google.com/file/d/1ii047UHc4Xktz_DgHu398arqUGZoYRgp/view?fbclid=IwdGRjcAV-fuljbGNrBX5-5GV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf6VMHLf3gOXBR0mANVLecjWencDkcPoRcReTi_1YfkG_COK50ymGbubeOiHs_aem_DEj9ru8q2L66LXubck7Odg
+
+
+Filme 
+THE Old Guard 2
+
+https://drive.google.com/file/d/1zUSF6PKkq_s1Q4Bu4wMT29bLz4AlxYHP/view?fbclid=IwdGRjcAV-fvZjbGNrBX5-8mV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfeRAQDVra68pzk9BAhXIq7bcB6PHnagyxtNGhkS-gFkM7lbsDfFh-qUjLSEs_aem_0IYOdotCeYM6pCwbHp9tUw
+
+
+A Queda 1
+
+https://drive.google.com/file/d/1kYpdtvmiQVsQAdi3NgrcucHeVkD-6DZL/view?fbclid=IwdGRjcAV-f-pjbGNrBX5_52V4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf_vsfXNZsOaOqUlEfX5RI9vaa-W464WWfx1_hE5SqJ0SNrM1tHjAuv_XoD6Q_aem_d0eoel8pLgE_-jU_Zp2h2g
+
+
+Série 
+Chapolin 
+
+
+https://drive.google.com/drive/mobile/folders/1DTLfG-4tIHlybLRYH_oTdyErLLo2COI2?fbclid=IwdGRjcAV-gMtjbGNrBX6AfWV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfeH6QuDBQqGRsiEfBPamaCylp80jFx5UUsPUgIfdIOmsWvHmOQ8MzBHNgDKk_aem_fXgRqY-s78m0UuhtDPeQHQ
+
+
+
+Police Story 1 
+
+
+https://drive.google.com/file/d/1QkYosbPdDkXYM8JNfFThQVur0MP3Swyh/view?fbclid=IwVERDUAV-gcpleHRuA2FlbQMxMDAAcGRvZgFzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR8eI5s-t29Nrqdiq7OX8dcb5dRBaNzCwK0U2UKXaOUIyeMCQIcmthlcd5G2uQ_aem_-FIuX0bUSLQO5zlJFrI2sg
+
+
+Police Story 2 
+
+https://drive.google.com/file/d/1upU3siIHxygaziG1FRCeN0n67bmt0Emh/view?fbclid=IwVERDUAV-ggRleHRuA2FlbQMxMDAAcGRvZgFzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR8blTEJKjXaHEMRng5iltnivGEtDhWYm-tkbp2gRWEhBV81Rq76z_o62PXBqg_aem_-FIuX0bUSLQO5zlJFrI2sg
+
+
+
+Donas de Casa desesperadas 
+Temporada 1
+
+
+
+https://drive.google.com/drive/mobile/folders/1H9eBKEL7ipK_zYGtp6TQlH1R8wdQRFfg/1HCqmCEDuock3jhEsazPufCiXpqqXassc?fbclid=IwdGRjcAV-gvhjbGNrBTdHCmV4dG4DYWVtAjEwAHBkb2YFYnJpZBExS0Fua2FlVFJqUjRpUDQ4N3NydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR4S951-P1UGkqcZnSpLPAKYBcB0a23756uQ5NaaP1UmvH_c1Ll22RUsoeCpbw_aem_XXZjUhD6fmtaDAeT1AG6tA&sort=13&direction=a
+
+
+
+Donas de casa desesperadas 
+Temporada 2 
+
+
+https://drive.google.com/drive/mobile/folders/1H9eBKEL7ipK_zYGtp6TQlH1R8wdQRFfg/1HEiHP4AWEvPLSroOeC7J-HYlU5T1UXkD?fbclid=IwdGRjcAV-g6ljbGNrBTdHCmV4dG4DYWVtAjEwAHBkb2YFYnJpZBExS0Fua2FlVFJqUjRpUDQ4N3NydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR4S951-P1UGkqcZnSpLPAKYBcB0a23756uQ5NaaP1UmvH_c1Ll22RUsoeCpbw_aem_XXZjUhD6fmtaDAeT1AG6tA&sort=13&direction=ahttps://drive.google.com/drive/mobile/folders/1H9eBKEL7ipK_zYGtp6TQlH1R8wdQRFfg/1HKBf-g1Q5iHWSH14TDKD4GcBD664PHJ4?fbclid=IwdGRjcAV-g7VjbGNrBTdHCmV4dG4DYWVtAjEwAHBkb2YFYnJpZBExS0Fua2FlVFJqUjRpUDQ4N3NydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR4S951-P1UGkqcZnSpLPAKYBcB0a23756uQ5NaaP1UmvH_c1Ll22RUsoeCpbw_aem_XXZjUhD6fmtaDAeT1AG6tA&sort=13&direction=a
+
+
+
+
+Donas de casa desesperadas 
+Temporada 3
+
+https://drive.google.com/drive/mobile/folders/1H9eBKEL7ipK_zYGtp6TQlH1R8wdQRFfg/1HKBf-g1Q5iHWSH14TDKD4GcBD664PHJ4?fbclid=IwdGRjcAV-hCJjbGNrBTdHCmV4dG4DYWVtAjEwAHBkb2YFYnJpZBExS0Fua2FlVFJqUjRpUDQ4N3NydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR4S951-P1UGkqcZnSpLPAKYBcB0a23756uQ5NaaP1UmvH_c1Ll22RUsoeCpbw_aem_XXZjUhD6fmtaDAeT1AG6tA&sort=13&direction=a
+
+
+
+Donas de casa desesperadas 
+Temporada 4
+
+https://drive.google.com/drive/mobile/folders/1H9eBKEL7ipK_zYGtp6TQlH1R8wdQRFfg/1HKFZl7_AoDPzUyTBlKRuU2iKmYen9Dpy?fbclid=IwdGRjcAV-hDljbGNrBTdHCmV4dG4DYWVtAjEwAHBkb2YFYnJpZBExS0Fua2FlVFJqUjRpUDQ4N3NydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR4S951-P1UGkqcZnSpLPAKYBcB0a23756uQ5NaaP1UmvH_c1Ll22RUsoeCpbw_aem_XXZjUhD6fmtaDAeT1AG6tA&sort=13&direction=a
+
+
+
+Donas de casa desesperadas 
+Temporada 5
+
+https://drive.google.com/drive/mobile/folders/1H9eBKEL7ipK_zYGtp6TQlH1R8wdQRFfg/1DHHA0Z-DP1K4VK8OELVVodId5-0kd34d?fbclid=IwdGRjcAV-hHdjbGNrBTdHCmV4dG4DYWVtAjEwAHBkb2YFYnJpZBExS0Fua2FlVFJqUjRpUDQ4N3NydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR4S951-P1UGkqcZnSpLPAKYBcB0a23756uQ5NaaP1UmvH_c1Ll22RUsoeCpbw_aem_XXZjUhD6fmtaDAeT1AG6tA&sort=13&direction=a
+
+
+
+Donas de casa desesperadas 
+Temporada 6
+
+https://drive.google.com/drive/mobile/folders/1H9eBKEL7ipK_zYGtp6TQlH1R8wdQRFfg/1DOdwQYtb46CmiuUv2m7ek6galf3pPVTw?fbclid=IwdGRjcAV-hIRjbGNrBTdHCmV4dG4DYWVtAjEwAHBkb2YFYnJpZBExS0Fua2FlVFJqUjRpUDQ4N3NydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR4S951-P1UGkqcZnSpLPAKYBcB0a23756uQ5NaaP1UmvH_c1Ll22RUsoeCpbw_aem_XXZjUhD6fmtaDAeT1AG6tA&sort=13&direction=a
+
+
+
+
+
+
+Donas de casa desesperadas 
+Temporada 7
+
+
+https://drive.google.com/drive/mobile/folders/1H9eBKEL7ipK_zYGtp6TQlH1R8wdQRFfg/1DhhgdgJJ2s8_4_-WRZjPmwo-F0NQeARl?fbclid=IwdGRjcAV-hJNjbGNrBTdHCmV4dG4DYWVtAjEwAHBkb2YFYnJpZBExS0Fua2FlVFJqUjRpUDQ4N3NydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR4S951-P1UGkqcZnSpLPAKYBcB0a23756uQ5NaaP1UmvH_c1Ll22RUsoeCpbw_aem_XXZjUhD6fmtaDAeT1AG6tA&sort=13&direction=a
+
+
+
+Donas de casa desesperadas 
+Temporada 8
+
+
+https://drive.google.com/drive/mobile/folders/1H9eBKEL7ipK_zYGtp6TQlH1R8wdQRFfg/1DuxGcwd5PDc0HPu_amTNQnX1-9l9bExo?fbclid=IwdGRjcAV-hKFjbGNrBTdHCmV4dG4DYWVtAjEwAHBkb2YFYnJpZBExS0Fua2FlVFJqUjRpUDQ4N3NydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR4S951-P1UGkqcZnSpLPAKYBcB0a23756uQ5NaaP1UmvH_c1Ll22RUsoeCpbw_aem_XXZjUhD6fmtaDAeT1AG6tA&sort=13&direction=a
+
+
+Senhor e Senhora Smith 
+
+
+https://drive.google.com/file/d/1bJsB7wjvU7WWuFSJzwcz0VKQ6vz2UMlA/view?fbclid=IwdGRjcAV-hSBjbGNrBX6FCmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH1g2EE9ED1ejLgg1F5TnDQAYKS30sP2qDdzDwfLyyPfMeuL5T1Amw2wCqK8Q_aem_-FIuX0bUSLQO5zlJFrI2sg
+
+
+
+Inimigos do  Estado 
+
+
+https://drive.google.com/file/d/1nkjgByjTrqXXt7lZYnmggWQxU0B17EBk/view?fbclid=IwdGRjcAV-hbFjbGNrBX6FpGV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAE
+fMpXRsbTCXHDhhQHY4eFh8cWr_el_ttTXCjTqTQ1GmrCaFShkdL9uc7cQbBQ_aem_e4pvThrRyXJCxw6tA9Drcg
+
+
+
+
+Sete homens e um destino 
+
+
+https://drive.google.com/file/d/1wtvpo7evaYw90L_Xwnx7Pw5JEYVUTmSi/view?fbclid=IwdGRjcAV-htljbGNrBX6G1WV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH39comAQKsDSy4-ArB_v88TCIZWYITtYXHWeaQnxLieJ7iayVLkSdNTNIXnF_aem_-FIuX0bUSLQO5zlJFrI2sg
+
+
+Perigo Próximo 
+
+
+https://drive.google.com/file/d/1scD3YoywJPI3iZKgKMrGGkq2BFb3DhEp/view?fbclid=IwdGRjcAV-h1ljbGNrBX6HVmV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfbSLwY1TR7WWyF_f53bKFZrjgxK2XBxspqD2eJpMwahpBpOmasIkfQXiOA2w_aem_9Ct8M1NgXR38f2ZP6_OcPg
+
+
+
+Dark 
+Temporada 1 
+
+
+https://drive.google.com/drive/mobile/folders/177RM0Jk6ZBtIZFTc0AxElNLOt2XqOF3G/175com7kBTFqkN9w9J5z1e6vTP9VCJjvw?fbclid=IwdGRjcAV-iFtjbGNrBX6IVWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH_YmfR1OgEkIlv2NqOAnnYPcnEIPIA8M-agiRL_tu2hoLaB8vr490eSRmbVj_aem_-FIuX0bUSLQO5zlJFrI2sg&sort=13&direction=a
+
+
+Dark 
+Temporada 2
+
+https://drive.google.com/drive/mobile/folders/177RM0Jk6ZBtIZFTc0AxElNLOt2XqOF3G/16zG3nteMlmQ4uWvvd97874Y5CNBDWBBY?fbclid=IwdGRjcAV-iH9jbGNrBX6IVWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH_YmfR1OgEkIlv2NqOAnnYPcnEIPIA8M-agiRL_tu2hoLaB8vr490eSRmbVj_aem_-FIuX0bUSLQO5zlJFrI2sg&sort=13&direction=a
+
+
+
+Dark 
+Temporada 3
+
+
+https://drive.google.com/drive/mobile/folders/177RM0Jk6ZBtIZFTc0AxElNLOt2XqOF3G/17CmR0g31Szb8z2Ku4K4I30HGbb_mXHDT?fbclid=IwdGRjcAV-iIpjbGNrBX6IVWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH_YmfR1OgEkIlv2NqOAnnYPcnEIPIA8M-agiRL_tu2hoLaB8vr490eSRmbVj_aem_-FIuX0bUSLQO5zlJFrI2sg&sort=13&direction=a
+
+
+
+
+
+
+
+

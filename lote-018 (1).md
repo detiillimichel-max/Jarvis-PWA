@@ -1,0 +1,170 @@
+Linha vermelha 
+
+https://drive.google.com/file/d/1VD8K5gDJ4KjZXMibfNKPOLxoP39aJNI8/view?fbclid=IwdGRjcAWBw25jbGNrBYC2yWV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfsVRohJvB7V2K_LeYgfvTvTOJ7R4vgIipxeruJzwvsOYkstRJFuI-5wPUIpI_aem_QrXm-hlo8HwxgKSBgMREFw
+
+
+Fantasma da guerra 
+
+
+https://drive.google.com/file/d/1EaiaDtSgIc2CwDvqt7z-vzmL6vCZvdf5/view?fbclid=IwdGRjcAWBw65jbGNrBYHDqmV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfwjZLUeomQLacmsO6jtVD8_VlQKM-qSMBAbbXEArW5vUvLUFa1V15-qg3UjI_aem_vwtxntQ4MUedGo_ZOjSPpw
+
+
+
+O Criadouro 
+
+
+https://drive.google.com/file/d/12u4J85OC175ZEUVaoIK9FOcrQQ-KP6CA/view?fbclid=IwdGRjcAWBxF9jbGNrBYHEWWV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfYVwnY63YX5rexTnQZTSmLBwfbmO5Ic4yARxVlC47xJgdVwUpVpmV14jTbrI_aem_D_qiThQtUamiSWagxTsvJA
+
+
+
+X Mem O Filme 
+
+https://drive.google.com/file/d/1QbTYbDjGlo7Kl0E_BDRQmbZzeTckUZq6/view?fbclid=IwdGRjcAWByLpjbGNrBYHInGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHytWyNQcKEomEC3_jrL7QtIwsOcxkSpsF6GZ0JvjmLaxR5XX667goBnILF5m_aem_EdUTGn7K6dMDaijb-Ziv-Q
+
+
+
+X Mem 2 
+
+https://drive.google.com/file/d/19exEOuPIJ8G_lDfVHFfWR4b4z1177s4l/view?fbclid=IwdGRjcAWByOZjbGNrBYHI4WV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH6xRe29pXhm7ISwzUDcXi__FKfoQT5mObzpDLnjUmMig2lb1xtK9BkwiAmXF_aem_EdUTGn7K6dMDaijb-Ziv-Q
+
+
+X Mem a origem de Wolverine 
+
+
+https://drive.google.com/file/d/1Ato4RnBzpOVREf8O_cWr_WhlIc6sP9V4/view?fbclid=IwdGRjcAWByP9jbGNrBYHI-WV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH1tUcamBJmwVyZ8Fdp8ujSGnZ-aMrgAhxBJNKIzEUcXtPVbQ6WIZqT_p_UqQ_aem_EdUTGn7K6dMDaijb-Ziv-Q
+
+
+No limite da traição 
+
+
+https://drive.google.com/file/d/1aH9Oa4ODXjBhzVqJiT5k7QlfH0SRrnyB/view?fbclid=IwdGRjcAWCc1FjbGNrBYJzTGV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfMEgBX5tPis9VJZIsMlyPs1ixIPPHLjQ-5dj3kYsIFM5V2TRq4RbYeSJd75M_aem_pWfKk1B04W5rN7s7-Ql-GQ
+
+
+
+12 Horois 
+
+
+https://drive.google.com/file/d/1jGU9cV3FmMJGkiEjdyr2GY7ZJ_pWAeaK/view?fbclid=IwdGRjcAWCc2JjbGNrBYJzYGV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfAMb4p8YSqfBJeV7JoLsZbqtGMFV5CtctSJijswbiQsvj3V-cQSswARPql1o_aem_-kvTIaeOsbfQ34Y9qsUOWA
+
+
+
+Duk Tales 
+
+
+https://archive.org/details/duck-tales-dublado/DuckTales+-+001.mp4
+
+
+O Substituto 
+
+
+https://drive.google.com/file/d/1SCQMCjU1_2j7qI8f7ClJnow_mghvaZM2/view?fbclid=IwdGRjcAWCc8djbGNrBYJzxWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHyQJDxdHc0PcskO8Zcwru_DSUGwy-2h6q8o8h6gPVCHIudimfBtt21zQC4q2_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+Grinch 
+
+
+https://drive.google.com/file/d/1iMvp0yGnDAzwp6mibNBMfG-f8nM243b-/view?fbclid=IwdGRjcAWCc9hjbGNrBYJz1WV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH5VwbjWP6676CzezvwcuE88EFTTmw9VjaZPyZ3ibgBKruhjkkdA4VLHphkDX_aem_n6uuB6p_BTZpBFMevhRFqQ
+
+
+
+
+Nezha Robrn 
+
+
+https://drive.google.com/file/d/1f26xd_6wOHTrGDmJ0ijXn32iWlYgHKVv/view?fbclid=IwdGRjcAWCdKRjbGNrBYJ0oWV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfMTuRBSKeGYBcvbvCfqwtbJJDnVBMDASqjUFfD7V21HbLdJY5b5DGHfNQZQw_aem_rqZyaKSrxr18qWvLesR1ew
+
+
+
+Ruas de fogo
+
+https://drive.google.com/file/d/1-s5gnORnvMLHGEfHN6c2rXoD-Af_3q3r/view?fbclid=IwdGRjcAWCdMBjbGNrBYJ0smV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH4xSx5M7vX5qYgbORBYPZydntf33B3OxyL8bS8Pt2f5vdI0IuwLa1-lXm6m__aem_n6uuB6p_BTZpBFMevhRFqQ
+
+
+
+Legião do Mau 
+
+
+https://drive.google.com/file/d/1kx9SbL71pkvM3pbXDgmWzxwhxoQEZl18/view?fbclid=IwdGRjcAWCdOJjbGNrBYJ002V4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfh_RDckJIku5_x_kiT0zkLI1indWZDEIiMzL-GZgWOS_-uY5Y1MO1rYU3pvQ_aem_vj5fOCrJQLqMlYGSt_5ykw
+
+
+O mistério da Libélula 
+
+
+https://drive.google.com/file/d/1zJBHrKwsnwPgtTZuvOqoFWD4hPnDJgMp/view?fbclid=IwdGRjcAWCdTJjbGNrBYJ1ImV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfpd1BJYQ_7wmVqBD11-S3ozONd4GjVkzWQQHhrqUXIuFLq3eFVqQeJt6wXiY_aem_psPKfOnbvu_n2OsvPoxVBw
+
+
+Dupla Perigosa 
+
+
+https://drive.google.com/file/d/12JOhHhRKfezNt_TcTU71SWmZ8G8iamaP/view?fbclid=IwdGRjcAWCdVJjbGNrBGLErGV4dG4DYWVtAjExAHNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHiDCGN3xNn79dqo7ZF2Bgm2T2-jLJJUo8l7dSYsu-V691Ff020-saMD_TPOA_aem_9DStNAV69wbY8J0d0xIkTA&pli=
+
+
+
+Sete homens e um destino 
+
+
+https://drive.google.com/file/d/1Um8TMWGUSkH_z-us-98vLh9PTA6ZBOHq/view?fbclid=IwdGRjcAWCe7NjbGNrBYJ7r2V4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfNqPIvdRzp6D0iMvd9vgd01KFzCLnWs2IVDGV9FBimm2s6y93bKZSoCpV9F0_aem_7q_OZyiOri_VPDvG_etToQhttps://drive.google.com/file/d/1wtvpo7evaYw90L_Xwnx7Pw5JEYVUTmSi/view?fbclid=IwdGRjcAWCdWljbGNrBYJ1ZmV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH5Decx3qXvyorRDi9YsGAdT0jfczp3bbmQa9cbfwf29kjaFvWj3BDCJTyOBc_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+
+Fantasma de Guerra 
+
+https://drive.google.com/file/d/1zHeRuONF2RCWrHO5d0d--hBGJ5osHPci/view?fbclid=IwdGRjcAWCdjFjbGNrBYJ2L2V4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHxbnNh2Erc8q9mNV9WgH8sq1Kbl9biAGZBnBojF7WpZqe7ZybRXFtLs8P1RP_aem_n6uuB6p_BTZpBFMevhRFqQ
+
+
+
+A cura 
+
+https://drive.google.com/file/d/149AKINQ0rxGeW-GsCgh_LVlh_ljzhv2f/view?fbclid=IwVERDUAWCdnhleHRuA2FlbQMxMDAAcGRvZgFzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR9Arrzp4dfq7132hXuEA0N5TuvrEhpLdfW_A7jwgk5QcLND39msVaIj5PE_dA_aem_n6uuB6p_BTZpBFMevhRFqQ
+
+
+
+Sequestro no espaço 
+
+https://drive.google.com/file/d/1xaGFVG9mtxQz4F4VAbc-m1is4CrUTRyq/view?fbclid=IwdGRjcAWCdo5jbGNrBYJ2hWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH6ngorh78W9svMwboyPu8n6YImbH_iwWspwq_RfdfTujoDycjrLkJ34zAVjk_aem_n6uuB6p_BTZpBFMevhRFq
+
+
+
+Gangster 
+
+https://drive.google.com/file/d/1Um8TMWGUSkH_z-us-98vLh9PTA6ZBOHq/view?fbclid=IwdGRjcAWCe9xjbGNrBYJ7r2V4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfNqPIvdRzp6D0iMvd9vgd01KFzCLnWs2IVDGV9FBimm2s6y93bKZSoCpV9F0_aem_7q_OZyiOri_VPDvG_etToQ
+
+
+
+100 metros 
+
+
+https://drive.google.com/file/d/1mifE3z7NSOUmsAIRntjd0UX2aSRuIFpt/view?fbclid=IwdGRjcAWCfCZjbGNrBYJ8I2V4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfpTLEYx-jyntUvfkSdZplm1tDW2zX6C4YjH8jzt_2RNUS2H2pGaRH9LtZTpk_aem_tMyeyZUNyRHB5oDQK1kMmA
+
+
+
+Azrael 
+
+https://drive.google.com/file/d/11r0IcL9GArUwUnmReKO_dKaD_U10N81e/edit?fbclid=IwdGRjcAWCfHVjbGNrBYJ8cmV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfuQqEg1_RFcSrfUb0CZucwZ3YmDSJ_aGl_ZSkVoytxB1WlgXDHVHPrAko0c0_aem_7x2gwOlNqro8ql99hqiPRA
+
+
+
+Senhor das armas 
+
+
+https://drive.google.com/file/d/1EWOC6pw_tHarnEVGNaHnw5C1ikPZFjhJ/view?fbclid=IwdGRjcAWCfQtjbGNrBYJ9CGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHwnr3bIGix7CpLvkcMP-TurBpCM0T9pMf-Vr1X1W-bdRovQZTq0urK-22fNb_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+Séries desenhos 
+Smarfus 
+
+
+https://drive.google.com/drive/mobile/folders/1AIdx537KaqHfwaOTx4J_Nub2Ua_xFPdj?fbclid=IwdGRjcAWCfU1jbGNrBYJ9MGV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH5TdCsCkn1E8PyT8FdgsJ3vdhOPiuDzlsdSzLma6mfTYx7PQKVK-Q7vrIAbI_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+Séries 
+Projeto Ufos 
+
+
+https://drive.google.com/drive/mobile/folders/0Bz_CKohF6MLfNXFsMGIxWXNQZ2M?resourcekey=0-tEhk4X0qk_aOxZz0LnFWLA&fbclid=IwdGRjcAWCfZxjbGNrBYJ9dWV4dG4DYWVtAzEwMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH8bfjLJs1SeCm1piJEfxDCk0QQ6lrYldOFLH59fYPy93LXe8d6B7Dr_o2qjk_aem_sqEEdNY6-sZ9U_HGu3zEIg
+
+
+
+
