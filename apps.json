@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "apps": [
+    {
+      "id": "cinema-drive",
+      "name": "Cinema do Drive",
+      "aliases": [
+        "cinema",
+        "filmes",
+        "meus filmes"
+      ],
+      "url": "https://detiillimichel-max.github.io/Pictures-Filmes/"
+    },
+    {
+      "id": "oio-search",
+      "name": "OIO Search Engine",
+      "aliases": [
+        "oio",
+        "oio filmes",
+        "oio search"
+      ],
+      "url": "https://detiillimichel-max.github.io/OIO-SEARCH-ENGINE/player/?v1.1.6.9"
+    },
+    {
+      "id": "tvoio",
+      "name": "TVOIO",
+      "aliases": [
+        "tv",
+        "televisao"
+      ],
+      "url": "https://detiillimichel-max.github.io/TVOIO-/?v4.1.1.2"
+    },
+    {
+      "id": "redesocial",
+      "name": "Rede Social",
+      "aliases": [
+        "rede social",
+        "redesocial"
+      ],
+      "url": "https://detiillimichel-max.github.io/REDESOCIAL/"
+    }
+  ]
+}
