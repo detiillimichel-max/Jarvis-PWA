@@ -54,3 +54,12 @@ O repositório GitHub está conectado à Vercel. Commits na branch `main` geram 
 - O cache é individual por aparelho e não sincroniza entre dispositivos. Respostas novas continuam gerando áudio; frases idênticas com a mesma voz e velocidade podem ser reutilizadas.
 - ElevenLabs deixa de ser o provedor principal de voz; a variável antiga pode permanecer cadastrada sem ser utilizada.
 - O teste Gemini TTS no painel gera um áudio curto e pode consumir uma pequena quantidade da cota.
+
+
+## Interface de conversa por voz e perfil local
+- O círculo central é um botão: toque para iniciar a escuta; durante a escuta, toque novamente para encerrar.
+- O campo de escrita fica em um composer compacto, com botão circular de envio.
+- A legenda orienta: “Toque no círculo para falar com Jarvis”.
+- Na primeira abertura, o Jarvis pergunta como chamar a pessoa. O nome fica salvo apenas no armazenamento local deste navegador e é incluído no contexto da conversa.
+- O botão com o nome no cabeçalho permite trocar o usuário do aparelho.
+- O nome salvo não é reconhecimento biométrico nem identificação automática pela voz. Em aparelho compartilhado, cada pessoa deve trocar o perfil antes de conversar; o histórico de conversas existente continua sendo local e compartilhado neste navegador.
