@@ -12,7 +12,8 @@ Assistente de voz em português para celular, instalável como PWA.
 - Memória de conversa local no aparelho, com opção de apagar.
 - Catálogo central `apps.json`: registre nome, apelidos e URL de cada PWA; o Jarvis reconhece comandos como “abrir TVOIO”.
 - Comandos locais para Google Maps, rotas, buscas de locais, YouTube, Google e WhatsApp.
-- Voz configurável e fala com velocidade ajustada.
+- Voz neural masculina ElevenLabs opcional, com fallback automático para a voz nativa do Android.
+- Controle para ativar/desativar a voz neural e economizar créditos.
 - Comandos básicos sem IA: hora, data e silêncio.
 
 ## Segurança
@@ -28,9 +29,14 @@ Assistente de voz em português para celular, instalável como PWA.
 - `TAVILY_API_KEY`: pesquisa web principal.
 - `SERPER_API_KEY`: fallback de pesquisa web.
 - `FIRECRAWL_API_KEY`: extração de páginas quando solicitada.
-- `ELEVENLABS_API_KEY` e `HUGGINGFACE_API_KEY`: cadastradas, mas ainda não são chamadas por esta versão.
+- `ELEVENLABS_API_KEY`: usada somente pelo endpoint seguro `api/voice.js`; nunca é enviada ao navegador.
+- `ELEVENLABS_VOICE_ID` (opcional): permite substituir o ID padrão da voz masculina.
+- `HUGGINGFACE_API_KEY`: cadastrada, mas ainda não integrada.
 
 Pesquisa externa só é acionada quando a mensagem pede pesquisa na internet/atualidades. Firecrawl só é acionado quando a mensagem contém uma URL e um pedido explícito de leitura, resumo, extração ou análise.
+
+## Voz neural
+A voz neural é opcional e pode ser desligada em **Conexão → Voz neural masculina ElevenLabs**. Quando ativada, o texto é enviado ao endpoint `/api/voice` e o áudio é gerado com `eleven_flash_v2_5`. Se a API falhar, o Jarvis usa a voz nativa do celular. O endpoint limita o texto a 1.200 caracteres e 10 chamadas por minuto por IP. O plano gratuito tem cota mensal limitada; chamadas de voz consomem créditos. A voz padrão Roger está sujeita à disponibilidade da conta e à substituição anunciada pela ElevenLabs para 31/12/2026; se não estiver liberada, configure `ELEVENLABS_VOICE_ID` com uma voz que sua conta possa usar pela API.
 
 ## Privacidade da memória
 As conversas são salvas somente no armazenamento local do navegador (`localStorage`) deste aparelho. Não são sincronizadas entre dispositivos. Use **Memória → Apagar toda a memória** para removê-las.
