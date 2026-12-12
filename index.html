@@ -43,6 +43,12 @@ a{color:#7ee7ff}
 #memoryList{max-height:45vh;overflow:auto;text-align:left}
 .memoryItem{padding:9px;border-bottom:1px solid #174a66}
 .danger{border-color:#a44;background:#3a1420}
+#serviceTests{display:grid;gap:9px;margin:14px 0;text-align:left}
+.serviceTest{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px;border:1px solid #174a66;border-radius:12px;background:#061a2b}
+.serviceTest strong{display:block;font-size:14px}
+.serviceTest small{margin:3px 0 0;font-size:12px}
+.serviceTest button{padding:7px 10px;font-size:13px;white-space:nowrap}
+.testOk{color:#69e6a5}.testFail{color:#ffb1a8}.testWait{color:#ffe08a}
 </style>
 </head>
 <body>
@@ -64,8 +70,20 @@ a{color:#7ee7ff}
 <p>Para configurar ou trocar a chave, use as configurações do projeto Jarvis-PWA na Vercel.</p>
 <label for="voiceSel">Voz do Jarvis</label>
 <select id="voiceSel"></select>
-<p id="keyStatus"></p>
-<div class="row"><button id="testApi" type="button">Testar conexão</button><button id="closeSettings" type="button">Fechar</button></div>
+<p id="keyStatus">Escolha um teste abaixo. As chaves nunca aparecem nesta tela.</p>
+<h3>Testes de conexão</h3>
+<p>Toque em cada botão. Cada teste faz uma chamada pequena ao serviço e pode consumir uma fração da sua cota.</p>
+<div id="serviceTests">
+  <div class="serviceTest" data-service="gemini"><div><strong>Gemini — IA principal</strong><small id="result-gemini">Ainda não testado</small></div><button type="button" class="runServiceTest">Testar</button></div>
+  <div class="serviceTest" data-service="groq"><div><strong>Groq — IA alternativa</strong><small id="result-groq">Ainda não testado</small></div><button type="button" class="runServiceTest">Testar</button></div>
+  <div class="serviceTest" data-service="openrouter"><div><strong>OpenRouter — IA alternativa</strong><small id="result-openrouter">Ainda não testado</small></div><button type="button" class="runServiceTest">Testar</button></div>
+  <div class="serviceTest" data-service="tavily"><div><strong>Tavily — pesquisa web</strong><small id="result-tavily">Ainda não testado</small></div><button type="button" class="runServiceTest">Testar</button></div>
+  <div class="serviceTest" data-service="serper"><div><strong>Serper — pesquisa reserva</strong><small id="result-serper">Ainda não testado</small></div><button type="button" class="runServiceTest">Testar</button></div>
+  <div class="serviceTest" data-service="firecrawl"><div><strong>Firecrawl — leitura de páginas</strong><small id="result-firecrawl">Ainda não testado</small></div><button type="button" class="runServiceTest">Testar</button></div>
+  <div class="serviceTest" data-service="elevenlabs"><div><strong>ElevenLabs — voz (não integrada)</strong><small id="result-elevenlabs">Ainda não testado</small></div><button type="button" class="runServiceTest">Testar</button></div>
+  <div class="serviceTest" data-service="huggingface"><div><strong>Hugging Face — modelos (não integrado)</strong><small id="result-huggingface">Ainda não testado</small></div><button type="button" class="runServiceTest">Testar</button></div>
+</div>
+<div class="row"><button id="testApi" type="button">Teste rápido do Jarvis</button><button id="closeSettings" type="button">Fechar</button></div>
 </dialog>
 <dialog id="memoryDialog">
 <h2>Memória do Jarvis</h2>
@@ -183,6 +201,22 @@ function clearMemory(){history.length=0;localStorage.removeItem(MEMORY_KEY);$("c
 $("clearMemoryBtn").onclick=()=>{if(confirm("Apagar todas as conversas salvas neste aparelho?"))clearMemory();};
 $("clearChatBtn").onclick=()=>{if(confirm("Apagar a conversa e a memória local?"))clearMemory();};
 $("voiceSel").onchange=e=>localStorage.setItem("jarvis_voice",e.target.value);
+async function runServiceTest(service,button){
+  const output=$("result-"+service);
+  if(!output)return;
+  button.disabled=true;button.textContent="Testando…";output.className="testWait";output.textContent="Conectando com segurança…";
+  try{
+    const response=await fetch("/api/test-services",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({service})});
+    const data=await response.json().catch(()=>({}));
+    output.className=data.ok?"testOk":"testFail";
+    output.textContent=data.message||("Falha HTTP "+response.status);
+  }catch(_){
+    output.className="testFail";output.textContent="Falha de rede. Tente novamente.";
+  }finally{button.disabled=false;button.textContent="Testar";}
+}
+document.querySelectorAll(".runServiceTest").forEach(button=>{
+  button.addEventListener("click",()=>runServiceTest(button.closest("[data-service]").dataset.service,button));
+});
 $("testApi").onclick=async()=>{
   $("keyStatus").textContent="Testando conexão segura…";
   try{
