@@ -16,8 +16,7 @@
 <p id="status" role="status" aria-live="polite">Toque no círculo para falar</p>
 <div id="chat" aria-live="polite"></div>
 <form id="textForm" class="composer"><input id="textInput" placeholder="Escreva uma mensagem..." autocomplete="off" aria-label="Escreva uma mensagem"><button id="sendBtn" type="submit" aria-label="Enviar mensagem"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></button></form>
-<p class="voiceHint">Toque no círculo para falar com Jarvis</p>
-<div class="row secondaryActions"><button id="stopBtn" type="button">⏹ Parar áudio</button><button id="installBtn" type="button" hidden>📲 Instalar app</button></div>
+<div class="row secondaryActions"><button id="stopBtn" type="button" disabled aria-disabled="true">⏹ Parar áudio</button><button id="installBtn" type="button" hidden>📲 Instalar app</button></div>
 <div class="tools"><button id="memoryBtn" type="button">🧠 Memória</button><button id="clearChatBtn" type="button">🗑 Limpar conversa</button></div>
 <label class="switch"><input type="checkbox" id="continuous"> Conversa contínua (só com o app aberto)</label>
 <small>O microfone só é ativado quando você toca no círculo. Jarvis não escuta em segundo plano.</small>
@@ -88,7 +87,8 @@ fetch("./apps.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("catá
 
 let recognition=null,listening=false,speaking=false,installPrompt=null,neuralAudio=null;
 const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();
-function setState(state,text){$("orb").className=state||"";$("orbText").textContent=text;}
+function refreshStopBtn(){const active=!!(speaking||neuralAudio||("speechSynthesis" in window&&(speechSynthesis.speaking||speechSynthesis.pending)));const b=$("stopBtn");if(b){b.disabled=!active;b.setAttribute("aria-disabled",String(!active));}}
+function setState(state,text){$("orb").className=state||"";$("orbText").textContent=text;refreshStopBtn();}
 function status(t){$("status").textContent=t;}
 function refreshUserName(){ $("profileName").textContent=userName||"Identificar"; }
 function askUserName(){ $("userNameInput").value=userName; $("userDialog").showModal(); }
@@ -217,7 +217,7 @@ function startListening(){
   try{recognition.start();}catch(e){status("Toque de novo para falar.");}
 }
 $("orb").onclick=()=>{if(listening&&recognition)recognition.stop();else if(speaking){if(neuralAudio){neuralAudio.pause();neuralAudio=null;}speechSynthesis.cancel();speaking=false;setState("","AO SEU DISPOR");status("Toque no círculo para falar");}else startListening();};
-$("stopBtn").onclick=()=>{speechSynthesis.cancel();if(neuralAudio){neuralAudio.pause();neuralAudio=null;}speaking=false;setState("","AO SEU DISPOR");status("Áudio interrompido.");};
+$("stopBtn").onclick=()=>{speechSynthesis.cancel();if(neuralAudio){neuralAudio.pause();neuralAudio=null;}speaking=false;setState("","AO SEU DISPOR");refreshStopBtn();status("Áudio interrompido.");};
 $("textForm").onsubmit=e=>{e.preventDefault();const v=$("textInput").value;$("textInput").value="";handle(v);};
 $("profileBtn").onclick=askUserName;
 $("userForm").onsubmit=e=>{e.preventDefault();if(saveUserName($("userNameInput").value))$("userDialog").close();};

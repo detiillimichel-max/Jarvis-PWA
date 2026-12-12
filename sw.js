@@ -1,5 +1,5 @@
-const CACHE="jarvis-pwa-v6";
-const FILES=["./","./index.html","./manifest.json","./icon.svg","./js/voice-cache.js"];
+const CACHE="jarvis-pwa-v7";
+const FILES=["./","./index.html","./manifest.json","./icon.svg","./style.css","./js/voice-cache.js"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()));});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
 self.addEventListener("fetch",e=>{

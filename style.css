@@ -164,3 +164,9 @@ dialog .row{margin-top:18px}
   .composer{padding-left:16px}
   .composer input{font-size:.92rem}
 }
+
+/* Correções: círculo inteiro abaixo do cabeçalho e botão parar */
+main{padding-top:38px}
+#orb{margin-top:24px;scroll-margin-top:118px}
+#stopBtn:disabled{opacity:.42;cursor:not-allowed;filter:grayscale(.55);box-shadow:none}
+@media(max-width:600px){main{padding-top:42px}#orb{margin-top:26px}}
