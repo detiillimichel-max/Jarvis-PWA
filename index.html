@@ -92,7 +92,7 @@ function setState(state,text){$("orb").className=state||"";$("orbText").textCont
 function status(t){$("status").textContent=t;}
 function refreshUserName(){ $("profileName").textContent=userName||"Identificar"; }
 function askUserName(){ $("userNameInput").value=userName; $("userDialog").showModal(); }
-function saveUserName(value){const clean=value.trim().replace(/\\s+/g," ").slice(0,40);if(!clean)return false;userName=clean;localStorage.setItem(USER_NAME_KEY,userName);refreshUserName();return true;}
+function saveUserName(value){const clean=value.trim().replace(/\s+/g," ").slice(0,40);if(!clean)return false;userName=clean;localStorage.setItem(USER_NAME_KEY,userName);refreshUserName();return true;}
 function loadMemory(){try{const data=JSON.parse(localStorage.getItem(MEMORY_KEY)||"[]");return Array.isArray(data)?data.slice(-40):[];}catch(_){return [];}}
 function saveMemory(){try{localStorage.setItem(MEMORY_KEY,JSON.stringify(history.slice(-40)));}catch(_){status("Memória local cheia. Apague conversas antigas.");}}
 function renderMemory(){ $("memoryList").innerHTML=""; if(!history.length){$("memoryList").textContent="Nenhuma conversa salva.";return;} history.forEach((m,i)=>{const d=document.createElement("div");d.className="memoryItem";d.textContent=(m.role==="user"?"Você: ":"Jarvis: ")+((m.parts||[]).map(p=>p.text||"").join(" ")).slice(0,240);$("memoryList").appendChild(d);});}
@@ -184,7 +184,7 @@ function localCommand(raw){
 async function askGemini(text){
   setState("speaking","PENSANDO");status("Pensando…");
   history.push({role:"user",parts:[{text}]});saveMemory();
-  const body={systemInstruction:{parts:[{text:"Você é JARVIS, assistente pessoal de ${userName||"uma pessoa da família"}. Sua personalidade é serena, leal, inteligente, cordial e discretamente espirituosa. Fale em português brasileiro natural. Chame a pessoa pelo nome quando isso soar natural, sem exagerar. Seja objetivo por voz, normalmente em até 3 frases; aprofunde quando ela pedir. Explique assuntos difíceis com paciência e exemplos simples. Nunca invente que executou ações no aparelho, que acessou dados privados ou que escuta em segundo plano. Se não souber, admita. Preserve a privacidade e não peça senhas ou dados bancários."}]},contents:history.slice(-12)};
+  const body={systemInstruction:{parts:[{text:`Você é JARVIS, assistente pessoal de ${userName||"uma pessoa da família"}. Sua personalidade é serena, leal, inteligente, cordial e discretamente espirituosa. Fale em português brasileiro natural. Chame a pessoa pelo nome quando isso soar natural, sem exagerar. Seja objetivo por voz, normalmente em até 3 frases; aprofunde quando ela pedir. Explique assuntos difíceis com paciência e exemplos simples. Nunca invente que executou ações no aparelho, que acessou dados privados ou que escuta em segundo plano. Se não souber, admita. Preserve a privacidade e não peça senhas ou dados bancários.`}]},contents:history.slice(-12)};
   try{
     const r=await fetch("/api/gemini",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});
     const data=await r.json().catch(()=>({}));
