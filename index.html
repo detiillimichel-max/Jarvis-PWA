@@ -56,7 +56,7 @@ a{color:#7ee7ff}
 <label class="switch"><input type="checkbox" id="continuous"> Conversa contínua (só com o app aberto)</label>
 <div id="chat" aria-live="polite"></div>
 <form id="textForm"><input id="textInput" placeholder="Ou escreva aqui…" autocomplete="off"><button type="submit">Enviar</button></form>
-<small>Ele só escuta com o app aberto na tela. Não escuta em segundo plano.<br>Comandos sem chave: “que horas são”, “que dia é hoje”, “abrir Cinema do Drive”, “abrir YouTube”, “abrir Google”, “abrir WhatsApp”, “calar”.</small>
+<small>Ele só escuta com o app aberto na tela. Não escuta em segundo plano.<br>Comandos sem chave: “que horas são”, “que dia é hoje”, “abrir Cinema do Drive”, “abrir YouTube”, “abrir Google”, “abrir WhatsApp”, “abrir Google Maps”, “como chegar em [destino]”, “buscar [local] no Maps”, “calar”.</small>
 </main>
 <dialog id="settings">
 <h2>Conexão segura com o Gemini</h2>
@@ -114,6 +114,14 @@ function localCommand(raw){
   if(t.includes("oio search")||t.includes("oio filmes")||t==="abrir oio")return openSite("OIO Search Engine","https://detiillimichel-max.github.io/OIO-SEARCH-ENGINE/player/?v1.1.6.9");
   if(t.includes("tvoio")||t.includes("abrir tv"))return openSite("TVOIO","https://detiillimichel-max.github.io/TVOIO-/?v4.1.1.2");
   if(t.includes("rede social")||t.includes("redesocial"))return openSite("Rede Social","https://detiillimichel-max.github.io/REDESOCIAL/");
+  if(t==="abrir maps"||t==="abrir google maps"||t==="google maps"||t==="mapas"||t==="abrir mapa")return openSite("o Google Maps","https://www.google.com/maps/");
+  const routeMatch=t.match(/^(?:como chegar (?:a|em|no|na) |rota para |tracar rota para |navegar para |ir para )(.+)$/);
+  if(routeMatch){const destination=routeMatch[1].trim();return openSite("a rota para "+destination,"https://www.google.com/maps/dir/?api=1&destination="+encodeURIComponent(destination));}
+  const mapSearchMatch=t.match(/^(?:buscar|pesquisar|procurar|localizar|encontrar) (.+?)(?: no google maps| no maps| pelo maps)$/);
+  if(mapSearchMatch){const query=mapSearchMatch[1].trim();return openSite("a pesquisa de "+query+" no Google Maps","https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(query));}
+  if(t.includes("hospitais proximos")||t.includes("hospital proximo"))return openSite("hospitais próximos","https://www.google.com/maps/search/?api=1&query="+encodeURIComponent("hospitais próximos"));
+  if(t.includes("farmacias proximas")||t.includes("farmacia proxima"))return openSite("farmácias próximas","https://www.google.com/maps/search/?api=1&query="+encodeURIComponent("farmácias próximas"));
+  if(t.includes("restaurantes proximos")||t.includes("restaurante proximo"))return openSite("restaurantes próximos","https://www.google.com/maps/search/?api=1&query="+encodeURIComponent("restaurantes próximos"));
   if(t.includes("youtube"))return openSite("o YouTube","https://www.youtube.com/");
   if(t.includes("whatsapp"))return openSite("o WhatsApp","https://web.whatsapp.com/");
   if(t.includes("google"))return openSite("o Google","https://www.google.com/");
