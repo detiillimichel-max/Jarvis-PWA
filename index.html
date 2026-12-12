@@ -80,6 +80,9 @@ localStorage.removeItem("jarvis_gemini_key");
 const $=id=>document.getElementById(id);
 const MEMORY_KEY="jarvis_conversation_v1";
 const history=loadMemory();
+let appCatalog=[];
+fetch("./apps.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("catálogo indisponível");return r.json();}).then(data=>{appCatalog=Array.isArray(data.apps)?data.apps:[];}).catch(()=>{appCatalog=[];});
+
 let recognition=null,listening=false,speaking=false,installPrompt=null;
 const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();
 function setState(state,text){$("orb").className=state||"";$("orbText").textContent=text;}
@@ -110,6 +113,12 @@ function localCommand(raw){
   if(/^(calar|para|parar|silencio|cala a boca)/.test(t)){speechSynthesis.cancel();speaking=false;setState("","AO SEU DISPOR");status("Silêncio, senhor.");return true;}
   if(t.includes("que horas")||t.includes("hora certa")){const h=new Date().toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"});speak("São "+h+", senhor.");return true;}
   if(t.includes("que dia")||t.includes("data de hoje")||t.includes("dia e hoje")){const d=new Date().toLocaleDateString("pt-BR",{weekday:"long",day:"numeric",month:"long",year:"numeric"});speak("Hoje é "+d+", senhor.");return true;}
+  const openMatch=t.match(/^(?:abrir|iniciar|acessar) (.+)$/);
+  if(openMatch&&appCatalog.length){
+    const wanted=openMatch[1].trim();
+    const found=appCatalog.find(app=>norm(app.name)===wanted||(app.aliases||[]).some(alias=>norm(alias)===wanted));
+    if(found)return openSite(found.name,found.url);
+  }
   if(t.includes("cinema do drive")||t.includes("meus filmes"))return openSite("o Cinema do Drive","https://detiillimichel-max.github.io/Pictures-Filmes/");
   if(t.includes("oio search")||t.includes("oio filmes")||t==="abrir oio")return openSite("OIO Search Engine","https://detiillimichel-max.github.io/OIO-SEARCH-ENGINE/player/?v1.1.6.9");
   if(t.includes("tvoio")||t.includes("abrir tv"))return openSite("TVOIO","https://detiillimichel-max.github.io/TVOIO-/?v4.1.1.2");
