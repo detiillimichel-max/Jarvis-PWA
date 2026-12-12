@@ -104,7 +104,7 @@ function speak(text,done){
   speechSynthesis.speak(u);
 }
 function maybeContinue(){if($("continuous").checked&&!listening&&!speaking)setTimeout(startListening,450);}
-function openSite(name,url){speak("Abrindo "+name+", senhor.");window.setTimeout(()=>window.open(url,"_blank","noopener"),250);return true;}
+function openSite(name,url){status("Abrindo "+name+", senhor.");window.location.assign(url);return true;}
 function localCommand(raw){
   const t=norm(raw);
   if(/^(calar|para|parar|silencio|cala a boca)/.test(t)){speechSynthesis.cancel();speaking=false;setState("","AO SEU DISPOR");status("Silêncio, senhor.");return true;}
