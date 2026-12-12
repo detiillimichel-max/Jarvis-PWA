@@ -125,3 +125,42 @@ dialog .row{margin-top:18px}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+/* Composer de conversa e orbe tocável */
+.headerActions{display:flex;align-items:center;gap:8px}
+#profileBtn{min-height:38px;padding:7px 11px;font-size:.82rem;color:#bfefff}
+#orb{
+  appearance:none;-webkit-appearance:none;display:flex;flex-direction:column;gap:8px;
+  width:min(58vw,238px);padding:0;margin:28px auto 18px;border-radius:50%;
+  color:var(--cyan);cursor:pointer;touch-action:manipulation;
+}
+#orb:focus-visible{outline:3px solid var(--cyan);outline-offset:8px}
+#orbIcon{display:flex;align-items:center;justify-content:center;width:100%;height:100%;position:absolute;inset:0}
+#orbIcon svg{width:38px;height:38px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 9px rgba(103,227,255,.6))}
+#orbText{position:absolute;top:calc(100% + 27px);left:0;right:0;padding:0!important;color:#c8f5ff!important;font-size:clamp(22px,5vw,30px)!important;letter-spacing:0!important;white-space:nowrap}
+#status{margin:65px 0 18px;min-height:26px;color:#91adbf}
+#orb.listening{background:radial-gradient(circle at 50% 43%,rgba(30,156,195,.58),rgba(7,36,58,.96) 62%,#04101b 78%)}
+#orb.listening #orbIcon svg{animation:micBeat .75s ease-in-out infinite alternate}
+#orb.speaking #orbIcon svg{animation:micBeat .55s ease-in-out infinite alternate}
+@keyframes micBeat{to{transform:scale(1.18);filter:drop-shadow(0 0 15px rgba(103,227,255,.9))}}
+#chat{max-height:32vh;margin:14px 0 16px}
+.composer{display:flex;align-items:center;gap:10px;padding:10px 10px 10px 20px;border:1px solid rgba(93,190,225,.08);border-radius:32px;background:#102437;box-shadow:inset 0 1px rgba(255,255,255,.025)}
+.composer input{flex:1;width:100%;min-height:58px;padding:8px 0;border:0;outline:0!important;background:transparent;font-size:1rem;box-shadow:none}
+.composer input:focus{border:0;box-shadow:none}
+.composer #sendBtn{display:flex;align-items:center;justify-content:center;flex:0 0 54px;width:54px;height:54px;min-height:54px;min-width:54px;padding:0;border:0;border-radius:50%;background:#087fa9;color:white;box-shadow:0 5px 18px rgba(0,132,185,.2)}
+.composer #sendBtn svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.voiceHint{margin:10px 0 16px;color:#91adbf;font-size:.82rem;letter-spacing:.01em}
+.secondaryActions{justify-content:center;margin:10px 0}
+.secondaryActions #stopBtn{max-width:190px}
+.userDialog{max-width:420px}
+.userDialog form{display:block}
+.userDialog form .row button{width:100%}
+.privacyNote{font-size:.78rem!important;color:#829fb2!important}
+@media(max-width:420px){
+  .headerActions{gap:5px}
+  #profileBtn{padding:6px 8px;font-size:.75rem}
+  #settingsBtn{padding:7px 9px}
+  #orb{margin-top:25px}
+  .composer{padding-left:16px}
+  .composer input{font-size:.92rem}
+}
