@@ -7,8 +7,9 @@ const MAX_BODY_BYTES = 20 * 1024;
 const requestBuckets = new Map();
 
 function getClientKey(req) {
+  const trustedIp = req.headers["x-real-ip"];
   const forwarded = req.headers["x-forwarded-for"];
-  const ip = Array.isArray(forwarded) ? forwarded[0] : String(forwarded || "").split(",")[0].trim();
+  const ip = String(trustedIp || (Array.isArray(forwarded) ? forwarded[0] : String(forwarded || "").split(",")[0])).trim();
   return ip || "unknown";
 }
 
