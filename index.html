@@ -68,11 +68,26 @@ a{color:#7ee7ff}
 <h2>Conexão segura com o Gemini</h2>
 <p>A chave de API fica protegida nas variáveis de ambiente da Vercel. Ela não é enviada ao navegador nem armazenada neste celular.</p>
 <p>Para configurar ou trocar a chave, use as configurações do projeto Jarvis-PWA na Vercel.</p>
-<label for="voiceSel">Voz alternativa do celular</label>
+<label for="ttsVoiceSel">Voz masculina padrão do Jarvis</label>
+<select id="ttsVoiceSel">
+  <option value="Algieba">Algieba — masculina suave (padrão)</option>
+  <option value="Algenib">Algenib — masculina grave</option>
+  <option value="Alnilam">Alnilam — masculina firme</option>
+  <option value="Charon">Charon — masculina informativa</option>
+  <option value="Orus">Orus — masculina firme</option>
+  <option value="Rasalgethi">Rasalgethi — masculina informativa</option>
+  <option value="Schedar">Schedar — masculina equilibrada</option>
+  <option value="Umbriel">Umbriel — masculina tranquila</option>
+  <option value="Zubenelgenubi">Zubenelgenubi — masculina casual</option>
+</select>
+<label for="voiceSpeed">Velocidade da fala: <strong id="voiceSpeedLabel">1.0x</strong></label>
+<input id="voiceSpeed" type="range" min="0.8" max="1.2" step="0.1" value="1.0">
+<label for="voiceSel">Voz alternativa do Android (emergência)</label>
 <select id="voiceSel"></select>
-<label class="switch"><input type="checkbox" id="neuralVoice" checked> Voz neural masculina ElevenLabs (usa créditos)</label>
-<p><button id="testVoice" type="button">▶ Testar voz do Jarvis</button></p>
-<p id="voiceStatus">Voz neural ativada. Se a API não estiver disponível, o Jarvis usará a voz do celular.</p>
+<label class="switch"><input type="checkbox" id="neuralVoice" checked> Usar voz neural masculina Gemini TTS</label>
+<label class="switch"><input type="checkbox" id="fallbackAndroid" checked> Usar voz do Android se o serviço falhar</label>
+<p><button id="testVoice" type="button">▶ Testar voz masculina do Jarvis</button></p>
+<p id="voiceStatus">Voz masculina Gemini ativada. Cache local por 7 dias; fallback Android ativado.</p>
 <p id="keyStatus">Escolha um teste abaixo. As chaves nunca aparecem nesta tela.</p>
 <h3>Testes de conexão</h3>
 <p>Toque em cada botão. Cada teste faz uma chamada pequena ao serviço e pode consumir uma fração da sua cota.</p>
@@ -94,6 +109,7 @@ a{color:#7ee7ff}
 <div id="memoryList"></div>
 <div class="row"><button id="clearMemoryBtn" class="danger" type="button">Apagar toda a memória</button><button id="closeMemoryBtn" type="button">Fechar</button></div>
 </dialog>
+<script src="./js/voice-cache.js"></script>
 <script>
 "use strict";
 // Remove a chave antiga que versões anteriores guardavam neste aparelho.
@@ -123,7 +139,7 @@ function finishSpeech(done){
 function speakNative(text,done){
   if(!("speechSynthesis" in window)){finishSpeech(done);return;}
   speechSynthesis.cancel();
-  const u=new SpeechSynthesisUtterance(text);u.lang="pt-BR";u.rate=0.94;u.pitch=1.02;u.volume=1;
+  const u=new SpeechSynthesisUtterance(text);u.lang="pt-BR";u.rate=1.0;u.pitch=1.0;u.volume=1;
   const v=voices().find(x=>x.name===localStorage.getItem("jarvis_voice"))||voices()[0];
   if(v)u.voice=v;
   speaking=true;setState("speaking","FALANDO");
@@ -132,23 +148,35 @@ function speakNative(text,done){
 }
 async function speak(text,done){
   addMsg("jarvis",text);
-  if($("neuralVoice")?.checked && localStorage.getItem("jarvis_neural_voice")!=="off"){
+  const neuralEnabled=$("neuralVoice")?.checked && localStorage.getItem("jarvis_neural_voice")!=="off";
+  if(neuralEnabled){
     try{
       speechSynthesis.cancel();
       if(neuralAudio){neuralAudio.pause();neuralAudio=null;}
-      speaking=true;setState("speaking","GERANDO VOZ");status("Preparando a voz neural…");
-      const response=await fetch("/api/voice",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({text:text.slice(0,1200)})});
-      if(!response.ok){const error=await response.json().catch(()=>({}));throw new Error(error.error||("HTTP "+response.status));}
-      const blob=await response.blob();
+      const voice=localStorage.getItem("jarvis_tts_voice")||"Algieba";
+      const speed=Number(localStorage.getItem("jarvis_voice_speed")||"1.0");
+      const cacheKey=await JarvisVoiceCache.digest(text.slice(0,1200),voice,speed);
+      let blob=await JarvisVoiceCache.get(cacheKey).catch(()=>null);
+      if(!blob){
+        speaking=true;setState("speaking","GERANDO VOZ");status("Gerando voz masculina do Jarvis…");
+        const response=await fetch("/api/voice",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({text:text.slice(0,1200),voice,speed})});
+        if(!response.ok){const error=await response.json().catch(()=>({}));throw new Error(error.error||("HTTP "+response.status));}
+        blob=await response.blob();
+        if(!blob.size)throw new Error("O serviço retornou áudio vazio.");
+        await JarvisVoiceCache.put(cacheKey,blob).catch(()=>{});
+      }else{status("Reproduzindo áudio salvo no cache…");}
       const url=URL.createObjectURL(blob);
       const audio=new Audio(url);neuralAudio=audio;
       audio.onended=()=>{URL.revokeObjectURL(url);neuralAudio=null;finishSpeech(done);};
-      audio.onerror=()=>{URL.revokeObjectURL(url);neuralAudio=null;speakNative(text,done);};
+      audio.onerror=()=>{URL.revokeObjectURL(url);neuralAudio=null;if(localStorage.getItem("jarvis_android_fallback")!=="off")speakNative(text,done);else finishSpeech(done);};
       await audio.play();
+      speaking=true;setState("speaking","FALANDO");
       return;
     }catch(error){
-      $("voiceStatus").textContent="ElevenLabs indisponível: "+error.message+". Usando voz do celular.";
+      $("voiceStatus").textContent="Gemini TTS indisponível: "+error.message+(localStorage.getItem("jarvis_android_fallback")!=="off"?". Usando voz do Android.":".");
       if(neuralAudio){neuralAudio.pause();neuralAudio=null;}
+      if(localStorage.getItem("jarvis_android_fallback")!=="off"){speakNative(text,done);return;}
+      finishSpeech(done);return;
     }
   }
   speakNative(text,done);
@@ -230,9 +258,16 @@ function clearMemory(){history.length=0;localStorage.removeItem(MEMORY_KEY);$("c
 $("clearMemoryBtn").onclick=()=>{if(confirm("Apagar todas as conversas salvas neste aparelho?"))clearMemory();};
 $("clearChatBtn").onclick=()=>{if(confirm("Apagar a conversa e a memória local?"))clearMemory();};
 $("voiceSel").onchange=e=>localStorage.setItem("jarvis_voice",e.target.value);
+$("ttsVoiceSel").value=localStorage.getItem("jarvis_tts_voice")||"Algieba";
+$("ttsVoiceSel").onchange=e=>localStorage.setItem("jarvis_tts_voice",e.target.value);
+$("voiceSpeed").value=localStorage.getItem("jarvis_voice_speed")||"1.0";
+$("voiceSpeedLabel").textContent=Number($("voiceSpeed").value).toFixed(1)+"x";
+$("voiceSpeed").oninput=e=>{const value=Number(e.target.value);$("voiceSpeedLabel").textContent=value.toFixed(1)+"x";localStorage.setItem("jarvis_voice_speed",value.toFixed(1));};
 $("neuralVoice").checked=localStorage.getItem("jarvis_neural_voice")!=="off";
-$("neuralVoice").onchange=e=>{localStorage.setItem("jarvis_neural_voice",e.target.checked?"on":"off");$("voiceStatus").textContent=e.target.checked?"Voz neural ativada. Se falhar, usará a voz do celular.":"Voz neural desligada. Usando a voz do celular sem consumir créditos ElevenLabs.";};
-$("testVoice").onclick=()=>speak("Olá, senhor. Sou o Jarvis. Voz neural em teste. Ao seu dispor.");
+$("neuralVoice").onchange=e=>{localStorage.setItem("jarvis_neural_voice",e.target.checked?"on":"off");$("voiceStatus").textContent=e.target.checked?"Voz neural Gemini ativada.":"Voz neural desligada; usando Android.";};
+$("fallbackAndroid").checked=localStorage.getItem("jarvis_android_fallback")!=="off";
+$("fallbackAndroid").onchange=e=>{localStorage.setItem("jarvis_android_fallback",e.target.checked?"on":"off");$("voiceStatus").textContent=e.target.checked?"Fallback Android ativado.":"Fallback Android desativado.";};
+$("testVoice").onclick=()=>speak("Olá, senhor. Sou o Jarvis. Esta é a minha voz masculina padrão. Ao seu dispor.");
 async function runServiceTest(service,button){
   const output=$("result-"+service);
   if(!output)return;
