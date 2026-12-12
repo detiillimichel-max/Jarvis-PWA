@@ -39,6 +39,10 @@ dialog ol{text-align:left;line-height:1.6;padding-left:22px}
 a{color:#7ee7ff}
 .switch{display:flex;align-items:center;justify-content:center;gap:10px;margin:12px 0}
 .switch input{flex:none;width:22px;height:22px}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.tools button{flex:1;min-width:130px}
+#memoryList{max-height:45vh;overflow:auto;text-align:left}
+.memoryItem{padding:9px;border-bottom:1px solid #174a66}
+.danger{border-color:#a44;background:#3a1420}
 </style>
 </head>
 <body>
@@ -48,6 +52,7 @@ a{color:#7ee7ff}
 <p id="status">Toque no botão e fale, senhor.</p>
 <button id="talk" type="button">🎙 Falar com o Jarvis</button>
 <div class="row"><button id="stopBtn" type="button">⏹ Parar de falar</button><button id="installBtn" type="button" hidden>📲 Instalar app</button></div>
+<div class="tools"><button id="memoryBtn" type="button">🧠 Memória</button><button id="clearChatBtn" type="button">🗑 Limpar conversa</button></div>
 <label class="switch"><input type="checkbox" id="continuous"> Conversa contínua (só com o app aberto)</label>
 <div id="chat" aria-live="polite"></div>
 <form id="textForm"><input id="textInput" placeholder="Ou escreva aqui…" autocomplete="off"><button type="submit">Enviar</button></form>
@@ -62,16 +67,27 @@ a{color:#7ee7ff}
 <p id="keyStatus"></p>
 <div class="row"><button id="testApi" type="button">Testar conexão</button><button id="closeSettings" type="button">Fechar</button></div>
 </dialog>
+<dialog id="memoryDialog">
+<h2>Memória do Jarvis</h2>
+<p>As conversas ficam guardadas somente neste aparelho. Você pode apagar tudo quando quiser.</p>
+<div id="memoryList"></div>
+<div class="row"><button id="clearMemoryBtn" class="danger" type="button">Apagar toda a memória</button><button id="closeMemoryBtn" type="button">Fechar</button></div>
+</dialog>
 <script>
 "use strict";
 // Remove a chave antiga que versões anteriores guardavam neste aparelho.
 localStorage.removeItem("jarvis_gemini_key");
 const $=id=>document.getElementById(id);
-const history=[];
+const MEMORY_KEY="jarvis_conversation_v1";
+const history=loadMemory();
 let recognition=null,listening=false,speaking=false,installPrompt=null;
 const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();
 function setState(state,text){$("orb").className=state||"";$("orbText").textContent=text;}
 function status(t){$("status").textContent=t;}
+function loadMemory(){try{const data=JSON.parse(localStorage.getItem(MEMORY_KEY)||"[]");return Array.isArray(data)?data.slice(-40):[];}catch(_){return [];}}
+function saveMemory(){try{localStorage.setItem(MEMORY_KEY,JSON.stringify(history.slice(-40)));}catch(_){status("Memória local cheia. Apague conversas antigas.");}}
+function renderMemory(){ $("memoryList").innerHTML=""; if(!history.length){$("memoryList").textContent="Nenhuma conversa salva.";return;} history.forEach((m,i)=>{const d=document.createElement("div");d.className="memoryItem";d.textContent=(m.role==="user"?"Você: ":"Jarvis: ")+((m.parts||[]).map(p=>p.text||"").join(" ")).slice(0,240);$("memoryList").appendChild(d);});}
+function restoreChat(){history.forEach(m=>addMsg(m.role==="user"?"me":"jarvis",(m.parts||[]).map(p=>p.text||"").join(" ")));}
 function addMsg(who,text){const div=document.createElement("div");div.className="msg "+who;div.textContent=text;$("chat").appendChild(div);$("chat").scrollTop=$("chat").scrollHeight;return div;}
 function voices(){return speechSynthesis.getVoices().filter(v=>v.lang&&v.lang.toLowerCase().startsWith("pt"));}
 function fillVoices(){const sel=$("voiceSel");const vs=voices();sel.innerHTML="";if(!vs.length){sel.innerHTML='<option value="">Voz padrão do celular</option>';return;}vs.forEach((v,i)=>{const o=document.createElement("option");o.value=v.name;o.textContent=v.name+" ("+v.lang+")";sel.appendChild(o);});const saved=localStorage.getItem("jarvis_voice");if(saved)sel.value=saved;}
@@ -80,7 +96,7 @@ function speak(text,done){
   addMsg("jarvis",text);
   if(!("speechSynthesis" in window)){if(done)done();return;}
   speechSynthesis.cancel();
-  const u=new SpeechSynthesisUtterance(text);u.lang="pt-BR";u.rate=1;
+  const u=new SpeechSynthesisUtterance(text);u.lang="pt-BR";u.rate=0.94;u.pitch=1.02;u.volume=1;
   const v=voices().find(x=>x.name===localStorage.getItem("jarvis_voice"))||voices()[0];
   if(v)u.voice=v;
   speaking=true;setState("speaking","FALANDO");
@@ -88,13 +104,16 @@ function speak(text,done){
   speechSynthesis.speak(u);
 }
 function maybeContinue(){if($("continuous").checked&&!listening&&!speaking)setTimeout(startListening,450);}
-function openSite(name,url){speak("Abrindo "+name+", senhor.",()=>window.open(url,"_blank"));return true;}
+function openSite(name,url){speak("Abrindo "+name+", senhor.");window.setTimeout(()=>window.open(url,"_blank","noopener"),250);return true;}
 function localCommand(raw){
   const t=norm(raw);
   if(/^(calar|para|parar|silencio|cala a boca)/.test(t)){speechSynthesis.cancel();speaking=false;setState("","AO SEU DISPOR");status("Silêncio, senhor.");return true;}
   if(t.includes("que horas")||t.includes("hora certa")){const h=new Date().toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"});speak("São "+h+", senhor.");return true;}
   if(t.includes("que dia")||t.includes("data de hoje")||t.includes("dia e hoje")){const d=new Date().toLocaleDateString("pt-BR",{weekday:"long",day:"numeric",month:"long",year:"numeric"});speak("Hoje é "+d+", senhor.");return true;}
   if(t.includes("cinema do drive")||t.includes("meus filmes"))return openSite("o Cinema do Drive","https://detiillimichel-max.github.io/Pictures-Filmes/");
+  if(t.includes("oio search")||t.includes("oio filmes")||t==="abrir oio")return openSite("OIO Search Engine","https://detiillimichel-max.github.io/OIO-SEARCH-ENGINE/player/?v1.1.6.9");
+  if(t.includes("tvoio")||t.includes("abrir tv"))return openSite("TVOIO","https://detiillimichel-max.github.io/TVOIO-/?v4.1.1.2");
+  if(t.includes("rede social")||t.includes("redesocial"))return openSite("Rede Social","https://detiillimichel-max.github.io/REDESOCIAL/");
   if(t.includes("youtube"))return openSite("o YouTube","https://www.youtube.com/");
   if(t.includes("whatsapp"))return openSite("o WhatsApp","https://web.whatsapp.com/");
   if(t.includes("google"))return openSite("o Google","https://www.google.com/");
@@ -103,18 +122,18 @@ function localCommand(raw){
 }
 async function askGemini(text){
   setState("speaking","PENSANDO");status("Pensando…");
-  history.push({role:"user",parts:[{text}]});
-  const body={systemInstruction:{parts:[{text:"Você é o Jarvis, assistente pessoal educado do Michel. Responda sempre em português do Brasil, de forma curta e clara para ser ouvida por voz, no máximo 3 frases, tratando-o por senhor de vez em quando, sem exagero. Não invente que pode mexer no celular ou escutar em segundo plano."}]},contents:history.slice(-12)};
+  history.push({role:"user",parts:[{text}]});saveMemory();
+  const body={systemInstruction:{parts:[{text:"Você é JARVIS, assistente pessoal do Michel. Sua personalidade é inspirada em um mordomo tecnológico: sereno, leal, inteligente, atento, cordial e discretamente espirituoso. Fale em português brasileiro natural. Trate o usuário por senhor ocasionalmente, sem repetir isso em toda frase. Seja objetivo por voz, normalmente em até 3 frases; aprofunde quando ele pedir. Explique assuntos difíceis com paciência e exemplos simples. Nunca invente que executou ações no aparelho, que acessou dados privados ou que escuta em segundo plano. Se não souber, admita. Ao receber pedidos sobre os projetos do Michel, ajude com precisão e preserve os projetos independentes."}]},contents:history.slice(-12)};
   try{
     const r=await fetch("/api/gemini",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});
     const data=await r.json().catch(()=>({}));
     if(!r.ok)throw new Error((data.error&&data.error.message)||("erro "+r.status));
     const reply=((data.candidates||[])[0]?.content?.parts||[]).map(p=>p.text||"").join("").trim();
     if(!reply)throw new Error("resposta vazia");
-    history.push({role:"model",parts:[{text:reply}]});
+    history.push({role:"model",parts:[{text:reply}]});saveMemory();
     speak(reply);
   }catch(e){
-    history.pop();setState("","AO SEU DISPOR");
+    history.pop();saveMemory();setState("","AO SEU DISPOR");
     speak("Desculpe, senhor. Não consegui falar com o Gemini. Confira sua chave e sua internet, e tente de novo.");
     status("Erro do Gemini: "+e.message);
   }
@@ -141,6 +160,11 @@ $("stopBtn").onclick=()=>{speechSynthesis.cancel();speaking=false;setState("","A
 $("textForm").onsubmit=e=>{e.preventDefault();const v=$("textInput").value;$("textInput").value="";handle(v);};
 $("settingsBtn").onclick=()=>{fillVoices();$("settings").showModal();};
 $("closeSettings").onclick=()=>$("settings").close();
+$("memoryBtn").onclick=()=>{renderMemory();$("memoryDialog").showModal();};
+$("closeMemoryBtn").onclick=()=>$("memoryDialog").close();
+function clearMemory(){history.length=0;localStorage.removeItem(MEMORY_KEY);$("chat").innerHTML="";renderMemory();status("Memória apagada deste aparelho.");}
+$("clearMemoryBtn").onclick=()=>{if(confirm("Apagar todas as conversas salvas neste aparelho?"))clearMemory();};
+$("clearChatBtn").onclick=()=>{if(confirm("Apagar a conversa e a memória local?"))clearMemory();};
 $("voiceSel").onchange=e=>localStorage.setItem("jarvis_voice",e.target.value);
 $("testApi").onclick=async()=>{
   $("keyStatus").textContent="Testando conexão segura…";
@@ -158,7 +182,7 @@ window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();installProm
 $("installBtn").onclick=async()=>{if(installPrompt){installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;$("installBtn").hidden=true;}};
 if("serviceWorker" in navigator)navigator.serviceWorker.register("./sw.js").catch(()=>{});
 window.__jarvisTest={handle,localCommand,norm};
-addMsg("jarvis","Olá, senhor. Sou o Jarvis. Toque em Falar, ou escreva abaixo.");
+if(history.length)restoreChat();else addMsg("jarvis","Olá, senhor. Sou o Jarvis. Toque em Falar, ou escreva abaixo.");
 </script>
 </body>
 </html>
