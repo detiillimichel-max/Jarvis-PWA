@@ -1,7 +1,7 @@
 {
   "name": "Jarvis PWA",
   "short_name": "Jarvis",
-  "description": "Assistente de voz em português, com a sua chave gratuita do Google Gemini guardada só no seu celular.",
+  "description": "Assistente de voz em português com conexão segura ao Google Gemini.",
   "lang": "pt-BR",
   "start_url": "./index.html",
   "scope": "./",
