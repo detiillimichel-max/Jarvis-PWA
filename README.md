@@ -43,3 +43,14 @@ As conversas são salvas somente no armazenamento local do navegador (`localStor
 
 ## Deploy
 O repositório GitHub está conectado à Vercel. Commits na branch `main` geram novos deployments.
+
+
+## Voz masculina e cache local
+- Voz principal: Gemini TTS `gemini-3.8-flash-lite-tts`, chamado somente pelo endpoint seguro `api/voice.js`.
+- Usa a variável existente `GEMINI_API_KEY` no servidor da Vercel; nenhuma chave é enviada ao navegador.
+- Voz padrão masculina: `Algieba`; também há opções masculinas para seleção no painel.
+- Velocidade padrão: 1.0x. Fallback para a voz nativa do Android ativado por padrão.
+- O áudio é armazenado localmente no IndexedDB por até 7 dias, limitado a 50 MB. A chave do cache considera texto, voz e velocidade.
+- O cache é individual por aparelho e não sincroniza entre dispositivos. Respostas novas continuam gerando áudio; frases idênticas com a mesma voz e velocidade podem ser reutilizadas.
+- ElevenLabs deixa de ser o provedor principal de voz; a variável antiga pode permanecer cadastrada sem ser utilizada.
+- O teste Gemini TTS no painel gera um áudio curto e pode consumir uma pequena quantidade da cota.
