@@ -2,24 +2,26 @@
 
 Assistente de voz em português para celular, instalável como PWA.
 
-- Toque para falar (reconhecimento de voz pt-BR no Chrome Android) e respostas faladas.
-- Conversa com o Google Gemini por uma Vercel Function. A chave fica no servidor, na variável secreta `GEMINI_API_KEY`; nunca é enviada ao navegador nem armazenada no repositório.
-- Comandos sem chave: horas, data, abrir Cinema do Drive, YouTube, Google e WhatsApp, e calar.
-- Só escuta com o app aberto. Não escuta em segundo plano.
-- Sem rastreamento.
+## Recursos
+- Conversa com Google Gemini pela API segura da Vercel.
+- Chave mantida no servidor em `GEMINI_API_KEY`.
+- Personalidade Jarvis em português brasileiro.
+- Memória de conversa local no aparelho, com opção de apagar.
+- Comandos locais para abrir Cinema do Drive, OIO Search Engine, TVOIO, Rede Social, YouTube, Google e WhatsApp.
+- Voz configurável e fala com velocidade ajustada.
+- Comandos básicos sem IA: hora, data e silêncio.
 
-## Configuração na Vercel
+## Segurança
+- A API valida método, formato, tamanho do corpo, quantidade de mensagens e tamanho individual.
+- Há um limitador temporário de 20 requisições por minuto por IP e instância da função.
+- **Limitação:** o contador em memória é reiniciado quando a função escala ou reinicia. Para proteção forte e compartilhada entre instâncias, configure rate limiting no Vercel Firewall ou use um armazenamento externo com contador atômico.
+- Nunca exponha a chave em HTML, JavaScript público, GitHub ou variáveis com prefixos públicos.
 
-1. Abra o projeto **Jarvis-PWA** na Vercel.
-2. Entre em **Settings → Environment Variables**.
-3. Crie `GEMINI_API_KEY`, tipo **Secret**, nos ambientes Production, Preview e Development conforme necessário.
-4. Salve e faça um novo deployment para aplicar a variável.
-5. Abra o app e use **Conexão → Testar conexão**.
+## Variáveis Vercel
+- `GEMINI_API_KEY`: chave do Google AI Studio, tipo Secret, ambiente Production (e Preview/Development se forem usados).
 
-A chave é lida somente por `api/gemini.js` com `process.env.GEMINI_API_KEY`. Não use prefixos públicos como `VITE_` ou `NEXT_PUBLIC_`.
+## Privacidade da memória
+As conversas são salvas somente no armazenamento local do navegador (`localStorage`) deste aparelho. Não são sincronizadas entre dispositivos. Use **Memória → Apagar toda a memória** para removê-las.
 
-## Como usar
-
-1. Abra o endereço do app no Chrome do celular e instale o PWA.
-2. Toque em **Falar com o Jarvis** ou escreva sua pergunta.
-3. A primeira resposta de IA depende da configuração da variável secreta acima.
+## Deploy
+O repositório GitHub está conectado à Vercel. Commits na branch `main` geram novos deployments.
