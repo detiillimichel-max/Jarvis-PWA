@@ -41,7 +41,7 @@ module.exports = async function handler(req, res) {
     tavily: process.env.TAVILY_API_KEY,
     serper: process.env.SERPER_API_KEY,
     firecrawl: process.env.FIRECRAWL_API_KEY,
-    elevenlabs: process.env.ELEVENLABS_API_KEY,
+    "gemini-tts": process.env.GEMINI_API_KEY,
     huggingface: process.env.HUGGINGFACE_API_KEY
   };
   if (!Object.prototype.hasOwnProperty.call(configs, service)) return res.status(400).json({ ok: false, message: "Serviço inválido." });
@@ -81,9 +81,21 @@ module.exports = async function handler(req, res) {
         body: JSON.stringify({ url: "https://example.com", formats: ["markdown"] })
       }, 20000);
       if (result.ok && (result.data?.data?.markdown || result.data?.markdown)) return res.status(200).json({ ok: true, configured: true, message: "Firecrawl extraiu a página de teste." });
-    } else if (service === "elevenlabs") {
-      result = await call("https://api.elevenlabs.io/v1/user", { headers: { "xi-api-key": configs.elevenlabs } });
-      if (result.ok && result.data) return res.status(200).json({ ok: true, configured: true, message: "ElevenLabs autenticou. Voz ainda não está integrada ao Jarvis." });
+    } else if (service === "gemini-tts") {
+      result = await call("https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash-lite-tts:generateContent", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "x-goog-api-key": configs["gemini-tts"] },
+        body: JSON.stringify({
+          contents: [{ role: "user", parts: [{ text: "Teste de voz." }] }],
+          generationConfig: {
+            responseModalities: ["AUDIO"],
+            speechConfig: { languageCode: "pt-BR", voiceConfig: { prebuiltVoiceConfig: { voiceName: "Algieba" } } }
+          }
+        })
+      }, 25000);
+      const audioParts = result.data?.candidates?.[0]?.content?.parts || [];
+      if (result.ok && audioParts.some(part => part?.inlineData?.data && String(part.inlineData.mimeType || "").startsWith("audio/")))
+        return res.status(200).json({ ok: true, configured: true, message: "Gemini TTS gerou áudio masculino de teste." });
     } else if (service === "huggingface") {
       result = await call("https://huggingface.co/api/whoami-v2", { headers: { "Authorization": "Bearer " + configs.huggingface } });
       if (result.ok && result.data) return res.status(200).json({ ok: true, configured: true, message: "Hugging Face autenticou. Modelos ainda não estão integrados ao Jarvis." });
