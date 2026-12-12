@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jarvis PWA</title>
+<meta name="theme-color" content="#04101f">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Roboto,Arial,sans-serif;background:radial-gradient(circle at 50% 18%,#0a2a4a,#04101f 65%);color:#e8f6ff;min-height:100vh}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 16px}
+h1{font-size:22px;letter-spacing:3px;margin:0;color:#7ee7ff}
+button{font:inherit;cursor:pointer;border:1px solid #1e6f8e;background:#08263d;color:#e8f6ff;border-radius:12px;padding:10px 14px}
+button:active{transform:scale(.98)}
+main{padding:0 16px 24px;max-width:640px;margin:auto;text-align:center}
+#orb{width:210px;height:210px;margin:18px auto;border-radius:50%;border:3px solid #35d5ff;box-shadow:0 0 35px #1599c4,inset 0 0 45px #0b5f86;display:flex;align-items:center;justify-content:center;position:relative;transition:.3s;background:radial-gradient(circle,#0d3d5e 0,#062238 55%,transparent 72%)}
+#orb:before,#orb:after{content:"";position:absolute;border-radius:50%;border:2px dashed #35d5ff88;inset:14px;animation:spin 14s linear infinite}
+#orb:after{inset:34px;animation-direction:reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+#orb.listening{box-shadow:0 0 60px #35d5ff,inset 0 0 60px #1599c4;transform:scale(1.05)}
+#orb.speaking{animation:pulse .7s ease-in-out infinite alternate}
+@keyframes pulse{from{transform:scale(1)}to{transform:scale(1.07)}}
+#orb span{font-size:15px;letter-spacing:2px;color:#bdf1ff;z-index:1;padding:20px}
+#talk{width:100%;padding:18px;font-size:20px;font-weight:700;background:linear-gradient(180deg,#0e7aa8,#075a80);border-color:#35d5ff;border-radius:16px}
+.row{display:flex;gap:10px;margin:12px 0}.row button{flex:1}
+#status{min-height:24px;color:#9fdfff}
+#chat{text-align:left;margin:16px 0;display:flex;flex-direction:column;gap:10px;max-height:38vh;overflow:auto}
+.msg{padding:10px 12px;border-radius:14px;line-height:1.4;white-space:pre-wrap}
+.me{background:#0b4a6b;align-self:flex-end;max-width:88%}
+.jarvis{background:#0a2236;border:1px solid #174a66;align-self:flex-start;max-width:88%}
+form{display:flex;gap:8px}input,select{flex:1;min-width:0;padding:13px;border-radius:12px;border:1px solid #1e6f8e;background:#061a2b;color:#fff;font:inherit}
+small{color:#9fc7da;line-height:1.5;display:block;margin-top:14px}
+dialog{border:1px solid #1e6f8e;border-radius:18px;background:#071c2f;color:#e8f6ff;width:min(92vw,480px);padding:20px}
+dialog::backdrop{background:#000a}
+dialog label{display:block;text-align:left;margin:14px 0 6px}
+dialog input,dialog select{width:100%}
+dialog ol{text-align:left;line-height:1.6;padding-left:22px}
+a{color:#7ee7ff}
+.switch{display:flex;align-items:center;justify-content:center;gap:10px;margin:12px 0}
+.switch input{flex:none;width:22px;height:22px}
+</style>
+</head>
+<body>
+<header><h1>JARVIS</h1><button id="settingsBtn" type="button">⚙ Chave</button></header>
+<main>
+<div id="orb"><span id="orbText">AO SEU DISPOR</span></div>
+<p id="status">Toque no botão e fale, senhor.</p>
+<button id="talk" type="button">🎙 Falar com o Jarvis</button>
+<div class="row"><button id="stopBtn" type="button">⏹ Parar de falar</button><button id="installBtn" type="button" hidden>📲 Instalar app</button></div>
+<label class="switch"><input type="checkbox" id="continuous"> Conversa contínua (só com o app aberto)</label>
+<div id="chat" aria-live="polite"></div>
+<form id="textForm"><input id="textInput" placeholder="Ou escreva aqui…" autocomplete="off"><button type="submit">Enviar</button></form>
+<small>Ele só escuta com o app aberto na tela. Não escuta em segundo plano.<br>Comandos sem chave: “que horas são”, “que dia é hoje”, “abrir Cinema do Drive”, “abrir YouTube”, “abrir Google”, “abrir WhatsApp”, “calar”.</small>
+</main>
+<dialog id="settings">
+<h2>Chave do Google Gemini</h2>
+<p>Sua chave fica <b>só neste celular</b>, nunca vai para o GitHub nem para o chat.</p>
+<ol>
+<li>Toque no botão abaixo e entre com sua conta Google.</li>
+<li>Toque em <b>Create API key</b> (criar chave).</li>
+<li>Copie a chave.</li>
+<li>Volte aqui, cole abaixo e toque em Salvar e testar.</li>
+</ol>
+<p><a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener"><button type="button">Abrir Google AI Studio</button></a></p>
+<label for="apiKey">Cole sua chave aqui</label>
+<input id="apiKey" type="password" placeholder="AIza…" autocomplete="off">
+<label for="voiceSel">Voz do Jarvis</label>
+<select id="voiceSel"></select>
+<p id="keyStatus"></p>
+<div class="row"><button id="saveKey" type="button">Salvar e testar</button><button id="closeSettings" type="button">Fechar</button></div>
+<div class="row"><button id="removeKey" type="button">Apagar chave deste celular</button></div>
+</dialog>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const MODEL="gemini-2.5-flash";
+const history=[];
+let recognition=null,listening=false,speaking=false,installPrompt=null;
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();
+function setState(state,text){$("orb").className=state||"";$("orbText").textContent=text;}
+function status(t){$("status").textContent=t;}
+function addMsg(who,text){const div=document.createElement("div");div.className="msg "+who;div.textContent=text;$("chat").appendChild(div);$("chat").scrollTop=$("chat").scrollHeight;return div;}
+function voices(){return speechSynthesis.getVoices().filter(v=>v.lang&&v.lang.toLowerCase().startsWith("pt"));}
+function fillVoices(){const sel=$("voiceSel");const vs=voices();sel.innerHTML="";if(!vs.length){sel.innerHTML='<option value="">Voz padrão do celular</option>';return;}vs.forEach((v,i)=>{const o=document.createElement("option");o.value=v.name;o.textContent=v.name+" ("+v.lang+")";sel.appendChild(o);});const saved=localStorage.getItem("jarvis_voice");if(saved)sel.value=saved;}
+if("speechSynthesis" in window){fillVoices();speechSynthesis.onvoiceschanged=fillVoices;}
+function speak(text,done){
+  addMsg("jarvis",text);
+  if(!("speechSynthesis" in window)){if(done)done();return;}
+  speechSynthesis.cancel();
+  const u=new SpeechSynthesisUtterance(text);u.lang="pt-BR";u.rate=1;
+  const v=voices().find(x=>x.name===localStorage.getItem("jarvis_voice"))||voices()[0];
+  if(v)u.voice=v;
+  speaking=true;setState("speaking","FALANDO");
+  u.onend=u.onerror=()=>{speaking=false;setState("","AO SEU DISPOR");status("Toque no botão e fale, senhor.");if(done)done();else maybeContinue();};
+  speechSynthesis.speak(u);
+}
+function maybeContinue(){if($("continuous").checked&&!listening&&!speaking)setTimeout(startListening,450);}
+function openSite(name,url){speak("Abrindo "+name+", senhor.",()=>window.open(url,"_blank"));return true;}
+function localCommand(raw){
+  const t=norm(raw);
+  if(/^(calar|para|parar|silencio|cala a boca)/.test(t)){speechSynthesis.cancel();speaking=false;setState("","AO SEU DISPOR");status("Silêncio, senhor.");return true;}
+  if(t.includes("que horas")||t.includes("hora certa")){const h=new Date().toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"});speak("São "+h+", senhor.");return true;}
+  if(t.includes("que dia")||t.includes("data de hoje")||t.includes("dia e hoje")){const d=new Date().toLocaleDateString("pt-BR",{weekday:"long",day:"numeric",month:"long",year:"numeric"});speak("Hoje é "+d+", senhor.");return true;}
+  if(t.includes("cinema do drive")||t.includes("meus filmes"))return openSite("o Cinema do Drive","https://detiillimichel-max.github.io/Pictures-Filmes/");
+  if(t.includes("youtube"))return openSite("o YouTube","https://www.youtube.com/");
+  if(t.includes("whatsapp"))return openSite("o WhatsApp","https://web.whatsapp.com/");
+  if(t.includes("google"))return openSite("o Google","https://www.google.com/");
+  if(t.includes("seu nome")||t.includes("quem e voce")){speak("Sou o Jarvis, seu assistente, senhor. Ao seu dispor.");return true;}
+  return false;
+}
+async function askGemini(text){
+  const key=localStorage.getItem("jarvis_gemini_key");
+  if(!key){speak("Senhor, ainda falta sua chave gratuita do Google. Toque em Chave, no topo, que eu mostro o caminho.");$("settings").showModal();return;}
+  setState("speaking","PENSANDO");status("Pensando…");
+  history.push({role:"user",parts:[{text}]});
+  const body={systemInstruction:{parts:[{text:"Você é o Jarvis, assistente pessoal educado do Michel. Responda sempre em português do Brasil, de forma curta e clara para ser ouvida por voz, no máximo 3 frases, tratando-o por senhor de vez em quando, sem exagero. Não invente que pode mexer no celular ou escutar em segundo plano."}]},contents:history.slice(-12)};
+  try{
+    const r=await fetch("https://generativelanguage.googleapis.com/v1beta/models/"+MODEL+":generateContent",{method:"POST",headers:{"Content-Type":"application/json","x-goog-api-key":key},body:JSON.stringify(body)});
+    const data=await r.json().catch(()=>({}));
+    if(!r.ok)throw new Error((data.error&&data.error.message)||("erro "+r.status));
+    const reply=((data.candidates||[])[0]?.content?.parts||[]).map(p=>p.text||"").join("").trim();
+    if(!reply)throw new Error("resposta vazia");
+    history.push({role:"model",parts:[{text:reply}]});
+    speak(reply);
+  }catch(e){
+    history.pop();setState("","AO SEU DISPOR");
+    speak("Desculpe, senhor. Não consegui falar com o Gemini. Confira sua chave e sua internet, e tente de novo.");
+    status("Erro do Gemini: "+e.message);
+  }
+}
+function handle(text){
+  text=(text||"").trim();if(!text)return;
+  addMsg("me",text);
+  if(!localCommand(text))askGemini(text);
+}
+function startListening(){
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  if(!SR){status("Este navegador não reconhece voz. Use o Chrome e, por enquanto, escreva abaixo.");speak("Senhor, este navegador não reconhece voz. Use o Chrome ou escreva sua pergunta abaixo.");return;}
+  if(listening)return;
+  speechSynthesis.cancel();
+  recognition=new SR();recognition.lang="pt-BR";recognition.interimResults=false;recognition.maxAlternatives=1;
+  recognition.onstart=()=>{listening=true;setState("listening","ESCUTANDO");status("Escutando… pode falar.");$("talk").textContent="🔴 Escutando… toque para parar";};
+  recognition.onresult=e=>{const text=e.results[0][0].transcript;handle(text);};
+  recognition.onerror=e=>{status(e.error==="not-allowed"?"Permita o microfone para o Jarvis escutar.":"Não entendi, senhor. Tente de novo.");};
+  recognition.onend=()=>{listening=false;$("talk").textContent="🎙 Falar com o Jarvis";if(!speaking)setState("","AO SEU DISPOR");};
+  try{recognition.start();}catch(e){status("Toque de novo para falar.");}
+}
+$("talk").onclick=()=>{if(listening&&recognition)recognition.stop();else startListening();};
+$("stopBtn").onclick=()=>{speechSynthesis.cancel();speaking=false;setState("","AO SEU DISPOR");status("Parei de falar, senhor.");};
+$("textForm").onsubmit=e=>{e.preventDefault();const v=$("textInput").value;$("textInput").value="";handle(v);};
+$("settingsBtn").onclick=()=>{$("apiKey").value=localStorage.getItem("jarvis_gemini_key")||"";fillVoices();$("settings").showModal();};
+$("closeSettings").onclick=()=>$("settings").close();
+$("voiceSel").onchange=e=>localStorage.setItem("jarvis_voice",e.target.value);
+$("removeKey").onclick=()=>{localStorage.removeItem("jarvis_gemini_key");$("apiKey").value="";$("keyStatus").textContent="Chave apagada deste celular.";};
+$("saveKey").onclick=async()=>{
+  const key=$("apiKey").value.trim();
+  if(!key){$("keyStatus").textContent="Cole a chave primeiro.";return;}
+  localStorage.setItem("jarvis_gemini_key",key);
+  $("keyStatus").textContent="Testando a chave…";
+  try{
+    const r=await fetch("https://generativelanguage.googleapis.com/v1beta/models/"+MODEL+":generateContent",{method:"POST",headers:{"Content-Type":"application/json","x-goog-api-key":key},body:JSON.stringify({contents:[{parts:[{text:"Responda só: pronto"}]}]})});
+    const data=await r.json().catch(()=>({}));
+    if(!r.ok)throw new Error((data.error&&data.error.message)||("erro "+r.status));
+    $("keyStatus").textContent="✅ Chave funcionando, senhor!";
+    speak("Chave funcionando, senhor. Ao seu dispor.");
+  }catch(e){$("keyStatus").textContent="❌ A chave não funcionou: "+e.message;}
+};
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();installPrompt=e;$("installBtn").hidden=false;});
+$("installBtn").onclick=async()=>{if(installPrompt){installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;$("installBtn").hidden=true;}};
+if("serviceWorker" in navigator)navigator.serviceWorker.register("./sw.js").catch(()=>{});
+window.__jarvisTest={handle,localCommand,norm};
+addMsg("jarvis","Olá, senhor. Sou o Jarvis. Toque em Falar, ou escreva abaixo.");
+</script>
+</body>
+</html>
