@@ -1,9 +1,9 @@
 "use strict";
 
-const VOICE_ID = process.env.ELEVENLABS_VOICE_ID || "CwhRBWXzGAHq8TQ4Fs17";
-const MODEL_ID = "eleven_flash_v2_5";
-const WINDOW_MS = 60 * 1000;
-const MAX_REQUESTS = 10;
+const MODEL = "gemini-3.8-flash-lite-tts";
+const ALLOWED_VOICES = new Set(["Achird","Algenib","Algieba","Alnilam","Charon","Enceladus","Fenrir","Iapetus","Orus","Puck","Rasalgethi","Sadachbia","Sadaltager","Schedar","Umbriel","Zubenelgenubi"]);
+const WINDOW_MS = 60000;
+const MAX_REQUESTS = 12;
 const buckets = new Map();
 
 function limited(key) {
@@ -19,14 +19,13 @@ module.exports = async function handler(req, res) {
   res.setHeader("Cache-Control", "no-store, max-age=0");
   res.setHeader("X-Content-Type-Options", "nosniff");
   res.setHeader("Referrer-Policy", "no-referrer");
-
   if (req.method !== "POST") {
     res.setHeader("Allow", "POST");
     return res.status(405).json({ error: "Método não permitido." });
   }
 
-  const apiKey = process.env.ELEVENLABS_API_KEY;
-  if (!apiKey) return res.status(503).json({ error: "ELEVENLABS_API_KEY não está configurada na Vercel." });
+  const apiKey = process.env.GEMINI_API_KEY;
+  if (!apiKey) return res.status(503).json({ error: "GEMINI_API_KEY não está configurada na Vercel." });
 
   const forwarded = req.headers["x-forwarded-for"];
   const ip = String(req.headers["x-real-ip"] || (Array.isArray(forwarded) ? forwarded[0] : String(forwarded || "").split(",")[0])).trim() || "unknown";
@@ -36,35 +35,57 @@ module.exports = async function handler(req, res) {
   }
 
   const text = typeof req.body?.text === "string" ? req.body.text.trim() : "";
+  const voice = typeof req.body?.voice === "string" && ALLOWED_VOICES.has(req.body.voice) ? req.body.voice : "Algieba";
+  const speed = Number(req.body?.speed ?? 1);
   if (!text || text.length > 1200) return res.status(400).json({ error: "Texto vazio ou acima de 1.200 caracteres." });
+  if (!Number.isFinite(speed) || speed < 0.8 || speed > 1.2) return res.status(400).json({ error: "Velocidade inválida." });
 
   try {
-    const upstream = await fetch("https://api.elevenlabs.io/v1/text-to-speech/" + encodeURIComponent(VOICE_ID), {
-      method: "POST",
-      headers: {
-        "xi-api-key": apiKey,
-        "Content-Type": "application/json",
-        "Accept": "audio/mpeg"
-      },
-      body: JSON.stringify({
-        text,
-        model_id: MODEL_ID,
-        voice_settings: { stability: 0.58, similarity_boost: 0.78, style: 0, use_speaker_boost: false, speed: 0.96 }
-      })
-    });
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 25000);
+    let upstream;
+    try {
+      upstream = await fetch("https://generativelanguage.googleapis.com/v1beta/models/" + MODEL + ":generateContent", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "x-goog-api-key": apiKey },
+        body: JSON.stringify({
+          contents: [{
+            role: "user",
+            parts: [{
+              text,
+              speechMetadata: {
+                style: "Male Brazilian Portuguese voice, warm, smooth, confident personal assistant, natural conversational delivery, neutral pace at " + speed.toFixed(1) + "x."
+              }
+            }]
+          }],
+          generationConfig: {
+            responseModalities: ["AUDIO"],
+            speechConfig: {
+              languageCode: "pt-BR",
+              voiceConfig: { prebuiltVoiceConfig: { voiceName: voice } }
+            }
+          }
+        }),
+        signal: controller.signal
+      });
+    } finally { clearTimeout(timer); }
 
+    const data = await upstream.json().catch(() => ({}));
     if (!upstream.ok) {
-      const detail = await upstream.json().catch(() => ({}));
-      const message = detail?.detail?.message || detail?.detail?.status || "ElevenLabs não aceitou a voz ou a solicitação.";
-      return res.status(upstream.status).json({ error: String(message).slice(0, 240) });
+      const message = data?.error?.message || "Gemini TTS recusou a solicitação.";
+      return res.status(upstream.status).json({ error: String(message).slice(0, 220) });
     }
 
-    const audio = Buffer.from(await upstream.arrayBuffer());
-    res.setHeader("Content-Type", "audio/mpeg");
+    const parts = data?.candidates?.[0]?.content?.parts || [];
+    const audioPart = parts.find(part => part?.inlineData?.data && String(part.inlineData.mimeType || "").startsWith("audio/"));
+    if (!audioPart) return res.status(502).json({ error: "Gemini TTS não retornou áudio compatível." });
+
+    const audio = Buffer.from(audioPart.inlineData.data, "base64");
+    res.setHeader("Content-Type", audioPart.inlineData.mimeType || "audio/wav");
     res.setHeader("Content-Length", String(audio.length));
-    res.setHeader("Content-Disposition", "inline; filename=jarvis.mp3");
+    res.setHeader("Content-Disposition", "inline; filename=jarvis-voice.wav");
     return res.status(200).send(audio);
   } catch (_) {
-    return res.status(502).json({ error: "Não foi possível gerar a voz neural agora." });
+    return res.status(502).json({ error: "Não foi possível gerar a voz masculina agora." });
   }
 };
