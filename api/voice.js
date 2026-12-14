@@ -1,7 +1,7 @@
 "use strict";
 
-const MODEL = "gemini-3.8-flash-lite-tts";
-const ALLOWED_VOICES = new Set(["Achird","Algenib","Algieba","Alnilam","Charon","Enceladus","Fenrir","Iapetus","Orus","Puck","Rasalgethi","Sadachbia","Sadaltager","Schedar","Umbriel","Zubenelgenubi"]);
+const VOICE_ID = "sEvGe9OwdHzYMnAxOHZM";
+const MODEL = "eleven_flash_v2_5";
 const WINDOW_MS = 60000;
 const MAX_REQUESTS = 12;
 const buckets = new Map();
@@ -24,8 +24,8 @@ module.exports = async function handler(req, res) {
     return res.status(405).json({ error: "Método não permitido." });
   }
 
-  const apiKey = process.env.GEMINI_API_KEY;
-  if (!apiKey) return res.status(503).json({ error: "GEMINI_API_KEY não está configurada na Vercel." });
+  const apiKey = process.env.ELEVENLABS_API_KEY;
+  if (!apiKey) return res.status(503).json({ error: "ELEVENLABS_API_KEY não está configurada na Vercel." });
 
   const forwarded = req.headers["x-forwarded-for"];
   const ip = String(req.headers["x-real-ip"] || (Array.isArray(forwarded) ? forwarded[0] : String(forwarded || "").split(",")[0])).trim() || "unknown";
@@ -35,7 +35,6 @@ module.exports = async function handler(req, res) {
   }
 
   const text = typeof req.body?.text === "string" ? req.body.text.trim() : "";
-  const voice = typeof req.body?.voice === "string" && ALLOWED_VOICES.has(req.body.voice) ? req.body.voice : "Algieba";
   const speed = Number(req.body?.speed ?? 1);
   if (!text || text.length > 1200) return res.status(400).json({ error: "Texto vazio ou acima de 1.200 caracteres." });
   if (!Number.isFinite(speed) || speed < 0.8 || speed > 1.2) return res.status(400).json({ error: "Velocidade inválida." });
@@ -45,47 +44,28 @@ module.exports = async function handler(req, res) {
     const timer = setTimeout(() => controller.abort(), 25000);
     let upstream;
     try {
-      upstream = await fetch("https://generativelanguage.googleapis.com/v1beta/models/" + MODEL + ":generateContent", {
+      upstream = await fetch("https://api.elevenlabs.io/v1/text-to-speech/" + VOICE_ID + "?output_format=mp3_22050_32", {
         method: "POST",
-        headers: { "Content-Type": "application/json", "x-goog-api-key": apiKey },
-        body: JSON.stringify({
-          contents: [{
-            role: "user",
-            parts: [{
-              text,
-              speechMetadata: {
-                style: "Male Brazilian Portuguese voice, warm, smooth, confident personal assistant, natural conversational delivery, neutral pace at " + speed.toFixed(1) + "x."
-              }
-            }]
-          }],
-          generationConfig: {
-            responseModalities: ["AUDIO"],
-            speechConfig: {
-              languageCode: "pt-BR",
-              voiceConfig: { prebuiltVoiceConfig: { voiceName: voice } }
-            }
-          }
-        }),
+        headers: { "Content-Type": "application/json", "xi-api-key": apiKey, "Accept": "audio/mpeg" },
+        body: JSON.stringify({ text, model_id: MODEL, language_code: "pt", voice_settings: { speed } }),
         signal: controller.signal
       });
     } finally { clearTimeout(timer); }
 
-    const data = await upstream.json().catch(() => ({}));
     if (!upstream.ok) {
-      const message = data?.error?.message || "Gemini TTS recusou a solicitação.";
+      const data = await upstream.json().catch(() => ({}));
+      const message = data?.detail?.message || data?.detail || data?.message || "ElevenLabs recusou a solicitação.";
       return res.status(upstream.status).json({ error: String(message).slice(0, 220) });
     }
 
-    const parts = data?.candidates?.[0]?.content?.parts || [];
-    const audioPart = parts.find(part => part?.inlineData?.data && String(part.inlineData.mimeType || "").startsWith("audio/"));
-    if (!audioPart) return res.status(502).json({ error: "Gemini TTS não retornou áudio compatível." });
-
-    const audio = Buffer.from(audioPart.inlineData.data, "base64");
-    res.setHeader("Content-Type", audioPart.inlineData.mimeType || "audio/wav");
+    const audio = Buffer.from(await upstream.arrayBuffer());
+    if (!audio.length) return res.status(502).json({ error: "ElevenLabs não retornou áudio." });
+    res.setHeader("Content-Type", "audio/mpeg");
     res.setHeader("Content-Length", String(audio.length));
-    res.setHeader("Content-Disposition", "inline; filename=jarvis-voice.wav");
+    res.setHeader("Content-Disposition", "inline; filename=jarvis-mike-mills.mp3");
     return res.status(200).send(audio);
-  } catch (_) {
-    return res.status(502).json({ error: "Não foi possível gerar a voz masculina agora." });
+  } catch (error) {
+    const timedOut = error?.name === "AbortError";
+    return res.status(502).json({ error: timedOut ? "A geração de voz excedeu o tempo limite." : "Não foi possível gerar a voz masculina agora." });
   }
 };
