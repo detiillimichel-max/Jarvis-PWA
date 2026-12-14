@@ -112,7 +112,9 @@ function speakNative(text,done){
   u.onend=u.onerror=()=>finishSpeech(done);
   speechSynthesis.speak(u);
 }
+function cleanSpokenText(value){return String(value||"").replace(/```[\s\S]*?```/g," ").replace(/`[^`]*`/g," ").replace(/\[[^\]]*\]/g," ").replace(/\([^)]*(voz|tom|fale|fake|masculin|feminin|sussurr|grit)[^)]*\)/gi," ").replace(/^\s*(fale|fake|leia|diga)\b[^:]{0,80}:\s*/i,"").replace(/https?:\/\/\S+/g," ").replace(/[*_#>]+/g," ").replace(/\s+/g," ").trim();}
 async function speak(text,done){
+  text=cleanSpokenText(text); if(!text){finishSpeech(done);return;}
   addMsg("jarvis",text);
   try{
     speaking=true;setState("speaking","FALANDO");refreshStopBtn();
@@ -160,7 +162,7 @@ function localCommand(raw){
 async function askGemini(text){
   setState("speaking","PENSANDO");status("Pensando…");
   history.push({role:"user",parts:[{text}]});saveMemory();
-  const body={systemInstruction:{parts:[{text:`Você é JARVIS, assistente pessoal de ${userName||"uma pessoa da família"}. Sua personalidade é serena, leal, inteligente, cordial e discretamente espirituosa. Fale em português brasileiro natural. Chame a pessoa pelo nome quando isso soar natural, sem exagerar. Seja objetivo por voz, normalmente em até 3 frases; aprofunde quando ela pedir. Explique assuntos difíceis com paciência e exemplos simples. Nunca invente que executou ações no aparelho, que acessou dados privados ou que escuta em segundo plano. Se não souber, admita. Preserve a privacidade e não peça senhas ou dados bancários.`}]},contents:history.slice(-12)};
+  const body={systemInstruction:{parts:[{text:`Você é JARVIS, assistente pessoal de ${userName||"uma pessoa da família"}. Sua personalidade é serena, leal, inteligente, cordial e discretamente espirituosa. Fale em português brasileiro natural. Chame a pessoa pelo nome quando isso soar natural, sem exagerar. Seja objetivo por voz, normalmente em até 3 frases; aprofunde quando ela pedir. Explique assuntos difíceis com paciência e exemplos simples. Nunca invente que executou ações no aparelho, que acessou dados privados ou que escuta em segundo plano. Se não souber, admita. Preserve a privacidade e não peça senhas ou dados bancários. Agora é ${new Date().toLocaleString("pt-BR",{timeZone:"America/Sao_Paulo",weekday:"long",day:"numeric",month:"long",year:"numeric",hour:"2-digit",minute:"2-digit"})}, horário de Brasília. Para placar, jogo, notícia, preço ou qualquer fato atual, use somente informação pesquisada/atualizada que vier no contexto; se não houver, admita que não sabe o resultado atual e ofereça pesquisar, nunca invente placar, data ou etapa de campeonato. Responda só com o texto final falado, sem diretivas entre colchetes ou parênteses, sem markdown e sem código.`}]},contents:history.slice(-12)};
   try{
     const r=await fetch("/api/gemini",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});
     const data=await r.json().catch(()=>({}));

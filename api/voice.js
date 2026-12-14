@@ -3,6 +3,20 @@
 const VOICES = ["Charon", "Algieba", "Fenrir", "Orus"];
 const MODELS = ["gemini-3.8-flash-lite-tts", "gemini-2.5-flash-preview-tts", "gemini-2.5-pro-preview-tts"];
 const hits = new Map();
+// Remove diretivas de palco, markdown, código e URLs: só a resposta final é falada.
+function cleanSpokenText(value) {
+  return String(value || "")
+    .replace(/```[\s\S]*?```/g, " ")
+    .replace(/`[^`]*`/g, " ")
+    .replace(/\[[^\]]*\]/g, " ")
+    .replace(/\([^)]*(voz|tom|fale|fake|masculin|feminin|sussurr|grit)[^)]*\)/gi, " ")
+    .replace(/^\s*(fale|fake|leia|diga)\b[^:]{0,80}:\s*/i, "")
+    .replace(/https?:\/\/\S+/g, " ")
+    .replace(/[*_#>]+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
 function wavFromPcm(pcm, sampleRate = 24000) {
   const header = Buffer.alloc(44);
   header.write("RIFF", 0); header.writeUInt32LE(36 + pcm.length, 4); header.write("WAVE", 8);
@@ -20,7 +34,7 @@ module.exports = async (req, res) => {
   list.push(now); hits.set(ip, list);
   const apiKey = process.env.GEMINI_API_KEY;
   if (!apiKey) return res.status(503).json({ error: "GEMINI_API_KEY não configurada na Vercel." });
-  const text = String(req.body?.text || "").trim().slice(0, 1200);
+  const text = cleanSpokenText(req.body?.text).slice(0, 1200);
   if (!text) return res.status(400).json({ error: "Texto vazio." });
   const voice = VOICES.includes(req.body?.voice) ? req.body.voice : "Charon";
   let lastError = "Gemini TTS indisponível.";
@@ -30,7 +44,8 @@ module.exports = async (req, res) => {
         method: "POST",
         headers: { "Content-Type": "application/json", "x-goog-api-key": apiKey },
         body: JSON.stringify({
-          contents: [{ parts: [{ text: "Fale em português brasileiro, com voz masculina grave e serena de assistente Jarvis: " + text }] }],
+          // Só o texto final: nenhuma instrução de estilo, senão o TTS lê a instrução em voz alta.
+          contents: [{ parts: [{ text }] }],
           generationConfig: { responseModalities: ["AUDIO"], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: voice } } } }
         })
       });
