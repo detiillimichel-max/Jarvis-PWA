@@ -28,29 +28,21 @@
 <p class="privacyNote">Seu nome fica salvo somente neste navegador. Não é reconhecimento de voz; se outra pessoa usar o aparelho, poderá trocar o nome aqui.</p>
 </dialog>
 <dialog id="settings">
-<h2>Conexão segura com o Gemini</h2>
+<h2>Conexão segura de voz do Jarvis</h2>
 <p>A chave de API fica protegida nas variáveis de ambiente da Vercel. Ela não é enviada ao navegador nem armazenada neste celular.</p>
 <p>Para configurar ou trocar a chave, use as configurações do projeto Jarvis-PWA na Vercel.</p>
-<label for="ttsVoiceSel">Voz masculina padrão do Jarvis</label>
+<label for="ttsVoiceSel">Voz principal do Jarvis (ElevenLabs)</label>
 <select id="ttsVoiceSel">
-  <option value="Algieba">Algieba — masculina suave (padrão)</option>
-  <option value="Algenib">Algenib — masculina grave</option>
-  <option value="Alnilam">Alnilam — masculina firme</option>
-  <option value="Charon">Charon — masculina informativa</option>
-  <option value="Orus">Orus — masculina firme</option>
-  <option value="Rasalgethi">Rasalgethi — masculina informativa</option>
-  <option value="Schedar">Schedar — masculina equilibrada</option>
-  <option value="Umbriel">Umbriel — masculina tranquila</option>
-  <option value="Zubenelgenubi">Zubenelgenubi — masculina casual</option>
+  <option value="sEvGe9OwdHzYMnAxOHZM">Mike Mills — masculina natural (padrão)</option>
 </select>
 <label for="voiceSpeed">Velocidade da fala: <strong id="voiceSpeedLabel">1.0x</strong></label>
 <input id="voiceSpeed" type="range" min="0.8" max="1.2" step="0.1" value="1.0">
 <label for="voiceSel">Voz alternativa do Android (emergência)</label>
 <select id="voiceSel"></select>
-<label class="switch"><input type="checkbox" id="neuralVoice" checked> Usar voz neural masculina Gemini TTS</label>
-<label class="switch"><input type="checkbox" id="fallbackAndroid" checked> Usar voz do Android se o serviço falhar</label>
+<label class="switch"><input type="checkbox" id="neuralVoice" checked> Usar voz neural masculina ElevenLabs</label>
+<label class="switch"><input type="checkbox" id="fallbackAndroid"> Usar voz do Android se o serviço falhar (após escolher uma voz)</label>
 <p><button id="testVoice" type="button">▶ Testar voz masculina do Jarvis</button></p>
-<p id="voiceStatus">Voz masculina Gemini ativada. Cache local por 7 dias; fallback Android ativado.</p>
+<p id="voiceStatus">Voz masculina Mike Mills (ElevenLabs). Cache local por 7 dias; fallback Android desativado por segurança.</p>
 <p id="keyStatus">Escolha um teste abaixo. As chaves nunca aparecem nesta tela.</p>
 <h3>Testes de conexão</h3>
 <p>Toque em cada botão. Cada teste faz uma chamada pequena ao serviço e pode consumir uma fração da sua cota.</p>
@@ -61,7 +53,7 @@
   <div class="serviceTest" data-service="tavily"><div><strong>Tavily — pesquisa web</strong><small id="result-tavily">Ainda não testado</small></div><button type="button" class="runServiceTest">Testar</button></div>
   <div class="serviceTest" data-service="serper"><div><strong>Serper — pesquisa reserva</strong><small id="result-serper">Ainda não testado</small></div><button type="button" class="runServiceTest">Testar</button></div>
   <div class="serviceTest" data-service="firecrawl"><div><strong>Firecrawl — leitura de páginas</strong><small id="result-firecrawl">Ainda não testado</small></div><button type="button" class="runServiceTest">Testar</button></div>
-  <div class="serviceTest" data-service="gemini-tts"><div><strong>Gemini TTS — voz masculina do Jarvis</strong><small id="result-gemini-tts">Ainda não testado</small></div><button type="button" class="runServiceTest">Testar</button></div>
+  <div class="serviceTest" data-service="elevenlabs-tts"><div><strong>ElevenLabs — voz masculina Mike Mills</strong><small id="result-elevenlabs-tts">Ainda não testado</small></div><button type="button" class="runServiceTest">Testar</button></div>
   <div class="serviceTest" data-service="huggingface"><div><strong>Hugging Face — modelos (não integrado)</strong><small id="result-huggingface">Ainda não testado</small></div><button type="button" class="runServiceTest">Testar</button></div>
 </div>
 <div class="row"><button id="testApi" type="button">Teste rápido do Jarvis</button><button id="closeSettings" type="button">Fechar</button></div>
@@ -99,7 +91,7 @@ function renderMemory(){ $("memoryList").innerHTML=""; if(!history.length){$("me
 function restoreChat(){history.forEach(m=>addMsg(m.role==="user"?"me":"jarvis",(m.parts||[]).map(p=>p.text||"").join(" ")));}
 function addMsg(who,text){const div=document.createElement("div");div.className="msg "+who;div.textContent=text;$("chat").appendChild(div);$("chat").scrollTop=$("chat").scrollHeight;return div;}
 function voices(){return speechSynthesis.getVoices().filter(v=>v.lang&&v.lang.toLowerCase().startsWith("pt"));}
-function fillVoices(){const sel=$("voiceSel");const vs=voices();sel.innerHTML="";if(!vs.length){sel.innerHTML='<option value="">Voz padrão do celular</option>';return;}vs.forEach((v,i)=>{const o=document.createElement("option");o.value=v.name;o.textContent=v.name+" ("+v.lang+")";sel.appendChild(o);});const saved=localStorage.getItem("jarvis_voice");if(saved)sel.value=saved;}
+function fillVoices(){const sel=$("voiceSel");const vs=voices();sel.innerHTML='<option value="">Selecione uma voz do Android manualmente</option>';vs.forEach(v=>{const o=document.createElement("option");o.value=v.name;o.textContent=v.name+" ("+v.lang+")";sel.appendChild(o);});const saved=localStorage.getItem("jarvis_voice");if(saved&&vs.some(v=>v.name===saved))sel.value=saved;}
 if("speechSynthesis" in window){fillVoices();speechSynthesis.onvoiceschanged=fillVoices;}
 function finishSpeech(done){
   speaking=false;setState("","AO SEU DISPOR");status("Toque no botão e fale, senhor.");
@@ -109,8 +101,10 @@ function speakNative(text,done){
   if(!("speechSynthesis" in window)){finishSpeech(done);return;}
   speechSynthesis.cancel();
   const u=new SpeechSynthesisUtterance(text);u.lang="pt-BR";u.rate=1.0;u.pitch=1.0;u.volume=1;
-  const v=voices().find(x=>x.name===localStorage.getItem("jarvis_voice"))||voices()[0];
-  if(v)u.voice=v;
+  const selectedVoice=localStorage.getItem("jarvis_voice");
+  const v=selectedVoice?voices().find(x=>x.name===selectedVoice):null;
+  if(!v){status("Voz alternativa do Android não configurada. Escolha uma voz manualmente nas configurações.");finishSpeech(done);return;}
+  u.voice=v;
   speaking=true;setState("speaking","FALANDO");
   u.onend=u.onerror=()=>finishSpeech(done);
   speechSynthesis.speak(u);
@@ -122,7 +116,7 @@ async function speak(text,done){
     try{
       speechSynthesis.cancel();
       if(neuralAudio){neuralAudio.pause();neuralAudio=null;}
-      const voice=localStorage.getItem("jarvis_tts_voice")||"Algieba";
+      const voice=localStorage.getItem("jarvis_tts_voice")||"sEvGe9OwdHzYMnAxOHZM";
       const speed=Number(localStorage.getItem("jarvis_voice_speed")||"1.0");
       const cacheKey=await JarvisVoiceCache.digest(text.slice(0,1200),voice,speed);
       let blob=await JarvisVoiceCache.get(cacheKey).catch(()=>null);
@@ -137,12 +131,12 @@ async function speak(text,done){
       const url=URL.createObjectURL(blob);
       const audio=new Audio(url);neuralAudio=audio;
       audio.onended=()=>{URL.revokeObjectURL(url);neuralAudio=null;finishSpeech(done);};
-      audio.onerror=()=>{URL.revokeObjectURL(url);neuralAudio=null;if(localStorage.getItem("jarvis_android_fallback")!=="off")speakNative(text,done);else finishSpeech(done);};
+      audio.onerror=()=>{URL.revokeObjectURL(url);neuralAudio=null;if(localStorage.getItem("jarvis_android_fallback")==="on")speakNative(text,done);else finishSpeech(done);};
       await audio.play();
       speaking=true;setState("speaking","FALANDO");
       return;
     }catch(error){
-      $("voiceStatus").textContent="Gemini TTS indisponível: "+error.message+(localStorage.getItem("jarvis_android_fallback")!=="off"?". Usando voz do Android.":".");
+      $("voiceStatus").textContent="ElevenLabs indisponível: "+error.message+(localStorage.getItem("jarvis_android_fallback")!=="off"?". Usando voz do Android.":".");
       if(neuralAudio){neuralAudio.pause();neuralAudio=null;}
       if(localStorage.getItem("jarvis_android_fallback")!=="off"){speakNative(text,done);return;}
       finishSpeech(done);return;
@@ -239,7 +233,7 @@ $("voiceSpeed").oninput=e=>{const value=Number(e.target.value);$("voiceSpeedLabe
 $("neuralVoice").checked=localStorage.getItem("jarvis_neural_voice")!=="off";
 $("neuralVoice").onchange=e=>{localStorage.setItem("jarvis_neural_voice",e.target.checked?"on":"off");$("voiceStatus").textContent=e.target.checked?"Voz neural Gemini ativada.":"Voz neural desligada; usando Android.";};
 $("fallbackAndroid").checked=localStorage.getItem("jarvis_android_fallback")!=="off";
-$("fallbackAndroid").onchange=e=>{localStorage.setItem("jarvis_android_fallback",e.target.checked?"on":"off");$("voiceStatus").textContent=e.target.checked?"Fallback Android ativado.":"Fallback Android desativado.";};
+$("fallbackAndroid").onchange=e=>{localStorage.setItem("jarvis_android_fallback",e.target.checked?"on":"off");$("voiceStatus").textContent=e.target.checked?"Fallback Android ativado somente para a voz escolhida manualmente.":"Fallback Android desativado.";};
 $("testVoice").onclick=()=>speak("Olá, senhor. Sou o Jarvis. Esta é a minha voz masculina padrão. Ao seu dispor.");
 async function runServiceTest(service,button){
   const output=$("result-"+service);
