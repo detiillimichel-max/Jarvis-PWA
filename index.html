@@ -136,9 +136,9 @@ async function speak(text,done){
       speaking=true;setState("speaking","FALANDO");
       return;
     }catch(error){
-      $("voiceStatus").textContent="ElevenLabs indisponível: "+error.message+(localStorage.getItem("jarvis_android_fallback")!=="off"?". Usando voz do Android.":".");
+      $("voiceStatus").textContent="ElevenLabs indisponível: "+error.message+(localStorage.getItem("jarvis_android_fallback")==="on"?". Usando voz do Android.":".");
       if(neuralAudio){neuralAudio.pause();neuralAudio=null;}
-      if(localStorage.getItem("jarvis_android_fallback")!=="off"){speakNative(text,done);return;}
+      if(localStorage.getItem("jarvis_android_fallback")==="on"){speakNative(text,done);return;}
       finishSpeech(done);return;
     }
   }
@@ -232,7 +232,7 @@ $("voiceSpeedLabel").textContent=Number($("voiceSpeed").value).toFixed(1)+"x";
 $("voiceSpeed").oninput=e=>{const value=Number(e.target.value);$("voiceSpeedLabel").textContent=value.toFixed(1)+"x";localStorage.setItem("jarvis_voice_speed",value.toFixed(1));};
 $("neuralVoice").checked=localStorage.getItem("jarvis_neural_voice")!=="off";
 $("neuralVoice").onchange=e=>{localStorage.setItem("jarvis_neural_voice",e.target.checked?"on":"off");$("voiceStatus").textContent=e.target.checked?"Voz neural Gemini ativada.":"Voz neural desligada; usando Android.";};
-$("fallbackAndroid").checked=localStorage.getItem("jarvis_android_fallback")!=="off";
+$("fallbackAndroid").checked=localStorage.getItem("jarvis_android_fallback")==="on";
 $("fallbackAndroid").onchange=e=>{localStorage.setItem("jarvis_android_fallback",e.target.checked?"on":"off");$("voiceStatus").textContent=e.target.checked?"Fallback Android ativado somente para a voz escolhida manualmente.":"Fallback Android desativado.";};
 $("testVoice").onclick=()=>speak("Olá, senhor. Sou o Jarvis. Esta é a minha voz masculina padrão. Ao seu dispor.");
 async function runServiceTest(service,button){
