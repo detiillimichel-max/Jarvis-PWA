@@ -31,15 +31,17 @@
 <h2>Conexão segura de voz do Jarvis</h2>
 <p>A chave de API fica protegida nas variáveis de ambiente da Vercel. Ela não é enviada ao navegador nem armazenada neste celular.</p>
 <p>Para configurar ou trocar a chave, use as configurações do projeto Jarvis-PWA na Vercel.</p>
-<p><strong>Voz principal:</strong> voz nativa do Android.</p>
+<p><strong>Voz principal:</strong> Gemini TTS masculina grave (Charon).</p>
+<label for="ttsVoiceSel">Voz masculina do Jarvis</label>
+<select id="ttsVoiceSel"><option value="Charon">Charon — masculina grave (padrão)</option><option value="Algieba">Algieba — masculina</option><option value="Fenrir">Fenrir — masculina</option><option value="Orus">Orus — masculina</option></select>
 <label for="voiceSpeed">Velocidade da fala: <strong id="voiceSpeedLabel">1.0x</strong></label>
 <input id="voiceSpeed" type="range" min="0.8" max="1.2" step="0.1" value="1.0">
-<label for="voiceSel">Voz masculina do Android</label>
+<label for="voiceSel">Voz reserva do Android (só se a principal falhar)</label>
 <select id="voiceSel"></select>
-<p>O Jarvis utiliza a voz selecionada no Android, sem serviço de voz pago.</p>
+<p>A voz principal é a masculina Charon. A voz do Android só entra como reserva.</p>
 
 <p><button id="testVoice" type="button">▶ Testar voz masculina do Jarvis</button></p>
-<p id="voiceStatus">Voz nativa do Android. Selecione uma voz masculina na lista abaixo.</p>
+<p id="voiceStatus">Voz principal: Charon (masculina grave).</p>
 <p id="keyStatus">Escolha um teste abaixo. As chaves nunca aparecem nesta tela.</p>
 <h3>Testes de conexão</h3>
 <p>Toque em cada botão. Cada teste faz uma chamada pequena ao serviço e pode consumir uma fração da sua cota.</p>
@@ -66,6 +68,8 @@
 "use strict";
 // Remove a chave antiga que versões anteriores guardavam neste aparelho.
 localStorage.removeItem("jarvis_gemini_key");
+// Correção 2026-12-14: a voz salva do Android (feminina) não pode passar por cima do padrão masculino.
+if(!localStorage.getItem("jarvis_voice_fix_v2")){localStorage.removeItem("jarvis_voice");localStorage.setItem("jarvis_tts_voice","Charon");localStorage.setItem("jarvis_voice_fix_v2","1");}
 const $=id=>document.getElementById(id);
 const MEMORY_KEY="jarvis_conversation_v1";
 const USER_NAME_KEY="jarvis_user_name_v1";
@@ -97,18 +101,30 @@ function finishSpeech(done){
 function speakNative(text,done){
   if(!("speechSynthesis" in window)){finishSpeech(done);return;}
   speechSynthesis.cancel();
-  const u=new SpeechSynthesisUtterance(text);u.lang="pt-BR";u.rate=1.0;u.pitch=1.0;u.volume=1;
+  const u=new SpeechSynthesisUtterance(text);u.lang="pt-BR";u.rate=Number(localStorage.getItem("jarvis_voice_speed")||"1.0");u.pitch=0.8;u.volume=1;
   const selectedVoice=localStorage.getItem("jarvis_voice");
-  const v=selectedVoice?voices().find(x=>x.name===selectedVoice):null;
-  if(!v){status("Voz alternativa do Android não configurada. Escolha uma voz manualmente nas configurações.");finishSpeech(done);return;}
-  u.voice=v;
+  const vs=voices();
+  const maleHint=/(male|masculin|homem|daniel|felipe|ricardo|thiago|joão|joao|pedro|lucas)/i;
+  const femaleHint=/(female|feminin|mulher|maria|luciana|francisca|camila|vitoria|vitória|fernanda)/i;
+  const v=(selectedVoice?vs.find(x=>x.name===selectedVoice):null)||vs.find(x=>maleHint.test(x.name))||vs.find(x=>!femaleHint.test(x.name))||vs[0]||null;
+  if(v)u.voice=v;
   speaking=true;setState("speaking","FALANDO");
   u.onend=u.onerror=()=>finishSpeech(done);
   speechSynthesis.speak(u);
 }
 async function speak(text,done){
   addMsg("jarvis",text);
-  speakNative(text,done);
+  try{
+    speaking=true;setState("speaking","FALANDO");refreshStopBtn();
+    const voice=localStorage.getItem("jarvis_tts_voice")||"Charon";
+    const r=await fetch("/api/voice",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({text:text.slice(0,1200),voice})});
+    if(!r.ok)throw new Error("tts "+r.status);
+    const blob=await r.blob();if(!blob.size)throw new Error("tts vazio");
+    const url=URL.createObjectURL(blob);neuralAudio=new Audio(url);
+    neuralAudio.playbackRate=Number(localStorage.getItem("jarvis_voice_speed")||"1.0");
+    neuralAudio.onended=neuralAudio.onerror=()=>{URL.revokeObjectURL(url);neuralAudio=null;finishSpeech(done);};
+    await neuralAudio.play();
+  }catch(_){neuralAudio=null;speakNative(text,done);}
 }
 function maybeContinue(){if($("continuous").checked&&!listening&&!speaking)setTimeout(startListening,450);}
 function openSite(name,url){status("Abrindo "+name+", senhor.");window.location.assign(url);return true;}
@@ -191,11 +207,13 @@ function clearMemory(){history.length=0;localStorage.removeItem(MEMORY_KEY);$("c
 $("clearMemoryBtn").onclick=()=>{if(confirm("Apagar todas as conversas salvas neste aparelho?"))clearMemory();};
 $("clearChatBtn").onclick=()=>{if(confirm("Apagar a conversa e a memória local?"))clearMemory();};
 $("voiceSel").onchange=e=>localStorage.setItem("jarvis_voice",e.target.value);
+$("ttsVoiceSel").value=localStorage.getItem("jarvis_tts_voice")||"Charon";
+$("ttsVoiceSel").onchange=e=>{localStorage.setItem("jarvis_tts_voice",e.target.value);$("voiceStatus").textContent="Voz principal: "+e.target.value+" (masculina).";};
 
 $("voiceSpeed").value=localStorage.getItem("jarvis_voice_speed")||"1.0";
 $("voiceSpeedLabel").textContent=Number($("voiceSpeed").value).toFixed(1)+"x";
 $("voiceSpeed").oninput=e=>{const value=Number(e.target.value);$("voiceSpeedLabel").textContent=value.toFixed(1)+"x";localStorage.setItem("jarvis_voice_speed",value.toFixed(1));};
-// Voz nativa Android como padrão: não chama serviços pagos.
+// Voz principal masculina Charon (Gemini TTS); Android só como reserva.
 $("testVoice").onclick=()=>speak("Olá, senhor. Sou o Jarvis. Esta é a minha voz masculina padrão. Ao seu dispor.");
 async function runServiceTest(service,button){
   const output=$("result-"+service);
