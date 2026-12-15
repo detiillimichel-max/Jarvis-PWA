@@ -54,7 +54,9 @@
   <div class="serviceTest" data-service="firecrawl"><div><strong>Firecrawl — leitura de páginas</strong><small id="result-firecrawl">Ainda não testado</small></div><button type="button" class="runServiceTest">Testar</button></div>
 
   <div class="serviceTest" data-service="huggingface"><div><strong>Hugging Face — modelos (não integrado)</strong><small id="result-huggingface">Ainda não testado</small></div><button type="button" class="runServiceTest">Testar</button></div>
+  <div class="serviceTest" data-service="github"><div><strong>GitHub — leitura de repositórios e workflows</strong><small id="result-github">Ainda não testado</small></div><button type="button" class="runServiceTest">Testar</button></div>
 </div>
+<p>O Jarvis lê seu GitHub somente leitura: repositórios públicos já funcionam sem chave. Para os privados, cadastre <strong>GITHUB_TOKEN</strong> nas variáveis de ambiente da Vercel (token fine-grained, só leitura). Nunca cole o token aqui nem no chat. Pergunte falando, por exemplo: "Jarvis, o workflow do Sherlock deu certo?"</p>
 <div class="row"><button id="testApi" type="button">Teste rápido do Jarvis</button><button id="closeSettings" type="button">Fechar</button></div>
 </dialog>
 <dialog id="memoryDialog">

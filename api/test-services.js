@@ -1,5 +1,7 @@
 "use strict";
 
+const { githubTest } = require("./_github");
+
 const WINDOW_MS = 60 * 1000;
 const MAX_TESTS = 8;
 const buckets = new Map();
@@ -49,6 +51,11 @@ module.exports = async function handler(req, res) {
   if (limited(ip)) return res.status(429).json({ ok: false, message: "Muitos testes. Aguarde um minuto." });
 
   const service = req.body?.service;
+  if (service === "github") {
+    // GitHub nao exige chave: publico sem token, privado com GITHUB_TOKEN na Vercel.
+    try { return res.status(200).json(await githubTest()); }
+    catch (_) { return res.status(200).json({ ok: false, configured: !!process.env.GITHUB_TOKEN, message: "Não foi possível concluir o teste do GitHub. Tente novamente." }); }
+  }
   const configs = {
     gemini: process.env.GEMINI_API_KEY,
     groq: process.env.GROQ_API_KEY,
