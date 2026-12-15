@@ -69,8 +69,11 @@
 // Remove a chave antiga que versões anteriores guardavam neste aparelho.
 localStorage.removeItem("jarvis_gemini_key");
 // Correção 2026-12-14: a voz salva do Android (feminina) não pode passar por cima do padrão masculino.
-if(!localStorage.getItem("jarvis_voice_fix_v2")){localStorage.removeItem("jarvis_voice");localStorage.setItem("jarvis_tts_voice","Charon");localStorage.setItem("jarvis_voice_fix_v2","1");}
+if(!localStorage.getItem("jarvis_voice_fix_v3")){const savedAndroid=localStorage.getItem("jarvis_voice")||"";if(!/(male|masculin|homem|daniel|felipe|ricardo|thiago|joao|joão|pedro|lucas)/i.test(savedAndroid))localStorage.removeItem("jarvis_voice");if(!["Charon","Algieba","Fenrir","Orus"].includes(localStorage.getItem("jarvis_tts_voice")))localStorage.setItem("jarvis_tts_voice","Charon");localStorage.setItem("jarvis_voice_fix_v3","1");}
 const $=id=>document.getElementById(id);
+// Backend fica na Vercel. No GitHub Pages (ou app instalado de la) /api relativo da HTTP 405,
+// a voz Charon falha e cai na voz feminina do Android: por isso o endereco absoluto fora da Vercel.
+const API_BASE=(location.hostname.endsWith(".vercel.app")||location.hostname==="localhost"||location.hostname==="127.0.0.1")?"":"https://jarvis-pwa-theta-livid.vercel.app";
 const MEMORY_KEY="jarvis_conversation_v1";
 const USER_NAME_KEY="jarvis_user_name_v1";
 let userName=localStorage.getItem(USER_NAME_KEY)||"";
@@ -106,7 +109,9 @@ function speakNative(text,done){
   const vs=voices();
   const maleHint=/(male|masculin|homem|daniel|felipe|ricardo|thiago|joão|joao|pedro|lucas)/i;
   const femaleHint=/(female|feminin|mulher|maria|luciana|francisca|camila|vitoria|vitória|fernanda)/i;
-  const v=(selectedVoice?vs.find(x=>x.name===selectedVoice):null)||vs.find(x=>maleHint.test(x.name))||vs.find(x=>!femaleHint.test(x.name))||vs[0]||null;
+  const savedOk=selectedVoice&&maleHint.test(selectedVoice)&&!femaleHint.test(selectedVoice)?vs.find(x=>x.name===selectedVoice):null;
+  const v=savedOk||vs.find(x=>maleHint.test(x.name))||null;
+  if(!v)u.pitch=0.6;
   if(v)u.voice=v;
   speaking=true;setState("speaking","FALANDO");
   u.onend=u.onerror=()=>finishSpeech(done);
@@ -119,14 +124,15 @@ async function speak(text,done){
   try{
     speaking=true;setState("speaking","FALANDO");refreshStopBtn();
     const voice=localStorage.getItem("jarvis_tts_voice")||"Charon";
-    const r=await fetch("/api/voice",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({text:text.slice(0,1200),voice})});
+    let r=await fetch(API_BASE+"/api/voice",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({text:text.slice(0,1200),voice})});
+    if(!r.ok)r=await fetch(API_BASE+"/api/voice",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({text:text.slice(0,1200),voice})});
     if(!r.ok)throw new Error("tts "+r.status);
     const blob=await r.blob();if(!blob.size)throw new Error("tts vazio");
     const url=URL.createObjectURL(blob);neuralAudio=new Audio(url);
     neuralAudio.playbackRate=Number(localStorage.getItem("jarvis_voice_speed")||"1.0");
     neuralAudio.onended=neuralAudio.onerror=()=>{URL.revokeObjectURL(url);neuralAudio=null;finishSpeech(done);};
     await neuralAudio.play();
-  }catch(_){neuralAudio=null;speakNative(text,done);}
+  }catch(e){neuralAudio=null;const vs=$("voiceStatus");if(vs)vs.textContent="Voz Charon falhou ("+(e&&e.message||"rede")+"). Usando reserva do Android em tom grave.";speakNative(text,done);}
 }
 function maybeContinue(){if($("continuous").checked&&!listening&&!speaking)setTimeout(startListening,450);}
 function openSite(name,url){status("Abrindo "+name+", senhor.");window.location.assign(url);return true;}
@@ -164,7 +170,7 @@ async function askGemini(text){
   history.push({role:"user",parts:[{text}]});saveMemory();
   const body={systemInstruction:{parts:[{text:`Você é JARVIS, assistente pessoal de ${userName||"uma pessoa da família"}. Sua personalidade é serena, leal, inteligente, cordial e discretamente espirituosa. Fale em português brasileiro natural. Chame a pessoa pelo nome quando isso soar natural, sem exagerar. Seja objetivo por voz, normalmente em até 3 frases; aprofunde quando ela pedir. Explique assuntos difíceis com paciência e exemplos simples. Nunca invente que executou ações no aparelho, que acessou dados privados ou que escuta em segundo plano. Se não souber, admita. Preserve a privacidade e não peça senhas ou dados bancários. Agora é ${new Date().toLocaleString("pt-BR",{timeZone:"America/Sao_Paulo",weekday:"long",day:"numeric",month:"long",year:"numeric",hour:"2-digit",minute:"2-digit"})}, horário de Brasília. Para placar, jogo, notícia, preço ou qualquer fato atual, use somente informação pesquisada/atualizada que vier no contexto; se não houver, admita que não sabe o resultado atual e ofereça pesquisar, nunca invente placar, data ou etapa de campeonato. Responda só com o texto final falado, sem diretivas entre colchetes ou parênteses, sem markdown e sem código.`}]},contents:history.slice(-12)};
   try{
-    const r=await fetch("/api/gemini",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});
+    const r=await fetch(API_BASE+"/api/gemini",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});
     const data=await r.json().catch(()=>({}));
     if(!r.ok)throw new Error((data.error&&data.error.message)||("erro "+r.status));
     const reply=((data.candidates||[])[0]?.content?.parts||[]).map(p=>p.text||"").join("").trim();
@@ -222,7 +228,7 @@ async function runServiceTest(service,button){
   if(!output)return;
   button.disabled=true;button.textContent="Testando…";output.className="testWait";output.textContent="Conectando com segurança…";
   try{
-    const response=await fetch("/api/test-services",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({service})});
+    const response=await fetch(API_BASE+"/api/test-services",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({service})});
     const data=await response.json().catch(()=>({}));
     output.className=data.ok?"testOk":"testFail";
     output.textContent=data.message||("Falha HTTP "+response.status);
@@ -236,7 +242,7 @@ document.querySelectorAll(".runServiceTest").forEach(button=>{
 $("testApi").onclick=async()=>{
   $("keyStatus").textContent="Testando conexão segura…";
   try{
-    const r=await fetch("/api/gemini",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({contents:[{role:"user",parts:[{text:"Responda só: pronto"}]}]})});
+    const r=await fetch(API_BASE+"/api/gemini",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({contents:[{role:"user",parts:[{text:"Responda só: pronto"}]}]})});
     const data=await r.json().catch(()=>({}));
     if(!r.ok)throw new Error(data.error||("erro "+r.status));
     const reply=((data.candidates||[])[0]?.content?.parts||[]).map(p=>p.text||"").join("").trim();

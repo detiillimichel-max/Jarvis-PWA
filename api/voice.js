@@ -26,7 +26,22 @@ function wavFromPcm(pcm, sampleRate = 24000) {
   header.write("data", 36); header.writeUInt32LE(pcm.length, 40);
   return Buffer.concat([header, pcm]);
 }
+
+const ALLOWED_ORIGINS = ["https://detiillimichel-max.github.io"];
+function applyCors(req, res) {
+  const origin = req.headers.origin || "";
+  if (ALLOWED_ORIGINS.includes(origin) || /^https:\/\/[a-z0-9-]+\.vercel\.app$/.test(origin)) {
+    res.setHeader("Access-Control-Allow-Origin", origin);
+    res.setHeader("Vary", "Origin");
+    res.setHeader("Access-Control-Allow-Methods", "POST, OPTIONS");
+    res.setHeader("Access-Control-Allow-Headers", "Content-Type");
+  }
+  if (req.method === "OPTIONS") { res.status(204).end(); return true; }
+  return false;
+}
+
 module.exports = async (req, res) => {
+  if (applyCors(req, res)) return;
   if (req.method !== "POST") return res.status(405).json({ error: "Método não permitido." });
   const ip = String(req.headers["x-forwarded-for"] || "local").split(",")[0].trim();
   const now = Date.now(); const list = (hits.get(ip) || []).filter(t => now - t < 60000);
