@@ -36,11 +36,28 @@ function allowlist() {
   return list.filter(r => /^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(r));
 }
 
+// Workflow (.github/workflows/*.yml) so e permitido quando GITHUB_WRITE_REPOS
+// tem UM unico repositorio: o sandbox do Michel (detiillimichel-max/Teste).
+// Com a lista padrao ou varios repositorios, workflow continua bloqueado.
+function workflowSandboxRepo() {
+  const list = allowlist();
+  return list.length === 1 ? list[0] : null;
+}
+
+function isWorkflowPath(path) {
+  return /^\.github\/workflows\/[A-Za-z0-9_.-]+\.ya?ml$/i.test(String(path || ""));
+}
+
+const WORKFLOW_WARNING = "⚠️ Atenção: isto é um workflow do GitHub Actions. " +
+  "Ao aprovar, este arquivo pode rodar código automaticamente no repositório sandbox. " +
+  "Confira cada passo antes de digitar o PIN.";
+
 function setupState() {
   return {
     hasToken: Boolean(process.env.GITHUB_TOKEN),
     hasPin: Boolean(process.env.APP_PIN),
-    allowlist: allowlist()
+    allowlist: allowlist(),
+    workflowSandboxRepo: workflowSandboxRepo()
   };
 }
 
@@ -59,10 +76,13 @@ function validateProposal(input) {
   const segments = path.split("/");
   if (segments.some(s => !s || s === "." || s === "..")) return { error: "Caminho do arquivo inválido (sem .. nem pastas vazias)." };
   const lower = path.toLowerCase();
-  if (lower.startsWith(".github/workflows/") || lower.includes("/.github/workflows/")) {
-    return { error: "Por segurança, o Jarvis não cria nem edita workflows do GitHub Actions." };
+  const workflow = isWorkflowPath(path);
+  if (lower.startsWith(".github/") || lower.includes("/.github/")) {
+    if (!workflow || repo !== workflowSandboxRepo()) {
+      return { error: "Por segurança, workflow do GitHub Actions só é permitido como .github/workflows/nome.yml no repositório sandbox único de GITHUB_WRITE_REPOS. Nos outros repositórios, continua bloqueado." };
+    }
   }
-  if (segments.some(s => s.startsWith(".") && s !== ".gitignore")) {
+  if (segments.some(s => s.startsWith(".") && s !== ".gitignore" && !(workflow && s === ".github"))) {
     return { error: "Por segurança, arquivos e pastas ocultos não são permitidos." };
   }
   const base = segments[segments.length - 1].toLowerCase();
@@ -82,7 +102,7 @@ function validateProposal(input) {
     if (pattern.test(content)) return { error: "O conteúdo parece conter uma chave ou segredo. Por segurança, a proposta foi recusada." };
   }
   if (!commitMessage) return { error: "Faltou a mensagem do commit." };
-  return { value: { repo, path, content, commitMessage, summary } };
+  return { value: { repo, path, content, commitMessage, summary, isWorkflow: workflow } };
 }
 
 function signingSecret() {
@@ -197,9 +217,13 @@ async function proposalFromRequest(requestText) {
   const draft = await askGeminiJson(
     "Você prepara uma proposta de escrita de UM arquivo no GitHub para o Michel aprovar depois. " +
     "Nada será escrito sem a aprovação dele. Repositórios permitidos: " + allowlist().join(", ") + ". " +
-    "Apelidos: Pictures-Filmes é o Cinema do Drive; Sherlock-busca- é o Sherlock; Jarvis-PWA é o Jarvis. " +
+    "Apelidos: Pictures-Filmes é o Cinema do Drive; Sherlock-busca- é o Sherlock; Jarvis-PWA é o Jarvis; Teste é o sandbox. " +
+    (workflowSandboxRepo()
+      ? "Se o pedido for criar ou editar um workflow do GitHub Actions, use repo " + workflowSandboxRepo() +
+        " e path .github/workflows/nome.yml (só nesse repositório sandbox isso é permitido). "
+      : "Nunca proponha arquivo em .github/workflows. ") +
     "Responda SOMENTE JSON com as chaves: repo (um dos permitidos, formato dono/nome), path (caminho do arquivo, " +
-    "sem barra no início, nunca em .github/workflows, nunca arquivo de segredo), content (conteúdo completo do arquivo, " +
+    "sem barra no início, nunca arquivo de segredo), content (conteúdo completo do arquivo, " +
     "texto puro, até 8000 caracteres), commitMessage (curta, em português), summary (uma frase em português explicando a mudança). " +
     "Se o pedido não disser o repositório, escolha o mais provável pelo assunto; se não disser o caminho, sugira um caminho simples e claro. " +
     "Nunca inclua chaves, senhas ou tokens no conteúdo.\n\nPedido do Michel: " + requestText
@@ -261,7 +285,9 @@ async function handlePropose(body) {
         repo: proposal.repo, path: proposal.path, branch: state.branch,
         action: state.exists ? "editar arquivo existente" : "criar arquivo novo",
         content: proposal.content, commitMessage: proposal.commitMessage,
-        summary: proposal.summary, expiresAt
+        summary: proposal.summary, expiresAt,
+        isWorkflow: Boolean(proposal.isWorkflow),
+        warning: proposal.isWorkflow ? WORKFLOW_WARNING : null
       },
       proposalToken,
       setupNeeded: !setup.hasToken || !setup.hasPin,
@@ -310,7 +336,8 @@ async function handleApprove(body) {
   if (!result.ok) {
     consumedNonces.delete(payload.nonce);
     const hint = result.status === 401 || result.status === 403
-      ? " Confira se o GITHUB_TOKEN na Vercel tem permissão Contents: Read and write neste repositório."
+      ? " Confira se o GITHUB_TOKEN na Vercel tem Contents: Read and write neste repositório" +
+        (proposal.isWorkflow ? " e também Actions e Workflows: Read and write, para arquivo .yml." : ".")
       : "";
     return { status: 502, json: { ok: false, error: "O GitHub recusou a escrita (HTTP " + result.status + ")." + hint + " Nada foi escrito." } };
   }
@@ -358,8 +385,10 @@ async function handler(req, res) {
       return res.status(200).json({
         ok: true, configured: setup.hasToken && setup.hasPin,
         hasToken: setup.hasToken, hasPin: setup.hasPin, allowlist: setup.allowlist,
+        workflowSandboxRepo: setup.workflowSandboxRepo,
         message: setup.hasToken && setup.hasPin
-          ? "Escrita no GitHub configurada, sempre com proposta, aprovação e PIN. Repositórios permitidos: " + setup.allowlist.join(", ") + "."
+          ? "Escrita no GitHub configurada, sempre com proposta, aprovação e PIN. Repositórios permitidos: " + setup.allowlist.join(", ") + "." +
+            (setup.workflowSandboxRepo ? " Workflow .yml só nesse repositório sandbox, com aviso no cartão." : "")
           : "Escrita no GitHub aguardando configuração na Vercel: " +
             [!setup.hasToken && "GITHUB_TOKEN", !setup.hasPin && "APP_PIN"].filter(Boolean).join(" e ") +
             ". Sem isso, o Jarvis só mostra a proposta e não escreve nada."
@@ -382,4 +411,4 @@ async function handler(req, res) {
 }
 
 module.exports = handler;
-module.exports._test = { validateProposal, signProposal, verifyProposal, pinMatches, allowlist, setupState, handlePropose, handleApprove };
+module.exports._test = { validateProposal, signProposal, verifyProposal, pinMatches, allowlist, setupState, handlePropose, handleApprove, workflowSandboxRepo, isWorkflowPath };

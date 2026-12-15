@@ -193,8 +193,8 @@ let pendingProposal=null;
 function isGitHubWriteRequest(raw){
   const t=norm(raw);
   const action=/(cria|crie|criar|edita|edite|editar|altera|altere|alterar|atualiza|atualize|atualizar|escreve|escreva|escrever|salva|salve|salvar|adiciona|adicione|adicionar|manda|mande|envia|envie|commit|push)/.test(t);
-  const target=/(arquivo|github|repositorio|repo|pictures|sherlock|jarvis-pwa|cinema do drive)/.test(t);
-  const readOnly=/(deu certo|deu erro|status|workflow|actions verde|ultimo commit|quais sao|listar|mostra|mostre)/.test(t)&&!/(arquivo)/.test(t);
+  const target=/(arquivo|github|repositorio|repo|pictures|sherlock|jarvis-pwa|cinema do drive|workflow|actions|teste)/.test(t);
+  const readOnly=/(deu certo|deu erro|status|actions verde|ultimo commit|quais sao|listar|mostra|mostre)/.test(t)&&!/(arquivo|cria|crie|criar|edita|edite|editar)/.test(t);
   return action&&target&&!readOnly;
 }
 function hideProposal(){$("proposalCard").hidden=true;$("proposalCard").innerHTML="";pendingProposal=null;}
@@ -209,6 +209,12 @@ function showProposal(data){
   const lines=[["Ação",p.action],["Repositório",p.repo],["Arquivo",p.path],["Commit",p.commitMessage]];
   if(p.summary)lines.push(["Resumo",p.summary]);
   lines.forEach(([k,v])=>{const d=document.createElement("p");const b=document.createElement("strong");b.textContent=k+": ";d.appendChild(b);d.appendChild(document.createTextNode(v));card.appendChild(d);});
+  if(p.warning||p.isWorkflow||/^\.github\/workflows\//i.test(p.path||"")){
+    const warn=document.createElement("p");
+    warn.textContent=p.warning||"⚠️ Atenção: isto é um workflow do GitHub Actions. Ao aprovar, este arquivo pode rodar código automaticamente no repositório sandbox. Confira cada passo antes de digitar o PIN.";
+    warn.setAttribute("style","background:#3a2403;border:1px solid #d97706;color:#fde68a;padding:12px;border-radius:10px;font-weight:600");
+    card.appendChild(warn);
+  }
   const pre=document.createElement("pre");pre.textContent=p.content;pre.setAttribute("style","white-space:pre-wrap;word-break:break-word;max-height:260px;overflow:auto;background:#04101f;padding:12px;border-radius:10px");card.appendChild(pre);
   const note=document.createElement("p");
   note.textContent=data.setupNeeded?"Escrita ainda não configurada na Vercel (GITHUB_TOKEN e APP_PIN). Por enquanto é só a proposta, nada será enviado.":"Confira tudo. Para escrever de verdade, digite seu PIN e toque em Aprovar. A proposta vale 10 minutos e só pode ser usada uma vez.";
@@ -248,7 +254,7 @@ async function proposeGitHubWrite(text){
     const data=await r.json().catch(()=>({}));
     if(!r.ok||!data.ok)throw new Error(data.error||("erro "+r.status));
     showProposal(data);
-    const spoken="Preparei a proposta, senhor: "+data.proposal.action+" "+data.proposal.path+" no repositório "+data.proposal.repo.split("/")[1]+". Nada foi escrito ainda. Confira na tela"+(data.setupNeeded?", mas a escrita ainda precisa ser configurada na Vercel.":", digite seu PIN e toque em Aprovar se estiver certo.");
+    const spoken="Preparei a proposta, senhor: "+data.proposal.action+" "+data.proposal.path+" no repositório "+data.proposal.repo.split("/")[1]+". "+(data.proposal.isWorkflow?"Atenção: é um workflow, que pode rodar código automaticamente. Confira cada passo. ":"")+"Nada foi escrito ainda. Confira na tela"+(data.setupNeeded?", mas a escrita ainda precisa ser configurada na Vercel.":", digite seu PIN e toque em Aprovar se estiver certo.");
     history.push({role:"model",parts:[{text:spoken}]});saveMemory();
     speak(spoken);
   }catch(e){
