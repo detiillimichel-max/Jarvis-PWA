@@ -15,9 +15,12 @@ const DEFAULT_ALLOWLIST = [
 ];
 const MAX_CONTENT_BYTES = 32 * 1024;
 const PROPOSAL_TTL_MS = 10 * 60 * 1000;
-const MODEL = "gemini-3.5-flash-lite";
-// Modelos Gemini de reserva, na ordem, se o principal estiver sobrecarregado.
-const GEMINI_MODELS = [MODEL, "gemini-2.5-flash-lite", "gemini-2.5-flash"];
+// Conversa continua no modelo leve (api/gemini.js). So a proposta de codigo
+// usa modelo maior primeiro; se a cota gratuita dele acabar ou estiver
+// sobrecarregado, cai para Flash, depois para os leves e Groq/OpenRouter.
+const CODING_MODEL = "gemini-2.5-pro";
+const LIGHT_MODEL = "gemini-3.5-flash-lite";
+const GEMINI_MODELS = [CODING_MODEL, "gemini-2.5-flash", LIGHT_MODEL, "gemini-2.5-flash-lite"];
 const TRANSIENT_STATUS = new Set([408, 425, 429, 500, 502, 503, 504]);
 const ALLOWED_EXTENSIONS = new Set([
   ".md", ".txt", ".json", ".js", ".mjs", ".css", ".html", ".htm",
@@ -484,7 +487,8 @@ async function handler(req, res) {
       const setup = setupState();
       return res.status(200).json({
         ok: true, configured: setup.hasToken && setup.hasPin,
-        proposalAi: { retryTransient: true, geminiModels: GEMINI_MODELS,
+        proposalAi: { retryTransient: true, codingModel: CODING_MODEL,
+          conversationModel: LIGHT_MODEL, geminiModels: GEMINI_MODELS,
           fallbackProviders: chatProviders().map(p => p.name) },
         hasToken: setup.hasToken, hasPin: setup.hasPin, allowlist: setup.allowlist,
         workflowSandboxRepo: setup.workflowSandboxRepo,
