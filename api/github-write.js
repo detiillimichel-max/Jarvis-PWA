@@ -16,6 +16,9 @@ const DEFAULT_ALLOWLIST = [
 const MAX_CONTENT_BYTES = 32 * 1024;
 const PROPOSAL_TTL_MS = 10 * 60 * 1000;
 const MODEL = "gemini-3.5-flash-lite";
+// Modelos Gemini de reserva, na ordem, se o principal estiver sobrecarregado.
+const GEMINI_MODELS = [MODEL, "gemini-2.5-flash-lite", "gemini-2.5-flash"];
+const TRANSIENT_STATUS = new Set([408, 425, 429, 500, 502, 503, 504]);
 const ALLOWED_EXTENSIONS = new Set([
   ".md", ".txt", ".json", ".js", ".mjs", ".css", ".html", ".htm",
   ".yml", ".yaml", ".svg", ".gitignore"
@@ -190,26 +193,123 @@ async function currentFileState(repo, path) {
   return { branch, exists: true, sha: file.data.sha || null, content };
 }
 
-async function askGeminiJson(prompt) {
-  const apiKey = process.env.GEMINI_API_KEY;
-  if (!apiKey) throw new Error("GEMINI_API_KEY não configurada na Vercel.");
+function sleep(ms) { return new Promise(resolve => setTimeout(resolve, ms)); }
+
+// Aceita JSON puro, com cerca de codigo ou com texto em volta (provedores de reserva).
+function parseAiJson(text) {
+  const raw = String(text || "").trim().replace(/^```(?:json)?\s*/i, "").replace(/```\s*$/, "").trim();
+  try { return JSON.parse(raw); } catch (_) {}
+  const start = raw.indexOf("{"), end = raw.lastIndexOf("}");
+  if (start >= 0 && end > start) return JSON.parse(raw.slice(start, end + 1));
+  throw new Error("resposta sem JSON");
+}
+
+async function fetchWithTimeout(url, options, timeoutMs) {
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 25000);
-  try {
-    const response = await fetch("https://generativelanguage.googleapis.com/v1beta/models/" + MODEL + ":generateContent", {
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+  try { return await fetch(url, { ...options, signal: controller.signal }); }
+  finally { clearTimeout(timer); }
+}
+
+// Uma tentativa num provedor. Devolve { value } ou { status } em erro HTTP,
+// ou lanca em erro de rede/timeout/JSON invalido.
+async function tryGeminiModel(apiKey, model, prompt) {
+  const response = await fetchWithTimeout(
+    "https://generativelanguage.googleapis.com/v1beta/models/" + model + ":generateContent",
+    {
       method: "POST",
       headers: { "Content-Type": "application/json", "x-goog-api-key": apiKey },
-      signal: controller.signal,
       body: JSON.stringify({
         contents: [{ role: "user", parts: [{ text: prompt }] }],
         generationConfig: { maxOutputTokens: 4096, responseMimeType: "application/json" }
       })
-    });
-    const data = await response.json().catch(() => ({}));
-    if (!response.ok) throw new Error("A IA recusou preparar a proposta (HTTP " + response.status + ").");
-    const text = (data.candidates?.[0]?.content?.parts || []).map(p => p.text || "").join("");
-    return JSON.parse(text);
-  } finally { clearTimeout(timer); }
+    }, 20000);
+  const data = await response.json().catch(() => ({}));
+  if (!response.ok) return { status: response.status, retryAfter: response.headers.get("retry-after") };
+  const text = (data.candidates?.[0]?.content?.parts || []).map(part => part.text || "").join("");
+  return { value: parseAiJson(text) };
+}
+
+async function tryChatProvider(provider, prompt) {
+  const body = {
+    model: provider.model,
+    messages: [
+      { role: "system", content: "Responda somente JSON valido, sem texto em volta." },
+      { role: "user", content: prompt }
+    ],
+    max_tokens: 4096
+  };
+  if (provider.jsonMode) body.response_format = { type: "json_object" };
+  const response = await fetchWithTimeout(provider.url, {
+    method: "POST",
+    headers: { "Authorization": "Bearer " + provider.key, "Content-Type": "application/json",
+      "HTTP-Referer": "https://jarvis-pwa-theta-livid.vercel.app/", "X-Title": "Jarvis PWA" },
+    body: JSON.stringify(body)
+  }, 20000);
+  const data = await response.json().catch(() => ({}));
+  if (!response.ok) return { status: response.status, retryAfter: response.headers.get("retry-after") };
+  return { value: parseAiJson(data?.choices?.[0]?.message?.content || "") };
+}
+
+function chatProviders() {
+  const providers = [];
+  if (process.env.GROQ_API_KEY) providers.push({ name: "Groq", url: "https://api.groq.com/openai/v1/chat/completions", key: process.env.GROQ_API_KEY, model: "llama-3.3-70b-versatile", jsonMode: true });
+  if (process.env.OPENROUTER_API_KEY) providers.push({ name: "OpenRouter", url: "https://openrouter.ai/api/v1/chat/completions", key: process.env.OPENROUTER_API_KEY, model: "openrouter/auto", jsonMode: false });
+  return providers;
+}
+
+// Prepara a proposta com a IA: tenta de novo em erro temporario (429/503 etc.)
+// com espera crescente, troca de modelo Gemini e, se houver chave, usa
+// Groq/OpenRouter de reserva. So desiste depois de esgotar as opcoes.
+async function askGeminiJson(prompt) {
+  const apiKey = process.env.GEMINI_API_KEY;
+  const providers = chatProviders();
+  if (!apiKey && !providers.length) {
+    throw new Error("Nenhuma chave de IA configurada na Vercel (GEMINI_API_KEY, GROQ_API_KEY ou OPENROUTER_API_KEY). Nada foi escrito.");
+  }
+  let lastStatus = null;
+  const attempts = [];
+  if (apiKey) {
+    // Modelo principal: 3 tentativas. Reservas Gemini: 1 tentativa cada.
+    attempts.push(() => tryGeminiModel(apiKey, GEMINI_MODELS[0], prompt));
+    attempts.push(() => tryGeminiModel(apiKey, GEMINI_MODELS[0], prompt));
+    attempts.push(() => tryGeminiModel(apiKey, GEMINI_MODELS[0], prompt));
+    for (const model of GEMINI_MODELS.slice(1)) attempts.push(() => tryGeminiModel(apiKey, model, prompt));
+  }
+  for (const provider of providers) {
+    attempts.push(() => tryChatProvider(provider, prompt));
+    attempts.push(() => tryChatProvider(provider, prompt));
+  }
+  const startedAt = Date.now();
+  for (let i = 0; i < attempts.length; i++) {
+    if (i > 0 && Date.now() - startedAt > 50000) break; // nao estoura o tempo da funcao
+    try {
+      const result = await attempts[i]();
+      if (result.value) return result.value;
+      lastStatus = result.status || lastStatus;
+      // Erro permanente (chave invalida, pedido recusado): nao adianta repetir
+      // no mesmo provedor, mas ainda vale tentar o proximo da lista.
+      if (!TRANSIENT_STATUS.has(result.status) && result.status !== 404) {
+        // pula as repeticoes restantes do mesmo bloco Gemini principal
+        if (apiKey && i < 2) i = 2;
+      }
+      if (i < attempts.length - 1) {
+        const retryAfterSec = Number(result.retryAfter);
+        const wait = Number.isFinite(retryAfterSec) && retryAfterSec > 0
+          ? Math.min(retryAfterSec * 1000, 5000)
+          : Math.min(800 * Math.pow(2, i), 4000) + Math.floor(Math.random() * 400);
+        await sleep(wait);
+      }
+    } catch (error) {
+      // Rede, timeout ou JSON invalido: trata como temporario e tenta o proximo.
+      if (i < attempts.length - 1) await sleep(Math.min(800 * Math.pow(2, i), 4000));
+    }
+  }
+  throw new Error(
+    "A IA está sobrecarregada agora" + (lastStatus ? " (erro temporário HTTP " + lastStatus + ")" : "") +
+    ". Tentei de novo algumas vezes e também os serviços de reserva, sem sucesso. " +
+    "Aguarde um minuto e peça de novo, senhor. Nada foi escrito."
+  );
 }
 
 // Transforma o pedido falado/escrito numa proposta estruturada (sem escrever).
@@ -384,6 +484,8 @@ async function handler(req, res) {
       const setup = setupState();
       return res.status(200).json({
         ok: true, configured: setup.hasToken && setup.hasPin,
+        proposalAi: { retryTransient: true, geminiModels: GEMINI_MODELS,
+          fallbackProviders: chatProviders().map(p => p.name) },
         hasToken: setup.hasToken, hasPin: setup.hasPin, allowlist: setup.allowlist,
         workflowSandboxRepo: setup.workflowSandboxRepo,
         message: setup.hasToken && setup.hasPin
