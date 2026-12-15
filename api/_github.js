@@ -186,7 +186,7 @@ async function githubTest() {
     const result = await gh("/user");
     if (result.ok) {
       return { ok: true, configured: true, mode: "token",
-        message: "GitHub conectado com token somente leitura (" + (result.data.login || OWNER) + "). Repositórios privados incluídos." };
+        message: "GitHub conectado com token (" + (result.data.login || OWNER) + "). Repositórios privados incluídos; escrita só com proposta, aprovação e PIN." };
     }
     if (result.status === 403 || result.status === 429) {
       return { ok: false, configured: true, mode: "token", message: "GitHub: limite de consultas atingido. Tente de novo daqui a pouco." };
@@ -197,7 +197,7 @@ async function githubTest() {
   const result = await gh("/users/" + OWNER);
   if (result.ok) {
     return { ok: true, configured: false, mode: "public",
-      message: "GitHub conectado em modo público: lê os repositórios públicos de " + OWNER + ". Para os privados, cadastre GITHUB_TOKEN (somente leitura) na Vercel." };
+      message: "GitHub conectado em modo público: lê os repositórios públicos de " + OWNER + ". Para os privados e para escrita com aprovação, cadastre GITHUB_TOKEN e APP_PIN na Vercel." };
   }
   if (result.status === 403 || result.status === 429) {
     return { ok: false, configured: false, mode: "public",

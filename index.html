@@ -15,6 +15,7 @@
 <button id="orb" type="button" aria-label="Toque para falar com Jarvis" aria-pressed="false"><span id="orbIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2v20M8 7v10M16 7v10M4 10v4M20 10v4"/></svg></span><span id="orbText">AO SEU DISPOR</span></button>
 <p id="status" role="status" aria-live="polite">Toque no círculo para falar</p>
 <div id="chat" aria-live="polite"></div>
+<div id="proposalCard" hidden></div>
 <form id="textForm" class="composer"><input id="textInput" placeholder="Escreva uma mensagem..." autocomplete="off" aria-label="Escreva uma mensagem"><button id="sendBtn" type="submit" aria-label="Enviar mensagem"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></button></form>
 <div class="row secondaryActions"><button id="stopBtn" type="button" disabled aria-disabled="true">⏹ Parar áudio</button><button id="installBtn" type="button" hidden>📲 Instalar app</button></div>
 <div class="tools"><button id="memoryBtn" type="button">🧠 Memória</button><button id="clearChatBtn" type="button">🗑 Limpar conversa</button></div>
@@ -55,8 +56,9 @@
 
   <div class="serviceTest" data-service="huggingface"><div><strong>Hugging Face — modelos (não integrado)</strong><small id="result-huggingface">Ainda não testado</small></div><button type="button" class="runServiceTest">Testar</button></div>
   <div class="serviceTest" data-service="github"><div><strong>GitHub — leitura de repositórios e workflows</strong><small id="result-github">Ainda não testado</small></div><button type="button" class="runServiceTest">Testar</button></div>
+  <div class="serviceTest" data-service="githubwrite"><div><strong>GitHub — escrita com aprovação e PIN</strong><small id="result-githubwrite">Ainda não testado</small></div><button type="button" class="runServiceTest">Testar</button></div>
 </div>
-<p>O Jarvis lê seu GitHub somente leitura: repositórios públicos já funcionam sem chave. Para os privados, cadastre <strong>GITHUB_TOKEN</strong> nas variáveis de ambiente da Vercel (token fine-grained, só leitura). Nunca cole o token aqui nem no chat. Pergunte falando, por exemplo: "Jarvis, o workflow do Sherlock deu certo?"</p>
+<p>O Jarvis lê seu GitHub: repositórios públicos já funcionam sem chave. Para escrever, ele só prepara uma <strong>proposta</strong> e mostra na tela; nada vai para o GitHub sem você tocar em Aprovar e digitar seu PIN. Para isso, cadastre na Vercel <strong>GITHUB_TOKEN</strong> (token fine-grained, Contents: Read and write, só nos repositórios permitidos) e <strong>APP_PIN</strong> (um PIN só seu). Nunca cole token nem PIN no chat. Exemplo falando: "Jarvis, cria um arquivo notas/ideias.md no Pictures-Filmes com as ideias de filmes".</p>
 <div class="row"><button id="testApi" type="button">Teste rápido do Jarvis</button><button id="closeSettings" type="button">Fechar</button></div>
 </dialog>
 <dialog id="memoryDialog">
@@ -185,9 +187,80 @@ async function askGemini(text){
     status("Erro do Gemini: "+e.message);
   }
 }
+
+// Escrita no GitHub: pedido vira PROPOSTA na tela; so escreve apos Aprovar + PIN.
+let pendingProposal=null;
+function isGitHubWriteRequest(raw){
+  const t=norm(raw);
+  const action=/(cria|crie|criar|edita|edite|editar|altera|altere|alterar|atualiza|atualize|atualizar|escreve|escreva|escrever|salva|salve|salvar|adiciona|adicione|adicionar|manda|mande|envia|envie|commit|push)/.test(t);
+  const target=/(arquivo|github|repositorio|repo|pictures|sherlock|jarvis-pwa|cinema do drive)/.test(t);
+  const readOnly=/(deu certo|deu erro|status|workflow|actions verde|ultimo commit|quais sao|listar|mostra|mostre)/.test(t)&&!/(arquivo)/.test(t);
+  return action&&target&&!readOnly;
+}
+function hideProposal(){$("proposalCard").hidden=true;$("proposalCard").innerHTML="";pendingProposal=null;}
+function showProposal(data){
+  pendingProposal=data;
+  const p=data.proposal;
+  const card=$("proposalCard");
+  card.hidden=false;
+  card.setAttribute("style","margin:12px;padding:16px;border:1px solid #2b6cb0;border-radius:16px;background:#0a1f33;color:#e6f2ff;text-align:left");
+  card.innerHTML="";
+  const title=document.createElement("h3");title.textContent="Proposta para o GitHub — nada foi escrito ainda";card.appendChild(title);
+  const lines=[["Ação",p.action],["Repositório",p.repo],["Arquivo",p.path],["Commit",p.commitMessage]];
+  if(p.summary)lines.push(["Resumo",p.summary]);
+  lines.forEach(([k,v])=>{const d=document.createElement("p");const b=document.createElement("strong");b.textContent=k+": ";d.appendChild(b);d.appendChild(document.createTextNode(v));card.appendChild(d);});
+  const pre=document.createElement("pre");pre.textContent=p.content;pre.setAttribute("style","white-space:pre-wrap;word-break:break-word;max-height:260px;overflow:auto;background:#04101f;padding:12px;border-radius:10px");card.appendChild(pre);
+  const note=document.createElement("p");
+  note.textContent=data.setupNeeded?"Escrita ainda não configurada na Vercel (GITHUB_TOKEN e APP_PIN). Por enquanto é só a proposta, nada será enviado.":"Confira tudo. Para escrever de verdade, digite seu PIN e toque em Aprovar. A proposta vale 10 minutos e só pode ser usada uma vez.";
+  card.appendChild(note);
+  if(!data.setupNeeded&&data.proposalToken){
+    const pin=document.createElement("input");pin.type="password";pin.inputMode="numeric";pin.autocomplete="off";pin.placeholder="Seu PIN";pin.setAttribute("aria-label","Seu PIN");pin.id="proposalPin";
+    pin.setAttribute("style","width:100%;padding:12px;border-radius:10px;margin:8px 0;font-size:18px");
+    card.appendChild(pin);
+    const row=document.createElement("div");row.setAttribute("style","display:flex;gap:10px");
+    const approve=document.createElement("button");approve.type="button";approve.textContent="✅ Aprovar e escrever no GitHub";
+    approve.setAttribute("style","flex:1;padding:14px;border-radius:12px;font-size:16px");
+    const reject=document.createElement("button");reject.type="button";reject.textContent="Recusar";
+    reject.setAttribute("style","flex:1;padding:14px;border-radius:12px;font-size:16px");
+    reject.onclick=()=>{hideProposal();speak("Proposta recusada, senhor. Nada foi escrito no GitHub.");};
+    approve.onclick=async()=>{
+      approve.disabled=true;approve.textContent="Escrevendo…";
+      try{
+        const r=await fetch(API_BASE+"/api/github-write",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({action:"approve",proposalToken:pendingProposal.proposalToken,pin:pin.value})});
+        const out=await r.json().catch(()=>({}));
+        if(!r.ok||!out.ok)throw new Error(out.error||("erro "+r.status));
+        hideProposal();speak(out.message+" Commit registrado, senhor.");
+      }catch(e){approve.disabled=false;approve.textContent="✅ Aprovar e escrever no GitHub";status("Não escreveu: "+e.message);speak("Não consegui escrever, senhor. "+e.message);}
+    };
+    row.appendChild(approve);row.appendChild(reject);card.appendChild(row);
+  }else{
+    const close=document.createElement("button");close.type="button";close.textContent="Fechar proposta";
+    close.setAttribute("style","width:100%;padding:14px;border-radius:12px;font-size:16px");
+    close.onclick=hideProposal;card.appendChild(close);
+  }
+  card.scrollIntoView({behavior:"smooth",block:"center"});
+}
+async function proposeGitHubWrite(text){
+  setState("speaking","PREPARANDO");status("Preparando a proposta para o GitHub…");
+  history.push({role:"user",parts:[{text}]});saveMemory();
+  try{
+    const r=await fetch(API_BASE+"/api/github-write",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({action:"propose",request:text})});
+    const data=await r.json().catch(()=>({}));
+    if(!r.ok||!data.ok)throw new Error(data.error||("erro "+r.status));
+    showProposal(data);
+    const spoken="Preparei a proposta, senhor: "+data.proposal.action+" "+data.proposal.path+" no repositório "+data.proposal.repo.split("/")[1]+". Nada foi escrito ainda. Confira na tela"+(data.setupNeeded?", mas a escrita ainda precisa ser configurada na Vercel.":", digite seu PIN e toque em Aprovar se estiver certo.");
+    history.push({role:"model",parts:[{text:spoken}]});saveMemory();
+    speak(spoken);
+  }catch(e){
+    history.pop();saveMemory();setState("","AO SEU DISPOR");
+    status("Proposta recusada: "+e.message);
+    speak("Não preparei a proposta, senhor. "+e.message);
+  }
+}
 function handle(text){
   text=(text||"").trim();if(!text)return;
   addMsg("me",text);
+  if(isGitHubWriteRequest(text)){proposeGitHubWrite(text);return;}
   if(!localCommand(text))askGemini(text);
 }
 function startListening(){

@@ -1,6 +1,7 @@
 "use strict";
 
 const { githubTest } = require("./_github");
+const githubWrite = require("./github-write");
 
 const WINDOW_MS = 60 * 1000;
 const MAX_TESTS = 8;
@@ -55,6 +56,15 @@ module.exports = async function handler(req, res) {
     // GitHub nao exige chave: publico sem token, privado com GITHUB_TOKEN na Vercel.
     try { return res.status(200).json(await githubTest()); }
     catch (_) { return res.status(200).json({ ok: false, configured: !!process.env.GITHUB_TOKEN, message: "Não foi possível concluir o teste do GitHub. Tente novamente." }); }
+  }
+  if (service === "githubwrite") {
+    // So consulta a configuracao (status): nao escreve nada nem gasta cota de IA.
+    const setup = githubWrite._test.setupState();
+    const configured = setup.hasToken && setup.hasPin;
+    return res.status(200).json({ ok: configured, configured,
+      message: configured
+        ? "Escrita no GitHub configurada, sempre com proposta, aprovação e PIN. Permitidos: " + setup.allowlist.join(", ") + "."
+        : "Escrita aguardando configuração na Vercel: " + [!setup.hasToken && "GITHUB_TOKEN", !setup.hasPin && "APP_PIN"].filter(Boolean).join(" e ") + ". Sem isso, só proposta, nada é escrito." });
   }
   const configs = {
     gemini: process.env.GEMINI_API_KEY,
