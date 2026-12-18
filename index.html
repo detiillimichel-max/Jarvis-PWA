@@ -10,7 +10,18 @@
 <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-<header><h1>JARVIS</h1><div class="headerActions"><button id="profileBtn" type="button" aria-label="Trocar usuário">👤 <span id="profileName">Usuário</span></button><button id="settingsBtn" type="button">⚙ Conexão</button></div></header>
+<header><button id="menuBtn" type="button" aria-label="Abrir menu">☰</button><h1>JARVIS</h1><div class="headerActions"><button id="profileBtn" type="button" aria-label="Trocar usuário">👤 <span id="profileName">Usuário</span></button><button id="settingsBtn" type="button">⚙ Conexão</button></div></header>
+<div id="drawerScrim" hidden></div>
+<nav id="drawer" aria-label="Menu do Jarvis" hidden>
+<div class="drawerHead"><strong>Jarvis</strong><button id="drawerClose" type="button" aria-label="Fechar menu">✕</button></div>
+<button class="drawerItem" data-go="chat" type="button">💬 Conversas</button>
+<button class="drawerItem" data-go="video" type="button">🎬 Fazer vídeo</button>
+<button class="drawerItem" data-go="myvideos" type="button">🎞 Meus vídeos</button>
+<button class="drawerItem" data-go="memory" type="button">🧠 Memória</button>
+<button class="drawerItem" data-go="settings" type="button">⚙ Conexão</button>
+<p class="drawerLabel">Recentes</p>
+<div id="drawerRecent"></div>
+</nav>
 <main>
 <button id="orb" type="button" aria-label="Toque para falar com Jarvis" aria-pressed="false"><span id="orbIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2v20M8 7v10M16 7v10M4 10v4M20 10v4"/></svg></span><span id="orbText">AO SEU DISPOR</span></button>
 <p id="status" role="status" aria-live="polite">Toque no círculo para falar</p>
@@ -65,7 +76,7 @@
 <dialog id="videoDialog">
 <h2>🎬 Fazer vídeo com IA</h2>
 <p>Modelos de pesos abertos no Hugging Face (Wan 2.2, LTX, HunyuanVideo, CogVideoX), via Inference Providers.</p>
-<p style="background:#3a2403;border:1px solid #d97706;color:#fde68a;padding:12px;border-radius:10px"><strong>Aviso de custo:</strong> conta gratuita do Hugging Face <strong>não</strong> mantém créditos mensais. Cada vídeo consome créditos comprados ou do plano PRO. Por isso o Jarvis pede seu PIN antes de gerar.</p>
+<p class="noteLine"><strong>Aviso de custo:</strong> conta gratuita do Hugging Face <strong>não</strong> mantém créditos mensais. Cada vídeo consome créditos comprados ou do plano PRO. Por isso o Jarvis pede seu PIN antes de gerar.</p>
 <label for="videoPrompt">Descreva o vídeo</label>
 <textarea id="videoPrompt" rows="3" maxlength="1000" placeholder="Ex.: um robô dourado caminhando numa praia ao pôr do sol, câmera lenta" style="width:100%"></textarea>
 <label for="videoModel">Modelo</label>
@@ -82,16 +93,16 @@
 <p id="videoStatus" role="status" aria-live="polite"></p>
 <div id="videoResult"></div>
 <div class="row"><button id="videoGenerate" type="button">🎬 Gerar vídeo (créditos)</button><button id="videoClose" type="button">Fechar</button></div>
-<button id="videoFreeInside" type="button" style="display:block;width:100%;padding:16px;font-size:18px;margin-top:12px;border-radius:10px;background:#16a34a;color:#fff;font-weight:700;border:0">🆓 Gerar grátis AQUI no Jarvis (Wan 2.2)</button>
+<button id="videoFreeInside" type="button" class="listAction primary">🆓 Gerar grátis AQUI no Jarvis (Wan 2.2)</button>
 <p style="margin:8px 0 0">Sem sair do app e sem créditos: entra na fila gratuita do Hugging Face (pode demorar minutos, e a cota grátis do dia pode acabar). Precisa do seu PIN.</p>
-<div style="background:#052e16;border:1px solid #16a34a;color:#dcfce7;padding:12px;border-radius:10px;margin-top:12px">
+<div class="plainSection">
 <p style="margin:0 0 8px"><strong>🆓 Alternativa — abrir o Wan 2.2 no Space:</strong> sem créditos e sem PIN, com fila e limites do Hugging Face.</p>
-<a id="videoFreeWan" href="https://huggingface.co/spaces/prithivMLmods/Wan2.2-Fast" target="_blank" rel="noopener noreferrer" style="display:block;box-sizing:border-box;width:100%;padding:14px;font-size:17px;text-align:center;text-decoration:none;border-radius:10px;background:#14532d;color:#fff;font-weight:700">🆓 Abrir Wan 2.2 grátis e copiar minha descrição</a>
+<a id="videoFreeWan" href="https://huggingface.co/spaces/prithivMLmods/Wan2.2-Fast" target="_blank" rel="noopener noreferrer" class="listAction">🆓 Abrir Wan 2.2 grátis e copiar minha descrição</a>
 <p style="margin:10px 0 0">Ao tocar: <strong>1)</strong> sua descrição é copiada; <strong>2)</strong> o Space do Wan 2.2 abre; <strong>3)</strong> toque no campo <strong>Prompt</strong>, segure e toque em <strong>Colar</strong>; <strong>4)</strong> toque em <strong>Generate</strong> e aguarde na fila.</p>
 </div>
-<div style="background:#1e1b4b;border:1px solid #7c3aed;color:#ede9fe;padding:12px;border-radius:10px;margin-top:12px">
+<div class="plainSection">
 <p style="margin:0 0 8px"><strong>📱 Criar vídeo curto (estilo MoneyPrinterTurbo):</strong> ideia → roteiro da IA → voz Charon → legenda → vídeo vertical 9:16 montado aqui no celular, pronto para baixar e postar. Usa a descrição e o PIN acima.</p>
-<button id="shortCreate" type="button" style="display:block;width:100%;padding:16px;font-size:18px;border-radius:10px;background:#7c3aed;color:#fff;font-weight:700;border:0">📱 Criar vídeo curto com roteiro e voz</button>
+<button id="shortCreate" type="button" class="listAction">📱 Criar vídeo curto com roteiro e voz</button>
 <p style="margin:8px 0 0">Honestidade: as cenas são animação com legenda (não clipe de banco de vídeos). Para cena de IA animada, use o Wan grátis acima.</p>
 <div id="shortResult" style="margin-top:10px"></div>
 </div>
@@ -214,7 +225,7 @@ function localCommand(raw){
 async function askGemini(text){
   setState("speaking","PENSANDO");status("Pensando…");
   history.push({role:"user",parts:[{text}]});saveMemory();
-  const body={systemInstruction:{parts:[{text:`Você é JARVIS, assistente pessoal de ${userName||"uma pessoa da família"}. Sua personalidade é serena, leal, inteligente, cordial e discretamente espirituosa. Fale em português brasileiro natural. Chame a pessoa pelo nome quando isso soar natural, sem exagerar. Seja objetivo por voz, normalmente em até 3 frases; aprofunde quando ela pedir. Explique assuntos difíceis com paciência e exemplos simples. Nunca invente que executou ações no aparelho, que acessou dados privados ou que escuta em segundo plano. Se não souber, admita. Preserve a privacidade e não peça senhas ou dados bancários. Agora é ${new Date().toLocaleString("pt-BR",{timeZone:"America/Sao_Paulo",weekday:"long",day:"numeric",month:"long",year:"numeric",hour:"2-digit",minute:"2-digit"})}, horário de Brasília. Para placar, jogo, notícia, preço ou qualquer fato atual, use somente informação pesquisada/atualizada que vier no contexto; se não houver, admita que não sabe o resultado atual e ofereça pesquisar, nunca invente placar, data ou etapa de campeonato. Responda só com o texto final falado, sem diretivas entre colchetes ou parênteses, sem markdown e sem código.`}]},contents:history.slice(-12)};
+  const body={systemInstruction:{parts:[{text:`Você é JARVIS, assistente pessoal de ${userName||"uma pessoa da família"}. Sua personalidade é serena, leal, inteligente, cordial e discretamente espirituosa. Fale em português brasileiro natural. Chame a pessoa pelo nome quando isso soar natural, sem exagerar. Seja objetivo por voz, normalmente em até 3 frases; aprofunde quando ela pedir. Explique assuntos difíceis com paciência e exemplos simples. Você CONSEGUE gerar vídeos neste app: pelos botões Fazer vídeo (Wan 2.2 grátis na fila, modelos com créditos, abrir Space) e Criar vídeo curto com roteiro e voz Charon; vídeos prontos ficam em Meus vídeos para assistir e baixar. NUNCA diga que não consegue gerar vídeo nem que nenhum vídeo foi criado; se perguntarem onde está o vídeo, oriente tocar em Meus vídeos na tela inicial (ou no menu). Você também lê GitHub e propõe escrita com aprovação e PIN. Nunca invente que executou ações no aparelho fora dessas funções, que acessou dados privados ou que escuta em segundo plano. Se não souber, admita. Preserve a privacidade e não peça senhas ou dados bancários. Agora é ${new Date().toLocaleString("pt-BR",{timeZone:"America/Sao_Paulo",weekday:"long",day:"numeric",month:"long",year:"numeric",hour:"2-digit",minute:"2-digit"})}, horário de Brasília. Para placar, jogo, notícia, preço ou qualquer fato atual, use somente informação pesquisada/atualizada que vier no contexto; se não houver, admita que não sabe o resultado atual e ofereça pesquisar, nunca invente placar, data ou etapa de campeonato. Responda só com o texto final falado, sem diretivas entre colchetes ou parênteses, sem markdown e sem código.`}]},contents:history.slice(-12)};
   try{
     const r=await fetch(API_BASE+"/api/gemini",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});
     const data=await r.json().catch(()=>({}));
@@ -640,6 +651,17 @@ $("installBtn").onclick=async()=>{if(installPrompt){installPrompt.prompt();await
 if("serviceWorker" in navigator)navigator.serviceWorker.register("./sw.js").catch(()=>{});
 window.__jarvisTest={handle,localCommand,norm};
 if(history.length)restoreChat();else addMsg("jarvis",userName?"Olá, "+userName+"! Sou o Jarvis. Toque no círculo para conversar.":"Olá! Sou o Jarvis. Como posso ajudar?");
+
+// Menu lateral estilo Gemini
+(function(){const d=$("drawer"),sc=$("drawerScrim");if(!d)return;
+function openD(){const r=$("drawerRecent");try{const h=JSON.parse(localStorage.getItem("jarvis_conversation_v1")||"[]");const last=h.filter(m=>m.role==="user").slice(-5).reverse();r.innerHTML=last.length?last.map(m=>'<div class="drawerRecentItem">'+String(m.parts?.[0]?.text||"").slice(0,60).replace(/</g,"&lt;")+'</div>').join(""):'<div class="drawerRecentItem">Nenhuma conversa ainda</div>';}catch(e){r.innerHTML="";}
+d.hidden=false;sc.hidden=false;requestAnimationFrame(()=>{d.classList.add("open");sc.classList.add("open")});}
+function closeD(){d.classList.remove("open");sc.classList.remove("open");setTimeout(()=>{d.hidden=true;sc.hidden=true},220);}
+$("menuBtn").onclick=openD;$("drawerClose").onclick=closeD;sc.onclick=closeD;
+d.querySelectorAll(".drawerItem").forEach(b=>b.onclick=()=>{closeD();const g=b.dataset.go;
+if(g==="video")$("videoBtn").click();else if(g==="myvideos")$("myVideosBtn").click();
+else if(g==="memory")$("memoryBtn").click();else if(g==="settings")$("settingsBtn").click();
+else $("textInput").focus();});})();
 </script>
 </body>
 </html>

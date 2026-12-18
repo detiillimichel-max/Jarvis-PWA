@@ -170,3 +170,33 @@ main{padding-top:38px}
 #orb{margin-top:24px;scroll-margin-top:118px}
 #stopBtn:disabled{opacity:.42;cursor:not-allowed;filter:grayscale(.55);box-shadow:none}
 @media(max-width:600px){main{padding-top:42px}#orb{margin-top:26px}}
+
+/* Visual limpo estilo Gemini (2026-12-18) */
+:root{--bg:#000;--panel:#111;--panel-strong:#161616;--line:rgba(255,255,255,.12);--text:#f2f2f2;--muted:#a8a8a8;--cyan:#e8e8e8;--blue:#2b2b2b}
+body{background:#000}
+body:before{display:none}
+header{background:#000;border-bottom:0;justify-content:flex-start;gap:14px}
+h1{color:#fff;letter-spacing:.08em;text-shadow:none;font-size:20px}
+.headerActions{margin-left:auto}
+#menuBtn{background:none;border:0;color:#fff;font-size:24px;min-height:44px;padding:6px 10px}
+main{text-align:left}
+#orb{margin:8px auto}
+#status{text-align:center;color:var(--muted)}
+button{background:#1c1c1c;border:1px solid var(--line);color:#fff;border-radius:999px}
+.tools button,.row button{border-radius:999px}
+dialog{background:#111;color:#fff;border:1px solid var(--line);border-radius:20px}
+dialog input,dialog select,dialog textarea{background:#1c1c1c;color:#fff;border:1px solid var(--line);border-radius:12px;padding:12px}
+.noteLine{color:#d6d6d6;border-left:3px solid #888;padding:4px 0 4px 12px;margin:14px 0}
+.plainSection{border-top:1px solid var(--line);padding:16px 0 4px;margin-top:16px}
+.listAction{display:block;width:100%;box-sizing:border-box;padding:15px 18px;margin:10px 0;font-size:17px;font-weight:600;text-align:left;text-decoration:none;background:#1c1c1c;color:#fff;border:1px solid var(--line);border-radius:14px}
+.listAction.primary{background:#fff;color:#000;border-color:#fff}
+#drawerScrim{position:fixed;inset:0;background:rgba(0,0,0,.6);opacity:0;transition:opacity .22s;z-index:40}
+#drawerScrim.open{opacity:1}
+#drawer{position:fixed;top:0;left:0;bottom:0;width:min(84vw,340px);background:#0a0a0a;z-index:41;padding:max(18px,env(safe-area-inset-top)) 18px 18px;transform:translateX(-102%);transition:transform .22s ease;overflow-y:auto}
+#drawer.open{transform:none}
+.drawerHead{display:flex;justify-content:space-between;align-items:center;font-size:22px;margin-bottom:22px}
+.drawerHead button{background:none;border:0;font-size:20px}
+.drawerItem{display:block;width:100%;text-align:left;background:none;border:0;color:#fff;font-size:19px;padding:14px 6px;border-radius:12px}
+.drawerItem:active{background:#222}
+.drawerLabel{color:var(--muted);margin:26px 6px 8px;font-size:15px}
+.drawerRecentItem{padding:11px 12px;margin:4px 0;background:#1a1a1a;border-radius:999px;color:#eee;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
