@@ -74,13 +74,17 @@
 <option value="hunyuan">HunyuanVideo</option>
 <option value="cog">CogVideoX</option>
 </select>
+<label for="videoPhoto">Foto inicial (opcional — sem foto, o Jarvis gera a imagem grátis)</label>
+<input id="videoPhoto" type="file" accept="image/*" style="width:100%;padding:10px">
 <label for="videoPin">Seu PIN do Jarvis</label>
 <input id="videoPin" type="password" inputmode="numeric" autocomplete="off" placeholder="PIN" style="width:100%;padding:12px;font-size:18px">
 <p id="videoStatus" role="status" aria-live="polite"></p>
 <div id="videoResult"></div>
 <div class="row"><button id="videoGenerate" type="button">🎬 Gerar vídeo (créditos)</button><button id="videoClose" type="button">Fechar</button></div>
+<button id="videoFreeInside" type="button" style="display:block;width:100%;padding:16px;font-size:18px;margin-top:12px;border-radius:10px;background:#16a34a;color:#fff;font-weight:700;border:0">🆓 Gerar grátis AQUI no Jarvis (Wan 2.2)</button>
+<p style="margin:8px 0 0">Sem sair do app e sem créditos: entra na fila gratuita do Hugging Face (pode demorar minutos, e a cota grátis do dia pode acabar). Precisa do seu PIN.</p>
 <div style="background:#052e16;border:1px solid #16a34a;color:#dcfce7;padding:12px;border-radius:10px;margin-top:12px">
-<p style="margin:0 0 8px"><strong>🆓 Caminho grátis — Wan 2.2 no Space:</strong> sem créditos e sem PIN, com fila e limites do Hugging Face.</p>
+<p style="margin:0 0 8px"><strong>🆓 Alternativa — abrir o Wan 2.2 no Space:</strong> sem créditos e sem PIN, com fila e limites do Hugging Face.</p>
 <a id="videoFreeWan" href="https://huggingface.co/spaces/prithivMLmods/Wan2.2-Fast" target="_blank" rel="noopener noreferrer" style="display:block;box-sizing:border-box;width:100%;padding:14px;font-size:17px;text-align:center;text-decoration:none;border-radius:10px;background:#14532d;color:#fff;font-weight:700">🆓 Abrir Wan 2.2 grátis e copiar minha descrição</a>
 <p style="margin:10px 0 0">Ao tocar: <strong>1)</strong> sua descrição é copiada; <strong>2)</strong> o Space do Wan 2.2 abre; <strong>3)</strong> toque no campo <strong>Prompt</strong>, segure e toque em <strong>Colar</strong>; <strong>4)</strong> toque em <strong>Generate</strong> e aguarde na fila.</p>
 </div>
@@ -346,6 +350,71 @@ async function generateVideo(){
 $("videoBtn").onclick=()=>openVideoDialog("");
 $("videoClose").onclick=()=>{if(videoPollTimer)clearTimeout(videoPollTimer);$("videoDialog").close();};
 $("videoGenerate").onclick=generateVideo;
+let videoFreeJob=null;
+function showVideoResult(src,isData){
+  $("videoStatus").textContent="✅ Vídeo pronto, aqui no Jarvis!";
+  $("videoResult").innerHTML="";
+  const v=document.createElement("video");v.src=src;v.controls=true;v.playsInline=true;v.style.width="100%";v.style.borderRadius="12px";
+  const a=document.createElement("a");a.href=src;a.download="jarvis-video.mp4";a.textContent="⬇ Baixar o vídeo";
+  $("videoResult").appendChild(v);$("videoResult").appendChild(a);
+  speak("Seu vídeo ficou pronto, senhor. Está na tela, sem sair do Jarvis.");
+}
+async function pollFreeVideo(startedAt){
+  if(!videoFreeJob)return;
+  try{
+    const r=await fetch(API_BASE+"/api/video",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({action:"free-status",stage:videoFreeJob.stage,session:videoFreeJob.session,prompt:videoFreeJob.prompt})});
+    const data=await r.json().catch(()=>({}));
+    if(!r.ok||!data.ok)throw new Error(data.error||("erro "+r.status));
+    if(data.status==="completed"){
+      videoFreeJob=null;
+      if(data.videoData){
+        const blob=await (await fetch(data.videoData)).blob();
+        showVideoResult(URL.createObjectURL(blob),true);
+      }else showVideoResult(data.videoUrl,false);
+      return;
+    }
+    if(data.status==="failed")throw new Error(data.error||"A geração grátis falhou.");
+    if(data.stage&&data.session)videoFreeJob={stage:data.stage,session:data.session,prompt:data.prompt||videoFreeJob.prompt};
+    if(Date.now()-startedAt>20*60000){$("videoStatus").textContent="Ainda na fila grátis depois de 20 minutos. A cota/fila do Space está lenta; tente mais tarde ou abra o Space pelo botão abaixo.";videoFreeJob=null;return;}
+    const mins=Math.max(1,Math.round((Date.now()-startedAt)/60000));
+    $("videoStatus").textContent=(data.message?data.message+" ":"")+(videoFreeJob.stage==="image"?"🖼 Gerando a imagem inicial na fila grátis…":"🎬 Wan animando na fila grátis…")+(data.queuePosition!=null?" Posição na fila: "+data.queuePosition+".":"")+" ("+mins+" min) Pode deixar esta tela aberta.";
+    videoPollTimer=setTimeout(()=>pollFreeVideo(startedAt),3000);
+  }catch(e){videoFreeJob=null;$("videoStatus").textContent="❌ "+e.message;speak("Não consegui concluir o vídeo grátis, senhor. "+e.message);}
+}
+function readPhotoResized(file){
+  return new Promise((resolve,reject)=>{
+    const img=new Image();const url=URL.createObjectURL(file);
+    img.onload=()=>{URL.revokeObjectURL(url);
+      const scale=Math.min(1,832/Math.max(img.width,img.height));
+      const c=document.createElement("canvas");c.width=Math.round(img.width*scale);c.height=Math.round(img.height*scale);
+      c.getContext("2d").drawImage(img,0,0,c.width,c.height);
+      resolve(c.toDataURL("image/jpeg",0.85));};
+    img.onerror=reject;img.src=url;
+  });
+}
+async function generateFreeInside(){
+  const prompt=$("videoPrompt").value.trim(),pin=$("videoPin").value;
+  if(prompt.length<3){$("videoStatus").textContent="Descreva o vídeo primeiro.";return;}
+  if(!pin){$("videoStatus").textContent="Digite seu PIN. O caminho grátis usa a cota da sua conta, por isso pede PIN.";return;}
+  const btn=$("videoFreeInside");btn.disabled=true;btn.textContent="Enviando…";
+  $("videoResult").innerHTML="";$("videoStatus").textContent="Entrando na fila grátis, sem sair do Jarvis…";
+  try{
+    let image="";
+    const file=$("videoPhoto").files&&$("videoPhoto").files[0];
+    if(file)image=await readPhotoResized(file);
+    const r=await fetch(API_BASE+"/api/video",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({action:"free-start",prompt,pin,image})});
+    const data=await r.json().catch(()=>({}));
+    if(!r.ok||!data.ok)throw new Error(data.error||("erro "+r.status));
+    $("videoPin").value="";
+    videoFreeJob={stage:data.stage,session:data.session,prompt:data.prompt||prompt};
+    $("videoStatus").textContent="⏳ "+data.message;
+    speak("Vídeo grátis na fila, senhor, sem sair do Jarvis. Aviso quando ficar pronto.");
+    pollFreeVideo(Date.now());
+  }catch(e){$("videoStatus").textContent="❌ "+e.message;}
+  finally{btn.disabled=false;btn.textContent="🆓 Gerar grátis AQUI no Jarvis (Wan 2.2)";}
+}
+$("videoFreeInside").onclick=generateFreeInside;
+
 $("videoFreeWan").onclick=e=>{
   const prompt=$("videoPrompt").value.trim();
   if(prompt.length<3){e.preventDefault();$("videoStatus").textContent="Descreva o vídeo primeiro, depois toque no botão grátis do Wan.";$("videoPrompt").focus();return;}

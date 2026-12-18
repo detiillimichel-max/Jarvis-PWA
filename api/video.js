@@ -78,6 +78,88 @@ function findVideoUrl(data) {
   return null;
 }
 
+
+// ---- Caminho GRÁTIS dentro do Jarvis (Spaces públicos, fila ZeroGPU) ----
+// Wan2.2-Fast é imagem->vídeo: sem foto do Michel, primeiro geramos a imagem
+// inicial no Space oficial FLUX.1-schnell e depois animamos no Wan. Tudo por
+// fila assíncrona do Gradio, com o HF_TOKEN do backend (cota ZeroGPU da conta).
+const SPACES = {
+  image: { base: "https://black-forest-labs-flux-1-schnell.hf.space", api: "infer" },
+  video: { base: "https://prithivmlmods-wan2-2-fast.hf.space", api: "generate_video" },
+};
+const fnIndexCache = {};
+function spaceHeaders(extra) {
+  const token = process.env.HF_TOKEN || process.env.HUGGINGFACE_TOKEN || "";
+  return { ...(token ? { Authorization: "Bearer " + token } : {}), ...(extra || {}) };
+}
+async function fnIndex(space) {
+  if (fnIndexCache[space.api]) return fnIndexCache[space.api];
+  const r = await fetch(space.base + "/config", { headers: spaceHeaders() });
+  if (!r.ok) throw new Error("Space indisponível agora (HTTP " + r.status + ").");
+  const cfg = await r.json();
+  const dep = (cfg.dependencies || []).find(d => d.api_name === space.api);
+  if (!dep) throw new Error("Space mudou a API; tente o botão de abrir o Space.");
+  fnIndexCache[space.api] = dep.id;
+  return dep.id;
+}
+async function queueJoin(space, data) {
+  const idx = await fnIndex(space);
+  const session = crypto.randomBytes(8).toString("hex");
+  const r = await fetch(space.base + "/gradio_api/queue/join", {
+    method: "POST", headers: spaceHeaders({ "Content-Type": "application/json" }),
+    body: JSON.stringify({ data, fn_index: idx, session_hash: session }),
+  });
+  const text = await r.text();
+  let out = null; try { out = JSON.parse(text); } catch (_) {}
+  if (!r.ok || !out || !out.event_id)
+    throw new Error("A fila gratuita recusou agora" + (r.status === 429 ? " (fila cheia/cota ZeroGPU do dia)" : "") + ". Tente de novo em alguns minutos ou use o botão de abrir o Space.");
+  return { eventId: out.event_id, session };
+}
+// Segura a conexão SSE da fila por até ~40s (limite da função) e devolve o
+// estado; o cliente chama de novo se ainda estiver na fila/gerando.
+async function queuePoll(space, session) {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), 40000);
+  let rank = null, started = false;
+  try {
+    const r = await fetch(space.base + "/gradio_api/queue/data?session_hash=" + encodeURIComponent(session),
+      { headers: spaceHeaders({ Accept: "text/event-stream" }), signal: ctrl.signal });
+    if (!r.ok || !r.body) throw new Error("Não consegui consultar a fila gratuita (HTTP " + r.status + ").");
+    const reader = r.body.getReader();
+    const dec = new TextDecoder();
+    let buf = "";
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      buf += dec.decode(value, { stream: true });
+      let nl;
+      while ((nl = buf.indexOf("\n")) >= 0) {
+        const line = buf.slice(0, nl).trim(); buf = buf.slice(nl + 1);
+        if (!line.startsWith("data:")) continue;
+        let msg = null; try { msg = JSON.parse(line.slice(5).trim()); } catch (_) {}
+        if (!msg) continue;
+        if (msg.msg === "estimation" && msg.rank != null) rank = msg.rank;
+        if (msg.msg === "process_starts") started = true;
+        if (msg.msg === "queue_full") return { state: "failed", error: "Fila gratuita cheia agora. Tente em alguns minutos." };
+        if (msg.msg === "process_completed") {
+          if (msg.success === false)
+            return { state: "failed", error: "O Space gratuito falhou (cota ZeroGPU ou erro do modelo). Tente de novo ou abra o Space pelo botão verde." };
+          return { state: "completed", data: (msg.output && msg.output.data) || [] };
+        }
+      }
+    }
+    return { state: started ? "processing" : "queued", rank };
+  } catch (e) {
+    if (e.name === "AbortError") return { state: started ? "processing" : "queued", rank };
+    throw e;
+  } finally { clearTimeout(timer); }
+}
+async function startWan(imageB64, prompt) {
+  const job = await queueJoin(SPACES.video,
+    [imageB64, prompt, 4, "", 3.5, 1.0, 1.0, 0, true]);
+  return { stage: "video", session: job.session };
+}
+
 module.exports = async (req, res) => {
   if (applyCors(req, res)) return;
   if (req.method !== "POST") return res.status(405).json({ ok: false, error: "Método não permitido." });
@@ -129,9 +211,66 @@ module.exports = async (req, res) => {
       return res.json({ ok: true, status: status === "IN_PROGRESS" ? "processing" : "queued",
         queuePosition: st && st.queue_position != null ? st.queue_position : null });
     }
+
+    if (action === "free-start") {
+      // Grátis, mas usa a cota ZeroGPU da conta do Michel: PIN + limite baixo.
+      if (!rateLimit(ip + ":free", 3, 10 * 60000))
+        return res.status(429).json({ ok: false, error: "Limite de vídeos grátis atingido. Aguarde 10 minutos (proteção da cota)." });
+      const pin = pinOk(ip, body.pin);
+      if (pin.setup) return res.status(503).json({ ok: false, setupNeeded: true, error: "APP_PIN não configurado na Vercel." });
+      if (pin.locked) return res.status(429).json({ ok: false, error: "PIN bloqueado por tentativas erradas. Aguarde 10 minutos." });
+      if (!pin.ok) return res.status(401).json({ ok: false, error: "PIN incorreto. Nada foi gerado." });
+      const prompt = String(body.prompt || "").trim().slice(0, 1000);
+      if (prompt.length < 3) return res.status(400).json({ ok: false, error: "Descreva o vídeo que você quer." });
+      const image = typeof body.image === "string" ? body.image : "";
+      if (image) {
+        if (!/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(image) || image.length > 2500000)
+          return res.status(400).json({ ok: false, error: "Foto inválida ou grande demais. Escolha outra foto." });
+        const job = await startWan(image, prompt);
+        return res.json({ ok: true, ...job, prompt, message: "Foto recebida. Vídeo na fila grátis do Wan 2.2, dentro do Jarvis." });
+      }
+      const job = await queueJoin(SPACES.image, [prompt, 0, true, 832, 480, 4]);
+      return res.json({ ok: true, stage: "image", session: job.session, prompt,
+        message: "Gerando a imagem inicial grátis (FLUX), depois o Wan anima. Tudo dentro do Jarvis, pode levar minutos na fila." });
+    }
+    if (action === "free-status") {
+      if (!rateLimit(ip + ":freestatus", 120, 10 * 60000))
+        return res.status(429).json({ ok: false, error: "Muitas consultas. Aguarde." });
+      const stage = body.stage === "video" ? "video" : "image";
+      const session = String(body.session || "");
+      const prompt = String(body.prompt || "").slice(0, 1000);
+      if (!/^[a-f0-9]{8,32}$/.test(session))
+        return res.status(400).json({ ok: false, error: "Trabalho grátis inválido." });
+      const poll = await queuePoll(SPACES[stage], session);
+      if (poll.state === "failed") return res.json({ ok: true, status: "failed", error: poll.error });
+      if (poll.state !== "completed")
+        return res.json({ ok: true, status: poll.state, stage, session, prompt, queuePosition: poll.rank });
+      if (stage === "image") {
+        const out = poll.data[0] || {};
+        const url = typeof out === "string" ? out : out.url;
+        if (!url) return res.json({ ok: true, status: "failed", error: "A imagem inicial não veio do Space grátis. Tente de novo ou envie uma foto sua." });
+        const imgRes = await fetch(url, { headers: spaceHeaders() });
+        if (!imgRes.ok) return res.json({ ok: true, status: "failed", error: "Não consegui baixar a imagem inicial gerada. Tente de novo." });
+        const buf = Buffer.from(await imgRes.arrayBuffer());
+        if (buf.length > 4000000) return res.json({ ok: true, status: "failed", error: "Imagem inicial grande demais para animar." });
+        const mime = imgRes.headers.get("content-type") || "image/jpeg";
+        const job = await startWan("data:" + mime + ";base64," + buf.toString("base64"), prompt);
+        return res.json({ ok: true, status: "processing", ...job, prompt,
+          message: "Imagem inicial pronta! Agora o Wan 2.2 está animando, na fila grátis." });
+      }
+      const out = poll.data[0] || {};
+      const video = typeof out === "string" ? out : out.video;
+      if (!video || typeof video !== "string")
+        return res.json({ ok: true, status: "failed", error: "O Wan terminou mas não devolveu o vídeo. Tente de novo." });
+      if (video.startsWith("data:video"))
+        return res.json({ ok: true, status: "completed", videoData: video });
+      return res.json({ ok: true, status: "completed", videoUrl: video });
+    }
     return res.status(400).json({ ok: false, error: "Ação desconhecida." });
   } catch (e) {
     return res.status(e.setup ? 503 : (e.status || 502)).json({ ok: false, setupNeeded: !!e.setup,
       error: e.message, hint: e.hint || null });
   }
 };
+
+module.exports.config = { maxDuration: 60 };
