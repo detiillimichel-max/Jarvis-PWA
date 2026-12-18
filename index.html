@@ -18,7 +18,8 @@
 <div id="proposalCard" hidden></div>
 <form id="textForm" class="composer"><input id="textInput" placeholder="Escreva uma mensagem..." autocomplete="off" aria-label="Escreva uma mensagem"><button id="sendBtn" type="submit" aria-label="Enviar mensagem"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></button></form>
 <div class="row secondaryActions"><button id="stopBtn" type="button" disabled aria-disabled="true">⏹ Parar áudio</button><button id="installBtn" type="button" hidden>📲 Instalar app</button></div>
-<div class="tools"><button id="videoBtn" type="button">🎬 Fazer vídeo</button><button id="memoryBtn" type="button">🧠 Memória</button><button id="clearChatBtn" type="button">🗑 Limpar conversa</button></div>
+<div class="tools"><button id="videoBtn" type="button">🎬 Fazer vídeo</button><button id="memoryBtn" type="button">🧠 Memória</button><button id="clearChatBtn" type="button">🗑 Limpar conversa</button><button id="myVideosBtn" type="button">🎞 Meus vídeos</button></div>
+<div id="videoReadyBanner" hidden style="margin:12px 0;padding:14px;border-radius:12px;background:#052e16;border:2px solid #22c55e;color:#dcfce7"><strong>✅ Seu vídeo ficou pronto!</strong><br>Ele está guardado em Meus vídeos.<br><button id="openReadyVideo" type="button" style="margin-top:10px;width:100%;padding:14px;font-size:18px;font-weight:700;border-radius:10px;background:#16a34a;color:#fff;border:0">▶ Assistir agora</button></div>
 <label class="switch"><input type="checkbox" id="continuous"> Conversa contínua (só com o app aberto)</label>
 <small>O microfone só é ativado quando você toca no círculo. Jarvis não escuta em segundo plano.</small>
 </main>
@@ -95,6 +96,12 @@
 <div id="shortResult" style="margin-top:10px"></div>
 </div>
 <p>Outros Spaces públicos (fila e limites do site): <a href="https://huggingface.co/spaces?search=LTX-Video" target="_blank" rel="noopener">LTX</a> · <a href="https://huggingface.co/spaces?search=HunyuanVideo" target="_blank" rel="noopener">Hunyuan</a> · <a href="https://huggingface.co/spaces?search=CogVideoX" target="_blank" rel="noopener">CogVideoX</a></p>
+</dialog>
+<dialog id="myVideosDialog">
+<h2>🎞 Meus vídeos</h2>
+<p>Vídeos gerados ficam guardados neste aparelho, mesmo fechando o Jarvis. Toque em Assistir ou Baixar.</p>
+<div id="myVideosList"></div>
+<div class="row"><button id="closeMyVideos" type="button">Fechar</button></div>
 </dialog>
 <dialog id="memoryDialog">
 <h2>Memória do Jarvis</h2>
@@ -299,6 +306,45 @@ async function proposeGitHubWrite(text){
   }
 }
 
+
+// Meus vídeos: galeria persistente (IndexedDB p/ blob, localStorage p/ URL)
+const MYVID_KEY="jarvis_my_videos_v1";
+function myVideosMeta(){try{return JSON.parse(localStorage.getItem(MYVID_KEY)||"[]")}catch(_){return[]}}
+function saveMyVideosMeta(a){localStorage.setItem(MYVID_KEY,JSON.stringify(a.slice(0,30)))}
+function idb(){return new Promise((res,rej)=>{const r=indexedDB.open("jarvis-videos",1);r.onupgradeneeded=()=>r.result.createObjectStore("blobs");r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)})}
+async function idbPut(id,blob){const db=await idb();return new Promise((res,rej)=>{const t=db.transaction("blobs","readwrite");t.objectStore("blobs").put(blob,id);t.oncomplete=res;t.onerror=()=>rej(t.error)})}
+async function idbGet(id){const db=await idb();return new Promise((res,rej)=>{const q=db.transaction("blobs").objectStore("blobs").get(id);q.onsuccess=()=>res(q.result);q.onerror=()=>rej(q.error)})}
+async function idbDel(id){const db=await idb();return new Promise(res=>{const t=db.transaction("blobs","readwrite");t.objectStore("blobs").delete(id);t.oncomplete=res;t.onerror=res})}
+let lastVideoId=null;
+async function saveMyVideo({title,kind,url,blob,ext}){
+  const id="v"+Date.now();const meta={id,title:(title||"Vídeo do Jarvis").slice(0,120),kind:kind||"Vídeo",at:Date.now(),url:url||"",ext:ext||"mp4",hasBlob:!!blob};
+  try{if(blob)await idbPut(id,blob);}catch(_){meta.hasBlob=false;}
+  const a=myVideosMeta();a.unshift(meta);saveMyVideosMeta(a);lastVideoId=id;
+  $("videoReadyBanner").hidden=false;$("videoReadyBanner").scrollIntoView({behavior:"smooth",block:"center"});
+  return meta;
+}
+async function openMyVideos(highlightId){
+  const list=$("myVideosList");list.innerHTML="";const items=myVideosMeta();
+  if(!items.length){list.innerHTML="<p>Ainda nenhum vídeo guardado. Gere um em 🎬 Fazer vídeo e ele aparece aqui.</p>";}
+  for(const m of items){
+    const card=document.createElement("div");card.style.cssText="border:1px solid #155e75;border-radius:12px;padding:12px;margin:12px 0;background:#082f3f";
+    if(m.id===highlightId)card.style.border="2px solid #22c55e";
+    const h=document.createElement("strong");h.textContent=(m.id===highlightId?"✅ Novo: ":"")+m.title;card.appendChild(h);
+    const info=document.createElement("div");info.textContent=m.kind+" · "+new Date(m.at).toLocaleString("pt-BR");card.appendChild(info);
+    let src=m.url||"";
+    if(m.hasBlob){try{const b=await idbGet(m.id);if(b)src=URL.createObjectURL(b);}catch(_){}}
+    if(src){const v=document.createElement("video");v.src=src;v.controls=true;v.playsInline=true;v.preload="metadata";v.style.cssText="width:100%;max-height:55vh;border-radius:10px;margin:10px 0;background:#000";card.appendChild(v);
+      const a=document.createElement("a");a.href=src;a.download="jarvis-video."+(m.ext||"mp4");a.textContent="⬇ Baixar este vídeo";a.style.cssText="display:block;text-align:center;font-weight:700;padding:12px";card.appendChild(a);
+    }else{const p=document.createElement("p");p.textContent="Arquivo não está mais neste aparelho.";card.appendChild(p);}
+    const del=document.createElement("button");del.type="button";del.textContent="🗑 Apagar da galeria";del.onclick=async()=>{saveMyVideosMeta(myVideosMeta().filter(x=>x.id!==m.id));await idbDel(m.id);openMyVideos();};
+    card.appendChild(del);list.appendChild(card);
+  }
+  const d=$("myVideosDialog");if(!d.open)d.showModal();
+}
+$("myVideosBtn").onclick=()=>openMyVideos();
+$("closeMyVideos").onclick=()=>$("myVideosDialog").close();
+$("openReadyVideo").onclick=()=>{const vd=$("videoDialog");if(vd.open)vd.close();openMyVideos(lastVideoId);};
+
 // Vídeo via Hugging Face: intenção por voz/texto abre a tela; gerar exige PIN (gasta créditos).
 let videoPollTimer=null;
 function openVideoDialog(prompt){
@@ -327,7 +373,8 @@ async function pollVideo(model,requestId,startedAt){
       const v=document.createElement("video");v.src=data.videoUrl;v.controls=true;v.playsInline=true;v.style.width="100%";v.style.borderRadius="12px";
       const a=document.createElement("a");a.href=data.videoUrl;a.target="_blank";a.rel="noopener";a.textContent="⬇ Abrir / baixar o vídeo";
       $("videoResult").appendChild(v);$("videoResult").appendChild(a);
-      speak("Seu vídeo ficou pronto, senhor. Está na tela.");
+      saveMyVideo({title:$("videoPrompt").value||"Vídeo IA",kind:"Vídeo IA (créditos)",url:data.videoUrl,ext:"mp4"});
+      speak("Seu vídeo ficou pronto, senhor. Está guardado em Meus vídeos, no botão verde da tela inicial.");
       return;
     }
     if(data.status==="failed")throw new Error(data.error||"A geração falhou.");
@@ -357,13 +404,14 @@ $("videoBtn").onclick=()=>openVideoDialog("");
 $("videoClose").onclick=()=>{if(videoPollTimer)clearTimeout(videoPollTimer);$("videoDialog").close();};
 $("videoGenerate").onclick=generateVideo;
 let videoFreeJob=null;
-function showVideoResult(src,isData){
+function showVideoResult(src,isData,blob,url){
   $("videoStatus").textContent="✅ Vídeo pronto, aqui no Jarvis!";
   $("videoResult").innerHTML="";
   const v=document.createElement("video");v.src=src;v.controls=true;v.playsInline=true;v.style.width="100%";v.style.borderRadius="12px";
   const a=document.createElement("a");a.href=src;a.download="jarvis-video.mp4";a.textContent="⬇ Baixar o vídeo";
   $("videoResult").appendChild(v);$("videoResult").appendChild(a);
-  speak("Seu vídeo ficou pronto, senhor. Está na tela, sem sair do Jarvis.");
+  saveMyVideo({title:$("videoPrompt").value||"Vídeo Wan",kind:"Wan 2.2 grátis",url:url||"",blob:blob||null,ext:"mp4"});
+  speak("Seu vídeo ficou pronto, senhor. Está guardado em Meus vídeos, no botão verde da tela inicial.");
 }
 async function pollFreeVideo(startedAt){
   if(!videoFreeJob)return;
@@ -375,8 +423,8 @@ async function pollFreeVideo(startedAt){
       videoFreeJob=null;
       if(data.videoData){
         const blob=await (await fetch(data.videoData)).blob();
-        showVideoResult(URL.createObjectURL(blob),true);
-      }else showVideoResult(data.videoUrl,false);
+        showVideoResult(URL.createObjectURL(blob),true,blob,"");
+      }else showVideoResult(data.videoUrl,false,null,data.videoUrl);
       return;
     }
     if(data.status==="failed")throw new Error(data.error||"A geração grátis falhou.");
@@ -492,7 +540,8 @@ async function createShort(){
     const script=document.createElement("pre");script.textContent=scenes.map((x,i)=>(i+1)+". "+x.narration).join("\n");script.style.whiteSpace="pre-wrap";
     $("shortResult").appendChild(v);$("shortResult").appendChild(a);$("shortResult").appendChild(script);
     $("videoStatus").textContent="✅ Vídeo curto pronto!"+(audioBuf?" Com voz Charon.":" Sem voz (a voz falhou), só legenda.")+" Baixe e poste onde quiser.";
-    speak("Seu vídeo curto ficou pronto, senhor. Está na tela para baixar.");
+    saveMyVideo({title:data.title||idea,kind:"Vídeo curto com voz",blob,ext});
+    speak("Seu vídeo curto ficou pronto, senhor. Está guardado em Meus vídeos, no botão verde da tela inicial.");
   }catch(e){$("videoStatus").textContent="❌ "+e.message;}
   finally{btn.disabled=false;btn.textContent="📱 Criar vídeo curto com roteiro e voz";}
 }
