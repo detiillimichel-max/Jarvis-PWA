@@ -81,7 +81,7 @@
 <div class="row"><button id="videoGenerate" type="button">🎬 Gerar vídeo (créditos)</button><button id="videoClose" type="button">Fechar</button></div>
 <div style="background:#052e16;border:1px solid #16a34a;color:#dcfce7;padding:12px;border-radius:10px;margin-top:12px">
 <p style="margin:0 0 8px"><strong>🆓 Caminho grátis — Wan 2.2 no Space:</strong> sem créditos e sem PIN, com fila e limites do Hugging Face.</p>
-<button id="videoFreeWan" type="button" style="width:100%;padding:14px;font-size:17px">🆓 Abrir Wan 2.2 grátis e copiar minha descrição</button>
+<a id="videoFreeWan" href="https://huggingface.co/spaces/prithivMLmods/Wan2.2-Fast" target="_blank" rel="noopener noreferrer" style="display:block;box-sizing:border-box;width:100%;padding:14px;font-size:17px;text-align:center;text-decoration:none;border-radius:10px;background:#14532d;color:#fff;font-weight:700">🆓 Abrir Wan 2.2 grátis e copiar minha descrição</a>
 <p style="margin:10px 0 0">Ao tocar: <strong>1)</strong> sua descrição é copiada; <strong>2)</strong> o Space do Wan 2.2 abre; <strong>3)</strong> toque no campo <strong>Prompt</strong>, segure e toque em <strong>Colar</strong>; <strong>4)</strong> toque em <strong>Generate</strong> e aguarde na fila.</p>
 </div>
 <p>Outros Spaces públicos (fila e limites do site): <a href="https://huggingface.co/spaces?search=LTX-Video" target="_blank" rel="noopener">LTX</a> · <a href="https://huggingface.co/spaces?search=HunyuanVideo" target="_blank" rel="noopener">Hunyuan</a> · <a href="https://huggingface.co/spaces?search=CogVideoX" target="_blank" rel="noopener">CogVideoX</a></p>
@@ -346,24 +346,23 @@ async function generateVideo(){
 $("videoBtn").onclick=()=>openVideoDialog("");
 $("videoClose").onclick=()=>{if(videoPollTimer)clearTimeout(videoPollTimer);$("videoDialog").close();};
 $("videoGenerate").onclick=generateVideo;
-$("videoFreeWan").onclick=async()=>{
+$("videoFreeWan").onclick=e=>{
   const prompt=$("videoPrompt").value.trim();
-  if(prompt.length<3){$("videoStatus").textContent="Descreva o vídeo primeiro, depois toque no botão grátis do Wan.";$("videoPrompt").focus();return;}
-  const win=window.open("about:blank","_blank");
+  if(prompt.length<3){e.preventDefault();$("videoStatus").textContent="Descreva o vídeo primeiro, depois toque no botão grátis do Wan.";$("videoPrompt").focus();return;}
+  // Android PWA: o link abre direto no toque (href do <a>), sem abrir pagina em branco antes
+  // e sem esperar a copia assincrona, que fazia o navegador perder o gesto e ficar em branco.
   let copied=false;
-  try{await navigator.clipboard.writeText(prompt);copied=true;}
-  catch(e){
-    const ta=document.createElement("textarea");ta.value=prompt;ta.style.position="fixed";ta.style.opacity="0";
-    document.body.appendChild(ta);ta.select();
-    try{copied=document.execCommand("copy");}catch(_){}
-    ta.remove();
+  const ta=document.createElement("textarea");ta.value=prompt;ta.setAttribute("readonly","");ta.style.position="fixed";ta.style.top="0";ta.style.opacity="0";
+  document.body.appendChild(ta);ta.select();ta.setSelectionRange(0,prompt.length);
+  try{copied=document.execCommand("copy");}catch(_){}
+  ta.remove();
+  if(!copied&&navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(prompt).then(()=>{$("videoStatus").textContent="✅ Descrição copiada! No Space: toque em Prompt, segure, Colar, depois Generate.";}).catch(()=>{});
   }
   $("videoStatus").textContent=copied
     ?"✅ Descrição copiada! No Space: toque em Prompt, segure, Colar, depois Generate."
-    :"⚠️ Não consegui copiar sozinho. Segure sua descrição acima, copie, e cole no campo Prompt do Space.";
-  speak(copied?"Descrição copiada, senhor. No Space, cole no campo Prompt e toque em Generate.":"Não consegui copiar sozinho, senhor. Copie a descrição e cole no campo Prompt do Space.");
-  const url="https://huggingface.co/spaces/prithivMLmods/Wan2.2-Fast";
-  if(win){win.opener=null;win.location.href=url;}else{window.location.href=url;}
+    :"⚠️ Abrindo o Wan grátis. Se a descrição não colar, volte, segure sua descrição, copie, e cole no campo Prompt do Space.";
+  // Nao chama preventDefault: o href abre o Space no mesmo gesto do toque.
 };
 function handle(text){
   text=(text||"").trim();if(!text)return;
