@@ -18,7 +18,7 @@
 <div id="proposalCard" hidden></div>
 <form id="textForm" class="composer"><input id="textInput" placeholder="Escreva uma mensagem..." autocomplete="off" aria-label="Escreva uma mensagem"><button id="sendBtn" type="submit" aria-label="Enviar mensagem"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></button></form>
 <div class="row secondaryActions"><button id="stopBtn" type="button" disabled aria-disabled="true">⏹ Parar áudio</button><button id="installBtn" type="button" hidden>📲 Instalar app</button></div>
-<div class="tools"><button id="memoryBtn" type="button">🧠 Memória</button><button id="clearChatBtn" type="button">🗑 Limpar conversa</button></div>
+<div class="tools"><button id="videoBtn" type="button">🎬 Fazer vídeo</button><button id="memoryBtn" type="button">🧠 Memória</button><button id="clearChatBtn" type="button">🗑 Limpar conversa</button></div>
 <label class="switch"><input type="checkbox" id="continuous"> Conversa contínua (só com o app aberto)</label>
 <small>O microfone só é ativado quando você toca no círculo. Jarvis não escuta em segundo plano.</small>
 </main>
@@ -54,12 +54,33 @@
   <div class="serviceTest" data-service="serper"><div><strong>Serper — pesquisa reserva</strong><small id="result-serper">Ainda não testado</small></div><button type="button" class="runServiceTest">Testar</button></div>
   <div class="serviceTest" data-service="firecrawl"><div><strong>Firecrawl — leitura de páginas</strong><small id="result-firecrawl">Ainda não testado</small></div><button type="button" class="runServiceTest">Testar</button></div>
 
-  <div class="serviceTest" data-service="huggingface"><div><strong>Hugging Face — modelos (não integrado)</strong><small id="result-huggingface">Ainda não testado</small></div><button type="button" class="runServiceTest">Testar</button></div>
+  <div class="serviceTest" data-service="huggingface"><div><strong>Hugging Face — vídeo (Wan, LTX, Hunyuan, CogVideoX)</strong><small id="result-huggingface">Ainda não testado</small></div><button type="button" class="runServiceTest">Testar</button></div>
   <div class="serviceTest" data-service="github"><div><strong>GitHub — leitura de repositórios e workflows</strong><small id="result-github">Ainda não testado</small></div><button type="button" class="runServiceTest">Testar</button></div>
   <div class="serviceTest" data-service="githubwrite"><div><strong>GitHub — escrita com aprovação e PIN</strong><small id="result-githubwrite">Ainda não testado</small></div><button type="button" class="runServiceTest">Testar</button></div>
 </div>
 <p>O Jarvis lê seu GitHub: repositórios públicos já funcionam sem chave. Para escrever, ele só prepara uma <strong>proposta</strong> e mostra na tela; nada vai para o GitHub sem você tocar em Aprovar e digitar seu PIN. Para isso, cadastre na Vercel <strong>GITHUB_TOKEN</strong> (token fine-grained, Contents: Read and write, só nos repositórios permitidos) e <strong>APP_PIN</strong> (um PIN só seu). Nunca cole token nem PIN no chat. Exemplo falando: "Jarvis, cria um arquivo notas/ideias.md no Pictures-Filmes com as ideias de filmes".</p>
 <div class="row"><button id="testApi" type="button">Teste rápido do Jarvis</button><button id="closeSettings" type="button">Fechar</button></div>
+</dialog>
+<dialog id="videoDialog">
+<h2>🎬 Fazer vídeo com IA</h2>
+<p>Modelos de pesos abertos no Hugging Face (Wan 2.2, LTX, HunyuanVideo, CogVideoX), via Inference Providers.</p>
+<p style="background:#3a2403;border:1px solid #d97706;color:#fde68a;padding:12px;border-radius:10px"><strong>Aviso de custo:</strong> conta gratuita do Hugging Face <strong>não</strong> mantém créditos mensais. Cada vídeo consome créditos comprados ou do plano PRO. Por isso o Jarvis pede seu PIN antes de gerar.</p>
+<label for="videoPrompt">Descreva o vídeo</label>
+<textarea id="videoPrompt" rows="3" maxlength="1000" placeholder="Ex.: um robô dourado caminhando numa praia ao pôr do sol, câmera lenta" style="width:100%"></textarea>
+<label for="videoModel">Modelo</label>
+<select id="videoModel" style="width:100%;padding:10px">
+<option value="wan">Wan 2.2 (5B) — recomendado</option>
+<option value="ltx">LTX-Video — rápido</option>
+<option value="hunyuan">HunyuanVideo</option>
+<option value="cog">CogVideoX</option>
+</select>
+<label for="videoPin">Seu PIN do Jarvis</label>
+<input id="videoPin" type="password" inputmode="numeric" autocomplete="off" placeholder="PIN" style="width:100%;padding:12px;font-size:18px">
+<p id="videoStatus" role="status" aria-live="polite"></p>
+<div id="videoResult"></div>
+<div class="row"><button id="videoGenerate" type="button">🎬 Gerar vídeo</button><button id="videoClose" type="button">Fechar</button></div>
+<p>Sem créditos? Teste de graça nos Spaces públicos do Hugging Face (fila e limites do site):</p>
+<p><a href="https://huggingface.co/spaces?search=Wan2.2" target="_blank" rel="noopener">Spaces Wan</a> · <a href="https://huggingface.co/spaces?search=LTX-Video" target="_blank" rel="noopener">Spaces LTX</a> · <a href="https://huggingface.co/spaces?search=HunyuanVideo" target="_blank" rel="noopener">Spaces Hunyuan</a> · <a href="https://huggingface.co/spaces?search=CogVideoX" target="_blank" rel="noopener">Spaces CogVideoX</a></p>
 </dialog>
 <dialog id="memoryDialog">
 <h2>Memória do Jarvis</h2>
@@ -263,9 +284,68 @@ async function proposeGitHubWrite(text){
     speak("Não preparei a proposta, senhor. "+e.message);
   }
 }
+
+// Vídeo via Hugging Face: intenção por voz/texto abre a tela; gerar exige PIN (gasta créditos).
+let videoPollTimer=null;
+function openVideoDialog(prompt){
+  if(prompt)$("videoPrompt").value=prompt;
+  $("videoStatus").textContent="Confira a descrição e o modelo. Gerar consome créditos do Hugging Face.";
+  $("videoDialog").showModal();
+}
+function isVideoRequest(raw){
+  const t=norm(raw);
+  return /(faz|fazer|gera|gerar|cria|criar|produz|produzir|monta|montar).{0,30}(video|filme|animacao|clipe)/.test(t)
+      || /^(video|filme|animacao|clipe) (de|do|da|com|sobre) /.test(t);
+}
+function videoPromptFrom(raw){
+  return raw.replace(/^jarvis[, ]*/i,"")
+    .replace(/^(faz|fazer|gera|gerar|cria|criar|produz|produzir|monta|montar)( um| uma)? (v[ií]deo|filme|anima[cç][aã]o|clipe)( de| do| da| com|sobre)? /i,"")
+    .trim();
+}
+async function pollVideo(model,requestId,startedAt){
+  try{
+    const r=await fetch(API_BASE+"/api/video",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({action:"status",model,requestId})});
+    const data=await r.json().catch(()=>({}));
+    if(!r.ok||!data.ok)throw new Error((data.error||("erro "+r.status))+(data.hint?" "+data.hint:""));
+    if(data.status==="completed"&&data.videoUrl){
+      $("videoStatus").textContent="✅ Vídeo pronto!";
+      $("videoResult").innerHTML="";
+      const v=document.createElement("video");v.src=data.videoUrl;v.controls=true;v.playsInline=true;v.style.width="100%";v.style.borderRadius="12px";
+      const a=document.createElement("a");a.href=data.videoUrl;a.target="_blank";a.rel="noopener";a.textContent="⬇ Abrir / baixar o vídeo";
+      $("videoResult").appendChild(v);$("videoResult").appendChild(a);
+      speak("Seu vídeo ficou pronto, senhor. Está na tela.");
+      return;
+    }
+    if(data.status==="failed")throw new Error(data.error||"A geração falhou.");
+    if(Date.now()-startedAt>15*60000){$("videoStatus").textContent="Ainda processando depois de 15 minutos. Feche e tente consultar de novo mais tarde.";return;}
+    $("videoStatus").textContent=data.status==="processing"?"🎬 Gerando o vídeo… pode levar alguns minutos.":"⏳ Na fila do provedor…"+(data.queuePosition!=null?" Posição "+data.queuePosition+".":"");
+    videoPollTimer=setTimeout(()=>pollVideo(model,requestId,startedAt),8000);
+  }catch(e){$("videoStatus").textContent="❌ "+e.message;speak("Não consegui concluir o vídeo, senhor. "+e.message);}
+}
+async function generateVideo(){
+  const prompt=$("videoPrompt").value.trim(),model=$("videoModel").value,pin=$("videoPin").value;
+  if(prompt.length<3){$("videoStatus").textContent="Descreva o vídeo primeiro.";return;}
+  if(!pin){$("videoStatus").textContent="Digite seu PIN. Sem PIN não gero, para proteger seus créditos.";return;}
+  const btn=$("videoGenerate");btn.disabled=true;btn.textContent="Enviando…";
+  $("videoResult").innerHTML="";$("videoStatus").textContent="Enviando para o Hugging Face…";
+  try{
+    const r=await fetch(API_BASE+"/api/video",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({action:"start",prompt,model,pin})});
+    const data=await r.json().catch(()=>({}));
+    if(!r.ok||!data.ok)throw new Error((data.error||("erro "+r.status))+(data.hint?" "+data.hint:""));
+    $("videoPin").value="";
+    $("videoStatus").textContent="⏳ "+data.message;
+    speak("Vídeo enviado para geração, senhor. Aviso quando ficar pronto.");
+    pollVideo(data.model,data.requestId,Date.now());
+  }catch(e){$("videoStatus").textContent="❌ "+e.message;}
+  finally{btn.disabled=false;btn.textContent="🎬 Gerar vídeo";}
+}
+$("videoBtn").onclick=()=>openVideoDialog("");
+$("videoClose").onclick=()=>{if(videoPollTimer)clearTimeout(videoPollTimer);$("videoDialog").close();};
+$("videoGenerate").onclick=generateVideo;
 function handle(text){
   text=(text||"").trim();if(!text)return;
   addMsg("me",text);
+  if(isVideoRequest(text)){openVideoDialog(videoPromptFrom(text));speak("Preparei a tela de vídeo, senhor. Confira a descrição, escolha o modelo e digite seu PIN. Gerar consome créditos do Hugging Face.");return;}
   if(isGitHubWriteRequest(text)){proposeGitHubWrite(text);return;}
   if(!localCommand(text))askGemini(text);
 }

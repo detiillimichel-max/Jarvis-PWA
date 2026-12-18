@@ -63,3 +63,21 @@ O repositório GitHub está conectado à Vercel. Commits na branch `main` geram 
 - Na primeira abertura, o Jarvis pergunta como chamar a pessoa. O nome fica salvo apenas no armazenamento local deste navegador e é incluído no contexto da conversa.
 - O botão com o nome no cabeçalho permite trocar o usuário do aparelho.
 - O nome salvo não é reconhecimento biométrico nem identificação automática pela voz. Em aparelho compartilhado, cada pessoa deve trocar o perfil antes de conversar; o histórico de conversas existente continua sendo local e compartilhado neste navegador.
+
+## 🎬 Gerar vídeo (Hugging Face)
+
+Toque em **Fazer vídeo** ou fale "Jarvis, faz um vídeo de um robô na praia".
+Modelos de pesos abertos via Inference Providers (roteamento fal-ai):
+Wan 2.2 5B, LTX-Video, HunyuanVideo e CogVideoX. O trabalho é assíncrono:
+o Jarvis envia, acompanha a fila e mostra o vídeo na tela quando fica pronto.
+
+Configuração na Vercel (Production), sem colar segredo no chat nem no código:
+
+- `HF_TOKEN`: token fine-grained do Hugging Face com permissão
+  **Make calls to Inference Providers**.
+- `APP_PIN`: já usado na escrita do GitHub; gerar vídeo exige o PIN,
+  porque cada vídeo consome créditos.
+
+⚠️ Conta gratuita do Hugging Face não mantém créditos mensais de inferência:
+é preciso comprar créditos ou assinar PRO. Sem créditos, use os links de
+Spaces públicos na tela de vídeo (grátis, com fila e limites do site).
