@@ -88,6 +88,12 @@
 <a id="videoFreeWan" href="https://huggingface.co/spaces/prithivMLmods/Wan2.2-Fast" target="_blank" rel="noopener noreferrer" style="display:block;box-sizing:border-box;width:100%;padding:14px;font-size:17px;text-align:center;text-decoration:none;border-radius:10px;background:#14532d;color:#fff;font-weight:700">🆓 Abrir Wan 2.2 grátis e copiar minha descrição</a>
 <p style="margin:10px 0 0">Ao tocar: <strong>1)</strong> sua descrição é copiada; <strong>2)</strong> o Space do Wan 2.2 abre; <strong>3)</strong> toque no campo <strong>Prompt</strong>, segure e toque em <strong>Colar</strong>; <strong>4)</strong> toque em <strong>Generate</strong> e aguarde na fila.</p>
 </div>
+<div style="background:#1e1b4b;border:1px solid #7c3aed;color:#ede9fe;padding:12px;border-radius:10px;margin-top:12px">
+<p style="margin:0 0 8px"><strong>📱 Criar vídeo curto (estilo MoneyPrinterTurbo):</strong> ideia → roteiro da IA → voz Charon → legenda → vídeo vertical 9:16 montado aqui no celular, pronto para baixar e postar. Usa a descrição e o PIN acima.</p>
+<button id="shortCreate" type="button" style="display:block;width:100%;padding:16px;font-size:18px;border-radius:10px;background:#7c3aed;color:#fff;font-weight:700;border:0">📱 Criar vídeo curto com roteiro e voz</button>
+<p style="margin:8px 0 0">Honestidade: as cenas são animação com legenda (não clipe de banco de vídeos). Para cena de IA animada, use o Wan grátis acima.</p>
+<div id="shortResult" style="margin-top:10px"></div>
+</div>
 <p>Outros Spaces públicos (fila e limites do site): <a href="https://huggingface.co/spaces?search=LTX-Video" target="_blank" rel="noopener">LTX</a> · <a href="https://huggingface.co/spaces?search=HunyuanVideo" target="_blank" rel="noopener">Hunyuan</a> · <a href="https://huggingface.co/spaces?search=CogVideoX" target="_blank" rel="noopener">CogVideoX</a></p>
 </dialog>
 <dialog id="memoryDialog">
@@ -414,6 +420,83 @@ async function generateFreeInside(){
   finally{btn.disabled=false;btn.textContent="🆓 Gerar grátis AQUI no Jarvis (Wan 2.2)";}
 }
 $("videoFreeInside").onclick=generateFreeInside;
+
+
+// Vídeo curto estilo MoneyPrinterTurbo: roteiro (api/short, PIN) + voz Charon + canvas vertical gravado no celular.
+function wrapText(ctx,text,x,y,maxW,lh){const words=text.split(" ");let line="",yy=y;for(const w of words){const t=line?line+" "+w:w;if(ctx.measureText(t).width>maxW&&line){ctx.fillText(line,x,yy);line=w;yy+=lh;}else line=t;}if(line)ctx.fillText(line,x,yy);return yy;}
+async function createShort(){
+  const idea=$("videoPrompt").value.trim(),pin=$("videoPin").value;
+  if(idea.length<3){$("videoStatus").textContent="Descreva a ideia do vídeo curto primeiro.";return;}
+  if(!pin){$("videoStatus").textContent="Digite seu PIN. Sem PIN não gero, para proteger sua cota.";return;}
+  const btn=$("shortCreate");btn.disabled=true;btn.textContent="Criando roteiro…";
+  $("shortResult").innerHTML="";$("videoStatus").textContent="✍️ IA escrevendo o roteiro…";
+  try{
+    const r=await fetch(API_BASE+"/api/short",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({idea,pin})});
+    const data=await r.json().catch(()=>({}));
+    if(!r.ok||!data.ok)throw new Error(data.error||("erro "+r.status));
+    $("videoPin").value="";
+    const scenes=data.scenes, narration=scenes.map(x=>x.narration).join(" ");
+    $("videoStatus").textContent="🎙 Gerando voz Charon…"+(data.note?" "+data.note:"");
+    let audioBuf=null,actx=null;
+    try{
+      const vr=await fetch(API_BASE+"/api/voice",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({text:narration.slice(0,1200),voice:localStorage.getItem("jarvis_tts_voice")||"Charon"})});
+      if(!vr.ok)throw new Error("voz "+vr.status);
+      actx=new (window.AudioContext||window.webkitAudioContext)();
+      audioBuf=await actx.decodeAudioData(await vr.arrayBuffer());
+    }catch(e){audioBuf=null;}
+    const totalWords=scenes.reduce((a,x)=>a+x.narration.split(/\s+/).length,0)||1;
+    const totalDur=audioBuf?audioBuf.duration:scenes.length*3.5;
+    let acc=0;const timings=scenes.map(x=>{const d=totalDur*(x.narration.split(/\s+/).length/totalWords);const t={start:acc,end:acc+d};acc+=d;return t;});
+    const canvas=document.createElement("canvas");canvas.width=540;canvas.height=960;
+    canvas.style.width="min(100%,300px)";canvas.style.borderRadius="12px";canvas.style.display="block";canvas.style.margin="0 auto";
+    $("shortResult").appendChild(canvas);
+    const ctx=canvas.getContext("2d");
+    const stream=canvas.captureStream(30);
+    let dest=null,src=null;
+    if(audioBuf&&actx){dest=actx.createMediaStreamDestination();src=actx.createBufferSource();src.buffer=audioBuf;src.connect(dest);dest.stream.getAudioTracks().forEach(t=>stream.addTrack(t));}
+    const mime=["video/webm;codecs=vp9,opus","video/webm;codecs=vp8,opus","video/webm","video/mp4"].find(m=>window.MediaRecorder&&MediaRecorder.isTypeSupported(m))||"";
+    if(!window.MediaRecorder)throw new Error("Este navegador não grava vídeo. Tente no Chrome atualizado.");
+    const rec=new MediaRecorder(stream,mime?{mimeType:mime,videoBitsPerSecond:2500000}:undefined);
+    const chunks=[];rec.ondataavailable=e=>{if(e.data.size)chunks.push(e.data);};
+    const done=new Promise(res=>rec.onstop=res);
+    $("videoStatus").textContent="🎬 Montando o vídeo vertical… não feche esta tela ("+Math.round(totalDur)+"s).";
+    rec.start(250);
+    const t0=performance.now();
+    if(src)src.start();
+    await new Promise(resolve=>{
+      function frame(){
+        const t=(performance.now()-t0)/1000;
+        if(t>=totalDur+0.3){resolve();return;}
+        let i=timings.findIndex(x=>t>=x.start&&t<x.end);if(i<0)i=scenes.length-1;
+        const sc=scenes[i],hue=(i*67+220)%360;
+        const g=ctx.createLinearGradient(0,0,0,960);g.addColorStop(0,"hsl("+hue+",70%,18%)");g.addColorStop(1,"hsl("+((hue+60)%360)+",80%,8%)");
+        ctx.fillStyle=g;ctx.fillRect(0,0,540,960);
+        ctx.textAlign="center";ctx.fillStyle="#fff";
+        ctx.font="700 34px system-ui,sans-serif";wrapText(ctx,data.title||idea,270,110,470,42);
+        ctx.font="150px system-ui";const bounce=Math.sin(t*3)*10;ctx.fillText(sc.emoji||"🎬",270,430+bounce);
+        ctx.font="700 40px system-ui,sans-serif";ctx.fillStyle="#fde68a";wrapText(ctx,sc.caption,270,650,470,50);
+        ctx.font="26px system-ui,sans-serif";ctx.fillStyle="rgba(255,255,255,.85)";wrapText(ctx,sc.narration,270,800,470,34);
+        ctx.fillStyle="rgba(255,255,255,.25)";ctx.fillRect(40,920,460,8);
+        ctx.fillStyle="#22c55e";ctx.fillRect(40,920,460*Math.min(1,t/totalDur),8);
+        requestAnimationFrame(frame);
+      }
+      frame();
+    });
+    rec.stop();await done;
+    if(actx)actx.close().catch(()=>{});
+    const ext=(mime.includes("mp4")?"mp4":"webm");
+    const blob=new Blob(chunks,{type:mime||"video/webm"}),url=URL.createObjectURL(blob);
+    const v=document.createElement("video");v.src=url;v.controls=true;v.playsInline=true;v.style.width="min(100%,300px)";v.style.display="block";v.style.margin="10px auto";v.style.borderRadius="12px";
+    const a=document.createElement("a");a.href=url;a.download="jarvis-video-curto."+ext;a.textContent="⬇ Baixar vídeo curto ("+ext.toUpperCase()+", "+(blob.size/1048576).toFixed(1)+" MB)";
+    a.style.display="block";a.style.textAlign="center";a.style.fontWeight="700";
+    const script=document.createElement("pre");script.textContent=scenes.map((x,i)=>(i+1)+". "+x.narration).join("\n");script.style.whiteSpace="pre-wrap";
+    $("shortResult").appendChild(v);$("shortResult").appendChild(a);$("shortResult").appendChild(script);
+    $("videoStatus").textContent="✅ Vídeo curto pronto!"+(audioBuf?" Com voz Charon.":" Sem voz (a voz falhou), só legenda.")+" Baixe e poste onde quiser.";
+    speak("Seu vídeo curto ficou pronto, senhor. Está na tela para baixar.");
+  }catch(e){$("videoStatus").textContent="❌ "+e.message;}
+  finally{btn.disabled=false;btn.textContent="📱 Criar vídeo curto com roteiro e voz";}
+}
+$("shortCreate").onclick=createShort;
 
 $("videoFreeWan").onclick=e=>{
   const prompt=$("videoPrompt").value.trim();
