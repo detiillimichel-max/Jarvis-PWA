@@ -78,9 +78,13 @@
 <input id="videoPin" type="password" inputmode="numeric" autocomplete="off" placeholder="PIN" style="width:100%;padding:12px;font-size:18px">
 <p id="videoStatus" role="status" aria-live="polite"></p>
 <div id="videoResult"></div>
-<div class="row"><button id="videoGenerate" type="button">🎬 Gerar vídeo</button><button id="videoClose" type="button">Fechar</button></div>
-<p>Sem créditos? Teste de graça nos Spaces públicos do Hugging Face (fila e limites do site):</p>
-<p><a href="https://huggingface.co/spaces?search=Wan2.2" target="_blank" rel="noopener">Spaces Wan</a> · <a href="https://huggingface.co/spaces?search=LTX-Video" target="_blank" rel="noopener">Spaces LTX</a> · <a href="https://huggingface.co/spaces?search=HunyuanVideo" target="_blank" rel="noopener">Spaces Hunyuan</a> · <a href="https://huggingface.co/spaces?search=CogVideoX" target="_blank" rel="noopener">Spaces CogVideoX</a></p>
+<div class="row"><button id="videoGenerate" type="button">🎬 Gerar vídeo (créditos)</button><button id="videoClose" type="button">Fechar</button></div>
+<div style="background:#052e16;border:1px solid #16a34a;color:#dcfce7;padding:12px;border-radius:10px;margin-top:12px">
+<p style="margin:0 0 8px"><strong>🆓 Caminho grátis — Wan 2.2 no Space:</strong> sem créditos e sem PIN, com fila e limites do Hugging Face.</p>
+<button id="videoFreeWan" type="button" style="width:100%;padding:14px;font-size:17px">🆓 Abrir Wan 2.2 grátis e copiar minha descrição</button>
+<p style="margin:10px 0 0">Ao tocar: <strong>1)</strong> sua descrição é copiada; <strong>2)</strong> o Space do Wan 2.2 abre; <strong>3)</strong> toque no campo <strong>Prompt</strong>, segure e toque em <strong>Colar</strong>; <strong>4)</strong> toque em <strong>Generate</strong> e aguarde na fila.</p>
+</div>
+<p>Outros Spaces públicos (fila e limites do site): <a href="https://huggingface.co/spaces?search=LTX-Video" target="_blank" rel="noopener">LTX</a> · <a href="https://huggingface.co/spaces?search=HunyuanVideo" target="_blank" rel="noopener">Hunyuan</a> · <a href="https://huggingface.co/spaces?search=CogVideoX" target="_blank" rel="noopener">CogVideoX</a></p>
 </dialog>
 <dialog id="memoryDialog">
 <h2>Memória do Jarvis</h2>
@@ -342,6 +346,25 @@ async function generateVideo(){
 $("videoBtn").onclick=()=>openVideoDialog("");
 $("videoClose").onclick=()=>{if(videoPollTimer)clearTimeout(videoPollTimer);$("videoDialog").close();};
 $("videoGenerate").onclick=generateVideo;
+$("videoFreeWan").onclick=async()=>{
+  const prompt=$("videoPrompt").value.trim();
+  if(prompt.length<3){$("videoStatus").textContent="Descreva o vídeo primeiro, depois toque no botão grátis do Wan.";$("videoPrompt").focus();return;}
+  const win=window.open("about:blank","_blank");
+  let copied=false;
+  try{await navigator.clipboard.writeText(prompt);copied=true;}
+  catch(e){
+    const ta=document.createElement("textarea");ta.value=prompt;ta.style.position="fixed";ta.style.opacity="0";
+    document.body.appendChild(ta);ta.select();
+    try{copied=document.execCommand("copy");}catch(_){}
+    ta.remove();
+  }
+  $("videoStatus").textContent=copied
+    ?"✅ Descrição copiada! No Space: toque em Prompt, segure, Colar, depois Generate."
+    :"⚠️ Não consegui copiar sozinho. Segure sua descrição acima, copie, e cole no campo Prompt do Space.";
+  speak(copied?"Descrição copiada, senhor. No Space, cole no campo Prompt e toque em Generate.":"Não consegui copiar sozinho, senhor. Copie a descrição e cole no campo Prompt do Space.");
+  const url="https://huggingface.co/spaces/prithivMLmods/Wan2.2-Fast";
+  if(win){win.opener=null;win.location.href=url;}else{window.location.href=url;}
+};
 function handle(text){
   text=(text||"").trim();if(!text)return;
   addMsg("me",text);
